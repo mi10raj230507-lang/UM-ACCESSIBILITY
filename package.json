@@ -4,6 +4,7 @@
   "main": "expo-router/entry",
   "dependencies": {
     "@expo/ui": "~58.0.30",
+    "@supabase/supabase-js": "^2.120.0",
     "expo": "~58.1.0",
     "expo-camera": "~58.0.14",
     "expo-constants": "~58.0.16",
@@ -13,6 +14,8 @@
     "expo-image": "~58.0.19",
     "expo-linking": "~58.0.17",
     "expo-router": "~58.0.33",
+    "expo-speech": "~58.0.4",
+    "expo-speech-recognition": "^58.1.2",
     "expo-splash-screen": "~58.0.15",
     "expo-status-bar": "~58.0.5",
     "expo-symbols": "~58.0.5",

@@ -27,6 +27,12 @@ export default function AppTabs() {
           renderingMode="template"
         />
       </NativeTabs.Trigger>
+
+      {/* Temporary test tab — remove with src/app/ai-test.tsx when done testing */}
+      <NativeTabs.Trigger name="ai-test">
+        <NativeTabs.Trigger.Label>AI Test</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon sf="eye" renderingMode="template" />
+      </NativeTabs.Trigger>
     </NativeTabs>
   );
 }
