@@ -1,0 +1,1352 @@
+{
+  "phase2": {
+    "roadEdgeCount": 12976,
+    "atlasClassDistribution": {
+      "usable": 12817,
+      "caution": 159
+    },
+    "unnamed": 0,
+    "topNames": [
+      [
+        "Campus Road",
+        8918
+      ],
+      [
+        "Lingkaran Wawasan",
+        190
+      ],
+      [
+        "Lingkungan Budi",
+        157
+      ],
+      [
+        "Jalan Profesor Diraja Ungku Aziz",
+        128
+      ],
+      [
+        "Jalan Kerinchi",
+        111
+      ],
+      [
+        "Jalan Kerinchi Kanan",
+        106
+      ],
+      [
+        "Federal Highway Motorcycle Lane",
+        92
+      ],
+      [
+        "Jalan Pantai Baharu",
+        91
+      ],
+      [
+        "Jalan 17/1",
+        88
+      ],
+      [
+        "Jalan Medang Tanduk",
+        75
+      ],
+      [
+        "Jalan Kemajuan",
+        73
+      ],
+      [
+        "Jalan Dato Abu Bakar 16/1",
+        70
+      ],
+      [
+        "Jalan Bukit Pantai",
+        70
+      ],
+      [
+        "Susur Damansara",
+        58
+      ],
+      [
+        "Persiaran Gagasan",
+        55
+      ]
+    ],
+    "lengthStats": {
+      "min": 0.24,
+      "p25": 5.11,
+      "median": 10.86,
+      "average": 19,
+      "p75": 23.57,
+      "p95": 64.46,
+      "max": 394.65
+    },
+    "osmMatchedRoadEdges": 0,
+    "roadEdgesTouchingWalkingNodes": 1994,
+    "bridgeRoadEdges": 60,
+    "bridgeSamples": [
+      {
+        "edgeId": 1202,
+        "name": "Campus Road",
+        "from": 982,
+        "to": 1036,
+        "compA": 131,
+        "compB": 74,
+        "len": 34.82
+      },
+      {
+        "edgeId": 1272,
+        "name": "Campus Road",
+        "from": 1037,
+        "to": 1095,
+        "compA": 131,
+        "compB": 74,
+        "len": 31.65
+      },
+      {
+        "edgeId": 1711,
+        "name": "Campus Road",
+        "from": 1388,
+        "to": 1490,
+        "compA": 87,
+        "compB": 0,
+        "len": 44.74
+      },
+      {
+        "edgeId": 1814,
+        "name": "Campus Road",
+        "from": 1479,
+        "to": 1581,
+        "compA": 0,
+        "compB": 133,
+        "len": 43.91
+      },
+      {
+        "edgeId": 3198,
+        "name": "Jalan 17/9",
+        "from": 2707,
+        "to": 2796,
+        "compA": 136,
+        "compB": 137,
+        "len": 32.72
+      },
+      {
+        "edgeId": 3303,
+        "name": "Campus Road",
+        "from": 2797,
+        "to": 2889,
+        "compA": 136,
+        "compB": 137,
+        "len": 47.43
+      },
+      {
+        "edgeId": 3406,
+        "name": "Campus Road",
+        "from": 2889,
+        "to": 2980,
+        "compA": 137,
+        "compB": 140,
+        "len": 30.34
+      },
+      {
+        "edgeId": 3524,
+        "name": "Campus Road",
+        "from": 2988,
+        "to": 3082,
+        "compA": 138,
+        "compB": 141,
+        "len": 35.24
+      },
+      {
+        "edgeId": 3623,
+        "name": "Campus Road",
+        "from": 3073,
+        "to": 3169,
+        "compA": 140,
+        "compB": 143,
+        "len": 49.15
+      },
+      {
+        "edgeId": 3634,
+        "name": "Campus Road",
+        "from": 3082,
+        "to": 3177,
+        "compA": 141,
+        "compB": 144,
+        "len": 68.87
+      },
+      {
+        "edgeId": 3737,
+        "name": "Campus Road",
+        "from": 3169,
+        "to": 3273,
+        "compA": 143,
+        "compB": 147,
+        "len": 17.56
+      },
+      {
+        "edgeId": 3748,
+        "name": "Campus Road",
+        "from": 3177,
+        "to": 3283,
+        "compA": 144,
+        "compB": 110,
+        "len": 7.94
+      },
+      {
+        "edgeId": 3859,
+        "name": "Campus Road",
+        "from": 3273,
+        "to": 3378,
+        "compA": 147,
+        "compB": 148,
+        "len": 12.29
+      },
+      {
+        "edgeId": 3862,
+        "name": "Jalan 17/13",
+        "from": 3274,
+        "to": 3379,
+        "compA": 143,
+        "compB": 147,
+        "len": 15.54
+      },
+      {
+        "edgeId": 3872,
+        "name": "Jalan 17/13",
+        "from": 3284,
+        "to": 3389,
+        "compA": 144,
+        "compB": 110,
+        "len": 15.55
+      },
+      {
+        "edgeId": 3966,
+        "name": "Campus Road",
+        "from": 3378,
+        "to": 3388,
+        "compA": 148,
+        "compB": 110,
+        "len": 14.19
+      },
+      {
+        "edgeId": 3968,
+        "name": "Jalan 17/13",
+        "from": 3379,
+        "to": 3478,
+        "compA": 147,
+        "compB": 148,
+        "len": 15.39
+      },
+      {
+        "edgeId": 5173,
+        "name": "Campus Road",
+        "from": 4443,
+        "to": 4553,
+        "compA": 0,
+        "compB": 152,
+        "len": 10.45
+      },
+      {
+        "edgeId": 5342,
+        "name": "Jalan 16/11",
+        "from": 4610,
+        "to": 4702,
+        "compA": 112,
+        "compB": 6,
+        "len": 1.92
+      },
+      {
+        "edgeId": 5974,
+        "name": "Campus Road",
+        "from": 5204,
+        "to": 5299,
+        "compA": 23,
+        "compB": 76,
+        "len": 28.36
+      },
+      {
+        "edgeId": 6396,
+        "name": "Campus Road",
+        "from": 5579,
+        "to": 5683,
+        "compA": 154,
+        "compB": 155,
+        "len": 12.11
+      },
+      {
+        "edgeId": 6669,
+        "name": "Campus Road",
+        "from": 5822,
+        "to": 5934,
+        "compA": 156,
+        "compB": 53,
+        "len": 38.14
+      },
+      {
+        "edgeId": 6800,
+        "name": "Campus Road",
+        "from": 5934,
+        "to": 6054,
+        "compA": 53,
+        "compB": 91,
+        "len": 37.3
+      },
+      {
+        "edgeId": 6964,
+        "name": "Campus Road",
+        "from": 6070,
+        "to": 6201,
+        "compA": 0,
+        "compB": 7,
+        "len": 3.76
+      },
+      {
+        "edgeId": 7028,
+        "name": "Campus Road",
+        "from": 6119,
+        "to": 6255,
+        "compA": 6,
+        "compB": 92,
+        "len": 6.98
+      },
+      {
+        "edgeId": 7109,
+        "name": "Campus Road",
+        "from": 6195,
+        "to": 6328,
+        "compA": 7,
+        "compB": 0,
+        "len": 14.88
+      },
+      {
+        "edgeId": 7177,
+        "name": "Campus Road",
+        "from": 6255,
+        "to": 6384,
+        "compA": 92,
+        "compB": 94,
+        "len": 13.89
+      },
+      {
+        "edgeId": 8211,
+        "name": "Persiaran Bernas",
+        "from": 7199,
+        "to": 7316,
+        "compA": 0,
+        "compB": 8,
+        "len": 9.91
+      },
+      {
+        "edgeId": 8578,
+        "name": "Campus Road",
+        "from": 7525,
+        "to": 7655,
+        "compA": 25,
+        "compB": 0,
+        "len": 19.55
+      },
+      {
+        "edgeId": 8607,
+        "name": "Campus Road",
+        "from": 7548,
+        "to": 7681,
+        "compA": 96,
+        "compB": 161,
+        "len": 1.14
+      },
+      {
+        "edgeId": 9394,
+        "name": "Campus Road",
+        "from": 8270,
+        "to": 8384,
+        "compA": 117,
+        "compB": 15,
+        "len": 3.13
+      },
+      {
+        "edgeId": 9641,
+        "name": "Campus Road",
+        "from": 8495,
+        "to": 8607,
+        "compA": 61,
+        "compB": 15,
+        "len": 4.29
+      },
+      {
+        "edgeId": 9711,
+        "name": "Campus Road",
+        "from": 8556,
+        "to": 8671,
+        "compA": 0,
+        "compB": 97,
+        "len": 18.1
+      },
+      {
+        "edgeId": 9838,
+        "name": "Campus Road",
+        "from": 8671,
+        "to": 8779,
+        "compA": 97,
+        "compB": 0,
+        "len": 6.35
+      },
+      {
+        "edgeId": 10238,
+        "name": "Campus Road",
+        "from": 9039,
+        "to": 9138,
+        "compA": 0,
+        "compB": 35,
+        "len": 9.47
+      },
+      {
+        "edgeId": 10534,
+        "name": "Campus Road",
+        "from": 9313,
+        "to": 9403,
+        "compA": 32,
+        "compB": 35,
+        "len": 4.56
+      },
+      {
+        "edgeId": 10536,
+        "name": "Campus Road",
+        "from": 9314,
+        "to": 9405,
+        "compA": 68,
+        "compB": 32,
+        "len": 21.38
+      },
+      {
+        "edgeId": 10626,
+        "name": "Campus Road",
+        "from": 9405,
+        "to": 9487,
+        "compA": 32,
+        "compB": 18,
+        "len": 2.12
+      },
+      {
+        "edgeId": 10681,
+        "name": "Campus Road",
+        "from": 9462,
+        "to": 9536,
+        "compA": 0,
+        "compB": 163,
+        "len": 29.85
+      },
+      {
+        "edgeId": 10708,
+        "name": "Campus Road",
+        "from": 9487,
+        "to": 9561,
+        "compA": 18,
+        "compB": 32,
+        "len": 7.87
+      },
+      {
+        "edgeId": 11719,
+        "name": "Campus Road",
+        "from": 10448,
+        "to": 10503,
+        "compA": 0,
+        "compB": 5,
+        "len": 9.63
+      },
+      {
+        "edgeId": 12221,
+        "name": "Campus Road",
+        "from": 10911,
+        "to": 10968,
+        "compA": 14,
+        "compB": 0,
+        "len": 7.63
+      },
+      {
+        "edgeId": 13932,
+        "name": "Campus Road",
+        "from": 12446,
+        "to": 12540,
+        "compA": 0,
+        "compB": 71,
+        "len": 3.48
+      },
+      {
+        "edgeId": 14054,
+        "name": "Campus Road",
+        "from": 12541,
+        "to": 12646,
+        "compA": 0,
+        "compB": 71,
+        "len": 3.29
+      },
+      {
+        "edgeId": 14059,
+        "name": "Campus Road",
+        "from": 12545,
+        "to": 12652,
+        "compA": 0,
+        "compB": 126,
+        "len": 59.55
+      },
+      {
+        "edgeId": 14071,
+        "name": "Campus Road",
+        "from": 12552,
+        "to": 12664,
+        "compA": 168,
+        "compB": 0,
+        "len": 2.67
+      },
+      {
+        "edgeId": 14204,
+        "name": "Campus Road",
+        "from": 12671,
+        "to": 12786,
+        "compA": 10,
+        "compB": 79,
+        "len": 8.34
+      },
+      {
+        "edgeId": 14254,
+        "name": "Campus Road",
+        "from": 12719,
+        "to": 12832,
+        "compA": 30,
+        "compB": 169,
+        "len": 28.74
+      },
+      {
+        "edgeId": 14518,
+        "name": "Campus Road",
+        "from": 12960,
+        "to": 13058,
+        "compA": 0,
+        "compB": 80,
+        "len": 62.83
+      },
+      {
+        "edgeId": 14520,
+        "name": "Campus Road",
+        "from": 12961,
+        "to": 13059,
+        "compA": 0,
+        "compB": 171,
+        "len": 11.51
+      }
+    ],
+    "internalParallelRoads": 88,
+    "pureRoadCorridorEdges": 10982,
+    "pedestrianEvidenceProxyCount": 5530
+  },
+  "phase3": [
+    {
+      "name": "Main Library -> Faculty of Science",
+      "totalDistance": 298.13,
+      "totalEdges": 36,
+      "kinds": {
+        "road": 31,
+        "footpath": 1,
+        "coveredWalkway": 4,
+        "stairway": 0
+      },
+      "roadShare": 86.1,
+      "roadDetails": [
+        {
+          "edgeId": 8835,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8834,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8689,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8547,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8406,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8407,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8463,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8326,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8195,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8067,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7945,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7811,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7683,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7559,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7439,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7299,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7154,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7152,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7296,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7435,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7419,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7282,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7281,
+          "name": "Lengkuk Cendakia",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7418,
+          "name": "Lengkuk Cendakia",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7543,
+          "name": "Lengkuk Cendakia",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7665,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7794,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7928,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8051,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8176,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8305,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "Main Library -> South Campus",
+      "totalDistance": 1082.67,
+      "totalEdges": 87,
+      "kinds": {
+        "road": 61,
+        "footpath": 26,
+        "coveredWalkway": 0,
+        "stairway": 0
+      },
+      "roadShare": 70.1,
+      "roadDetails": [
+        {
+          "edgeId": 8835,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8834,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8689,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8547,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8406,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8407,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8463,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8326,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8195,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8067,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7945,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7811,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7683,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7559,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7439,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7299,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7154,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7152,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7296,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7435,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7419,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7282,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7281,
+          "name": "Lengkuk Cendakia",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7418,
+          "name": "Lengkuk Cendakia",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7543,
+          "name": "Lengkuk Cendakia",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7665,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7794,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7929,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8056,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8183,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8313,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8446,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8588,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8733,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8881,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8915,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8765,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8622,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8481,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8480,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8349,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8220,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8219,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8091,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7969,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7837,
+          "name": "Lingkaran Wawasan",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7836,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 10936,
+          "name": "Susur Panglima",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 11002,
+          "name": "Susur Panglima",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 11064,
+          "name": "Susur Panglima",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 11135,
+          "name": "Susur Panglima",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 11208,
+          "name": "Susur Panglima",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 11278,
+          "name": "Susur Panglima",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 11344,
+          "name": "Susur Panglima",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 11408,
+          "name": "Susur Panglima",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 11470,
+          "name": "Susur Panglima",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 11528,
+          "name": "Susur Panglima",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 11586,
+          "name": "Susur Panglima",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 11644,
+          "name": "Susur Panglima",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 11701,
+          "name": "Susur Panglima",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 11758,
+          "name": "Susur Panglima",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "PJ Gate -> Main Library",
+      "totalDistance": 783.6299999999999,
+      "totalEdges": 43,
+      "kinds": {
+        "road": 34,
+        "footpath": 6,
+        "coveredWalkway": 3,
+        "stairway": 0
+      },
+      "roadShare": 79.1,
+      "roadDetails": [
+        {
+          "edgeId": 4153,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 4252,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 4345,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 4449,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 4561,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 4676,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 4798,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 4922,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 5059,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 5184,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 5292,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 5392,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 5491,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 5589,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 5688,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 5792,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 5895,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 6002,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 6102,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 6205,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 6314,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 6424,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 6548,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 6672,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 6805,
+          "name": "Persiaran Akal",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 6949,
+          "name": "Lingkungan Budi",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7096,
+          "name": "Lingkungan Budi",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7247,
+          "name": "Lingkungan Budi",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 7391,
+          "name": "Lingkungan Budi",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8277,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8408,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8548,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8690,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        },
+        {
+          "edgeId": 8835,
+          "name": "Campus Road",
+          "osmEvidence": false,
+          "provenance": "unknown"
+        }
+      ]
+    },
+    {
+      "name": "FSKTM entrance route",
+      "totalDistance": 1376.0799999999997,
+      "totalEdges": 102,
+      "kinds": {
+        "road": 90,
+        "footpath": 5,
+        "coveredWalkway": 7,
+        "stairway": 0
+      },
+      "roadShare": 88.2,
+      "roadDetails": []
+    }
+  ]
+}

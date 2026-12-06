@@ -1,0 +1,140 @@
+{
+  "stage": "8E-map-layer-audit",
+  "date": "2026-12-05",
+  "compliance": "READ-ONLY — no production files modified",
+  "mapChildren": [
+    {
+      "layer": "OSM campus path network",
+      "component": "Polyline x413",
+      "source": "App.tsx:~968 rendering campusPaths from pathService (src/data/umPaths.json, 413 OSM ways)",
+      "color": "componentId !== undefined ? getComponentColor(componentId) : '#999999' — HSL rainbow, up to 40 distinct colours; dimmed to '#D9DDE3' when a route is active",
+      "width": "5 when no route (full colour); 2 when route active (dimmed); 7 for a selected component pre-route",
+      "visibleByDefault": true,
+      "overlaps": "The SAME physical walkways as the Atlas walking-network overlay (Stage 6B: the 413 OSM ways are the same geometry as Atlas walking edges); overlaps the active route line (the route runs along these paths/roads); when a path is selected its component highlights over the dimmed mesh",
+      "necessaryForNavigation": false,
+      "note": "PRIMARY CAUSE of colourfulness: 40-colour HSL rainbow at width 5 in the default (no-route) view. Tap-to-inspect is a debugging feature, not navigation."
+    },
+    {
+      "layer": "Atlas building footprints",
+      "component": "Polygon x742",
+      "source": "App.tsx:~820 atlasBuildingPolygons (Stage 2, from src/data/atlas/umBuildings.json)",
+      "color": "fill rgba(245,158,11,0.18) amber; stroke #D97706 width 1.5",
+      "width": 1.5,
+      "visibleByDefault": false,
+      "overlaps": "Buildings sit under/over the path network; amber polygons add another colour family when toggled on",
+      "necessaryForNavigation": false
+    },
+    {
+      "layer": "Atlas walking network",
+      "component": "Polyline x~1848 merged chains",
+      "source": "App.tsx:~836 atlasWalkingPolylines (Stage 1, from src/data/atlas/umGraph.json walking edges)",
+      "color": "#7C3AED violet, width 2.5, zIndex -1",
+      "width": 2.5,
+      "visibleByDefault": false,
+      "overlaps": "DUPLICATE GEOMETRY: renders the same walkways as the OSM campusPaths layer (Stage 6B confirmed 0 unmatched ways in corridors; the 413 ways match Atlas nodes exactly). When toggled on, two parallel lines draw the same path.",
+      "necessaryForNavigation": false
+    },
+    {
+      "layer": "Campus boundary",
+      "component": "Polyline x5 rings",
+      "source": "App.tsx:~855 campusBoundaryRings (src/data/umCampusBoundary.json, OSM relation 4046604)",
+      "color": "#7A8AA0 grey, dashed [6,6], width 1.5",
+      "width": 1.5,
+      "visibleByDefault": true,
+      "overlaps": "No functional overlap; 5 rings of campus outline at low visual weight",
+      "necessaryForNavigation": false,
+      "note": "Cosmetic context; acceptable but not needed for navigation."
+    },
+    {
+      "layer": "Tactile survey overlay",
+      "component": "Polyline x24",
+      "source": "App.tsx:~861 tactileSurveyPaths (src/data/umTactileSurveyDraft.json, 24 field-verified paths)",
+      "color": "#22D3EE cyan, width 4 (6 for nearest)",
+      "width": "4/6",
+      "visibleByDefault": false,
+      "overlaps": "Cyan lines sit on the same corridors as the OSM/dimmed network and the route",
+      "necessaryForNavigation": false,
+      "note": "Correctly optional (default OFF since bug-fix stage)."
+    },
+    {
+      "layer": "Nearest tactile marker",
+      "component": "Marker",
+      "source": "App.tsx:~1065 nearestTactile state",
+      "color": "cyan pin",
+      "visibleByDefault": false,
+      "overlaps": "Appears near route markers when both active",
+      "necessaryForNavigation": false
+    },
+    {
+      "layer": "Demo location marker",
+      "component": "Marker",
+      "source": "App.tsx:~1078 useDemoLocation",
+      "color": "blue pin",
+      "visibleByDefault": "true in demo mode (test feature)",
+      "overlaps": "Duplicated with the route start marker (also blue) when a route is active in demo mode — TWO blue pins at the same location",
+      "necessaryForNavigation": false,
+      "note": "DUPLICATE MARKER: route-start marker and demo marker render together at identical coordinates."
+    },
+    {
+      "layer": "Destination marker (building centre)",
+      "component": "Marker",
+      "source": "App.tsx:~1088 selectedDestination",
+      "color": "red pin",
+      "visibleByDefault": "when destination selected",
+      "overlaps": "Sits at the building centre while the route ends at the entrance node (may be up to ~40 m apart — two visual endpoints)",
+      "necessaryForNavigation": true
+    },
+    {
+      "layer": "Active navigation route",
+      "component": "Polyline",
+      "source": "App.tsx:~1100 route.coordinates (Atlas routing)",
+      "color": "#1769FF blue, width 6, zIndex 5",
+      "width": 6,
+      "visibleByDefault": "when route calculated",
+      "overlaps": "Drawn OVER the dimmed OSM network (same corridors) — correct layering",
+      "necessaryForNavigation": true
+    },
+    {
+      "layer": "Route start marker",
+      "component": "Marker",
+      "source": "App.tsx:~1113 route && activeCoordinates",
+      "color": "blue pin",
+      "visibleByDefault": "when route active",
+      "overlaps": "DUPLICATE with demo-location marker in demo mode",
+      "necessaryForNavigation": true
+    }
+  ],
+  "rootCauses": {
+    "multipleParallelWalkwayLines": [
+      "OSM campusPaths layer (413 polylines) and the Atlas walking-network toggle (1848 chains) render the SAME physical walkways — two overlays of identical geometry when the toggle is on (Stage 6B measured: the 413 OSM ways are exactly the Atlas walking-edge geometry).",
+      "The active route polyline runs along the same corridors as the (dimmed) OSM network — geometrically parallel lines by design, but the grey mesh keeps full 413-polyline density even under a route."
+    ],
+    "excessiveColours": [
+      "PRIMARY: the OSM path network uses getComponentColor — an HSL rainbow of up to 40 distinct colours at width 5 in the default (no-route) view. This debugging/inspection colouring is the dominant source of visual noise.",
+      "Secondary: amber building polygons (toggle), violet Atlas walking (toggle), cyan tactile (toggle) add colour families when enabled.",
+      "The neutral target is only reached while a route is active (dimming); the DEFAULT app-open view is the rainbow."
+    ],
+    "unnecessaryOverlaysTogether": [
+      "Campus boundary (5 dashed rings) renders unconditionally alongside the path network — harmless but unnecessary for navigation.",
+      "In demo mode, the demo marker + route start marker duplicate."
+    ],
+    "duplicateFeatureRendering": [
+      "OSM campusPaths ≡ Atlas walking network (identical geometry, two render paths).",
+      "Demo-location marker ≡ route-start marker (identical coordinates, both blue, shown together)."
+    }
+  },
+  "defaultViewState": {
+    "onAppOpen": [
+      "OSM path network: 413 rainbow polylines, width 5 — VISIBLE",
+      "Campus boundary: 5 dashed grey rings — VISIBLE",
+      "All accessibility toggles: OFF (correct)",
+      "Demo marker if demo mode"
+    ],
+    "withActiveRoute": [
+      "OSM network dimmed to grey width 2 (correct)",
+      "Route: single bold blue line (correct)",
+      "Start + destination markers (correct; start duplicates demo marker)",
+      "Campus boundary still visible (unnecessary)"
+    ]
+  }
+}

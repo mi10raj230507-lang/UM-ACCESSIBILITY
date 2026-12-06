@@ -1,0 +1,23 @@
+{
+  "i1": {
+    "snapBefore": 2.63,
+    "snapAfter": 4.66,
+    "routeBefore": 12.7,
+    "routeAfter": 14.5,
+    "snapIdentical": true
+  },
+  "i3": {
+    "instructionsBefore": 19,
+    "instructionsAfter": 18,
+    "merged": 3
+  },
+  "i4": {
+    "continueCards": 2
+  },
+  "routeIdentity": {
+    "fsktmIdentical": true,
+    "libSciIdentical": true
+  },
+  "pass": 44,
+  "fail": 0
+}

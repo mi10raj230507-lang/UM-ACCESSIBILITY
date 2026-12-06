@@ -1,56 +1,49 @@
-# Welcome to your Expo app 👋
+# UM ACCESS
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Accessible campus navigation app for Universiti Malaya (Expo / React Native / TypeScript).
 
-## Get started
+The app shows the campus pedestrian network, wheelchair-aware routing, and a
+tactile-paving mapping layer (way segments and infrastructure nodes) derived
+from OpenStreetMap data.
 
-1. Install dependencies
+## Data Limitations and Reliability
 
-   ```bash
-   npm install
-   ```
+The tactile-paving mapping in this app is built from OpenStreetMap (OSM) data.
+The following limitations apply and are also surfaced in the app's map legend,
+marker callouts, and coverage card.
 
-2. Start the app
+**Dataset composition (snapshot of 2 December 2026):**
 
-   ```bash
-   npx expo start
-   ```
+1. The expanded pedestrian dataset (`src/data/umPaths.new.json`) contains
+   2,058 ways:
+   - 44 tagged `tactile_paving=yes`
+   - 9 tagged `tactile_paving=no`
+   - 2,005 without an explicit `tactile_paving` tag
 
-In the output, you'll find options to open the app in a
+2. The tactile node dataset (`src/data/umTactileNodes.json`) contains 354
+   nodes:
+   - 8 tagged `yes`
+   - 18 tagged `no`
+   - 328 without an explicit `tactile_paving` tag
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+**Interpreting the data:**
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+3. Untagged means the OpenStreetMap data does not provide an explicit tactile
+   paving value. It does **NOT** mean tactile paving is physically absent.
 
-## Get a fresh project
+4. The displayed tactile information is derived from OpenStreetMap tags and
+   has not been physically verified on the ground.
 
-When you're ready, run:
+5. The campus boundary is based on OpenStreetMap relation 4046604. It is
+   useful for approximate campus-area classification, but it is not an
+   authoritative land or property boundary.
 
-```bash
-npm run reset-project
-```
+6. The five suggested survey-priority areas are heuristic suggestions based
+   on sparse mapping data. They are not confirmed accessibility problems or
+   verified unsafe locations.
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+7. The dataset snapshot was retrieved on 2 December 2026. OpenStreetMap data
+   may change over time.
 
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+8. Future improvements may include physical field verification, broader
+   mapping coverage, and periodic dataset updates.

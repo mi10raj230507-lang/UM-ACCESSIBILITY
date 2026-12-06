@@ -1,0 +1,16 @@
+{
+  "i3": {
+    "reviewedRoutes": 3,
+    "mergedPairsTotal": "per-route",
+    "directionsOrdered": true
+  },
+  "i4": {
+    "cardCounts": {
+      "fsktm": 2
+    },
+    "midpointOnRoute": true,
+    "exactDistances": true
+  },
+  "pass": 72,
+  "fail": 0
+}

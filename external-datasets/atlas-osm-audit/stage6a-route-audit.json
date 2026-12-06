@@ -1,0 +1,708 @@
+{
+  "routes": [
+    {
+      "label": "1. Main Library -> Faculty of Science",
+      "reachable": true,
+      "distance": 365.9,
+      "edges": 45,
+      "byKind": {
+        "road": 10,
+        "footpath": 23,
+        "coveredWalkway": 12,
+        "stairway": 0
+      },
+      "roadPct": 22.2,
+      "pedPct": 77.8,
+      "osmMatched": 33,
+      "atlasOnly": 12,
+      "eligibilityDistance": {
+        "confirmed": 0,
+        "caution": 365.9
+      },
+      "provenance": {
+        "osmDerived": 33,
+        "unknown": 12
+      },
+      "roadRunsTotal": 3,
+      "longestRoadRun": 21.1,
+      "topRoadRuns": [
+        {
+          "length": 21.1,
+          "edgeIds": [
+            6841,
+            6849,
+            6714,
+            6580,
+            6453
+          ],
+          "names": [
+            "Campus Road"
+          ],
+          "start": {
+            "lat": 3.1206224,
+            "lon": 101.6536963
+          },
+          "end": {
+            "lat": 3.1207114,
+            "lon": 101.6536577
+          },
+          "anyOsmMatch": false
+        },
+        {
+          "length": 13.3,
+          "edgeIds": [
+            8886,
+            9025,
+            9156
+          ],
+          "names": [
+            "Campus Road"
+          ],
+          "start": {
+            "lat": 3.1229032,
+            "lon": 101.6536943
+          },
+          "end": {
+            "lat": 3.1230142,
+            "lon": 101.6537403
+          },
+          "anyOsmMatch": false
+        },
+        {
+          "length": 5,
+          "edgeIds": [
+            6702,
+            6835
+          ],
+          "names": [
+            "Campus Road"
+          ],
+          "start": {
+            "lat": 3.1204427,
+            "lon": 101.653681
+          },
+          "end": {
+            "lat": 3.1204853,
+            "lon": 101.6536968
+          },
+          "anyOsmMatch": false
+        }
+      ],
+      "roadEdgesWithoutNearbyWalkAlt": 0,
+      "roadNoAltSample": [],
+      "transitions": 6,
+      "status": "includes-unverified-edges",
+      "snapDistance": {
+        "start": 32.9
+      }
+    },
+    {
+      "label": "2. Main Library -> South Campus",
+      "reachable": true,
+      "distance": 697.3,
+      "edges": 77,
+      "byKind": {
+        "road": 34,
+        "footpath": 16,
+        "coveredWalkway": 27,
+        "stairway": 0
+      },
+      "roadPct": 44.2,
+      "pedPct": 55.8,
+      "osmMatched": 41,
+      "atlasOnly": 36,
+      "eligibilityDistance": {
+        "confirmed": 0,
+        "caution": 697.3
+      },
+      "provenance": {
+        "osmDerived": 41,
+        "unknown": 36
+      },
+      "roadRunsTotal": 3,
+      "longestRoadRun": 210.2,
+      "topRoadRuns": [
+        {
+          "length": 210.2,
+          "edgeIds": [
+            7470,
+            7469,
+            7584,
+            7705,
+            7834,
+            7965,
+            8085,
+            8211,
+            8341,
+            8473,
+            8617,
+            8761,
+            8912,
+            9049,
+            9181,
+            9056,
+            8918,
+            8768,
+            8627,
+            8488,
+            8357,
+            8229,
+            8101,
+            7979,
+            7849,
+            7716,
+            7595
+          ],
+          "names": [
+            "Lengkok Bahasa",
+            "Persiaran Bernas"
+          ],
+          "start": {
+            "lat": 3.1225808,
+            "lon": 101.6515884
+          },
+          "end": {
+            "lat": 3.1222033,
+            "lon": 101.650806
+          },
+          "anyOsmMatch": false
+        },
+        {
+          "length": 21.1,
+          "edgeIds": [
+            6841,
+            6849,
+            6714,
+            6580,
+            6453
+          ],
+          "names": [
+            "Campus Road"
+          ],
+          "start": {
+            "lat": 3.1206224,
+            "lon": 101.6536963
+          },
+          "end": {
+            "lat": 3.1207114,
+            "lon": 101.6536577
+          },
+          "anyOsmMatch": false
+        },
+        {
+          "length": 5,
+          "edgeIds": [
+            6702,
+            6835
+          ],
+          "names": [
+            "Campus Road"
+          ],
+          "start": {
+            "lat": 3.1204427,
+            "lon": 101.653681
+          },
+          "end": {
+            "lat": 3.1204853,
+            "lon": 101.6536968
+          },
+          "anyOsmMatch": false
+        }
+      ],
+      "roadEdgesWithoutNearbyWalkAlt": 9,
+      "roadNoAltSample": [
+        {
+          "edgeId": 8761,
+          "name": "Persiaran Bernas",
+          "length": 4.74,
+          "coords": {
+            "from": [
+              3.1230354,
+              101.6511054
+            ],
+            "to": [
+              3.1230607,
+              101.651071
+            ]
+          }
+        },
+        {
+          "edgeId": 8912,
+          "name": "Persiaran Bernas",
+          "length": 3.65,
+          "coords": {
+            "from": [
+              3.1230607,
+              101.651071
+            ],
+            "to": [
+              3.1230761,
+              101.651042
+            ]
+          }
+        },
+        {
+          "edgeId": 9049,
+          "name": "Persiaran Bernas",
+          "length": 4.13,
+          "coords": {
+            "from": [
+              3.1230761,
+              101.651042
+            ],
+            "to": [
+              3.1230788,
+              101.6510049
+            ]
+          }
+        },
+        {
+          "edgeId": 9181,
+          "name": "Persiaran Bernas",
+          "length": 3.93,
+          "coords": {
+            "from": [
+              3.1230788,
+              101.6510049
+            ],
+            "to": [
+              3.1230706,
+              101.6509705
+            ]
+          }
+        },
+        {
+          "edgeId": 9056,
+          "name": "Persiaran Bernas",
+          "length": 5.61,
+          "coords": {
+            "from": [
+              3.1230462,
+              101.6509262
+            ],
+            "to": [
+              3.1230706,
+              101.6509705
+            ]
+          }
+        }
+      ],
+      "transitions": 6,
+      "status": "includes-unverified-edges",
+      "snapDistance": {
+        "start": 0
+      }
+    },
+    {
+      "label": "3. PJ Gate -> Main Library",
+      "reachable": true,
+      "distance": 787,
+      "edges": 45,
+      "byKind": {
+        "road": 14,
+        "footpath": 28,
+        "coveredWalkway": 3,
+        "stairway": 0
+      },
+      "roadPct": 31.1,
+      "pedPct": 68.9,
+      "osmMatched": 31,
+      "atlasOnly": 14,
+      "eligibilityDistance": {
+        "confirmed": 0,
+        "caution": 787
+      },
+      "provenance": {
+        "osmDerived": 31,
+        "unknown": 14
+      },
+      "roadRunsTotal": 2,
+      "longestRoadRun": 118.8,
+      "topRoadRuns": [
+        {
+          "length": 118.8,
+          "edgeIds": [
+            6314,
+            6424,
+            6548,
+            6672,
+            6805,
+            6949,
+            7096,
+            7247,
+            7391
+          ],
+          "names": [
+            "Persiaran Akal",
+            "Lingkungan Budi"
+          ],
+          "start": {
+            "lat": 3.1188141,
+            "lon": 101.6544681
+          },
+          "end": {
+            "lat": 3.1198745,
+            "lon": 101.6546196
+          },
+          "anyOsmMatch": false
+        },
+        {
+          "length": 47.3,
+          "edgeIds": [
+            8277,
+            8408,
+            8548,
+            8690,
+            8835
+          ],
+          "names": [
+            "Campus Road"
+          ],
+          "start": {
+            "lat": 3.1206518,
+            "lon": 101.6544239
+          },
+          "end": {
+            "lat": 3.1204857,
+            "lon": 101.6541441
+          },
+          "anyOsmMatch": false
+        }
+      ],
+      "roadEdgesWithoutNearbyWalkAlt": 2,
+      "roadNoAltSample": [
+        {
+          "edgeId": 8690,
+          "name": "Campus Road",
+          "length": 22.24,
+          "coords": {
+            "from": [
+              3.1206117,
+              101.6543412
+            ],
+            "to": [
+              3.1206161,
+              101.6541412
+            ]
+          }
+        },
+        {
+          "edgeId": 8835,
+          "name": "Campus Road",
+          "length": 14.42,
+          "coords": {
+            "from": [
+              3.1206161,
+              101.6541412
+            ],
+            "to": [
+              3.1204857,
+              101.6541441
+            ]
+          }
+        }
+      ],
+      "transitions": 3,
+      "status": "includes-unverified-edges",
+      "snapDistance": {
+        "start": 0
+      }
+    },
+    {
+      "label": "4. Demo -> FSKTM Block B",
+      "reachable": true,
+      "distance": 1489.6,
+      "edges": 101,
+      "byKind": {
+        "road": 7,
+        "footpath": 56,
+        "coveredWalkway": 38,
+        "stairway": 0
+      },
+      "roadPct": 6.9,
+      "pedPct": 93.1,
+      "osmMatched": 94,
+      "atlasOnly": 7,
+      "eligibilityDistance": {
+        "confirmed": 0,
+        "caution": 1489.6
+      },
+      "provenance": {
+        "osmDerived": 94,
+        "unknown": 7
+      },
+      "roadRunsTotal": 1,
+      "longestRoadRun": 116.1,
+      "topRoadRuns": [
+        {
+          "length": 116.1,
+          "edgeIds": [
+            11592,
+            11648,
+            11703,
+            11762,
+            11827,
+            11891,
+            11955
+          ],
+          "names": [
+            "Lingkaran Wawasan",
+            "Campus Road"
+          ],
+          "start": {
+            "lat": 3.1277076,
+            "lon": 101.6501289
+          },
+          "end": {
+            "lat": 3.1285721,
+            "lon": 101.6504308
+          },
+          "anyOsmMatch": false
+        }
+      ],
+      "roadEdgesWithoutNearbyWalkAlt": 0,
+      "roadNoAltSample": [],
+      "transitions": 2,
+      "status": "includes-unverified-edges",
+      "snapDistance": {
+        "start": 0
+      }
+    },
+    {
+      "label": "5. Main Library -> Ar-Rahman Mosque",
+      "reachable": true,
+      "distance": 1392.8,
+      "edges": 104,
+      "byKind": {
+        "road": 9,
+        "footpath": 86,
+        "coveredWalkway": 9,
+        "stairway": 0
+      },
+      "roadPct": 8.7,
+      "pedPct": 91.3,
+      "osmMatched": 87,
+      "atlasOnly": 17,
+      "eligibilityDistance": {
+        "confirmed": 0,
+        "caution": 1392.8
+      },
+      "provenance": {
+        "osmDerived": 87,
+        "unknown": 17
+      },
+      "roadRunsTotal": 3,
+      "longestRoadRun": 55.3,
+      "topRoadRuns": [
+        {
+          "length": 55.3,
+          "edgeIds": [
+            10518,
+            10517,
+            10606,
+            10686,
+            10765
+          ],
+          "names": [
+            "Campus Road",
+            "Lingkungan Budi",
+            "Lengkungan Budi"
+          ],
+          "start": {
+            "lat": 3.1188093,
+            "lon": 101.6616266
+          },
+          "end": {
+            "lat": 3.1188191,
+            "lon": 101.6620902
+          },
+          "anyOsmMatch": false
+        },
+        {
+          "length": 42.8,
+          "edgeIds": [
+            11437,
+            11496,
+            11554
+          ],
+          "names": [
+            "Campus Road"
+          ],
+          "start": {
+            "lat": 3.1187095,
+            "lon": 101.6629491
+          },
+          "end": {
+            "lat": 3.1183275,
+            "lon": 101.6629756
+          },
+          "anyOsmMatch": false
+        },
+        {
+          "length": 4.1,
+          "edgeIds": [
+            7648
+          ],
+          "names": [
+            "Campus Road"
+          ],
+          "start": {
+            "lat": 3.1190619,
+            "lon": 101.6568259
+          },
+          "end": {
+            "lat": 3.1190245,
+            "lon": 101.6568275
+          },
+          "anyOsmMatch": false
+        }
+      ],
+      "roadEdgesWithoutNearbyWalkAlt": 2,
+      "roadNoAltSample": [
+        {
+          "edgeId": 10606,
+          "name": "Lingkungan Budi",
+          "length": 21.92,
+          "coords": {
+            "from": [
+              3.1188124,
+              101.6617491
+            ],
+            "to": [
+              3.1188155,
+              101.6619463
+            ]
+          }
+        },
+        {
+          "edgeId": 11496,
+          "name": "Campus Road",
+          "length": 9.02,
+          "coords": {
+            "from": [
+              3.1185315,
+              101.6629401
+            ],
+            "to": [
+              3.1184499,
+              101.6629416
+            ]
+          }
+        }
+      ],
+      "transitions": 6,
+      "status": "includes-unverified-edges",
+      "snapDistance": {
+        "start": 0
+      }
+    },
+    {
+      "label": "6. Main Library -> Faculty of Engineering",
+      "reachable": true,
+      "distance": 557,
+      "edges": 51,
+      "byKind": {
+        "road": 15,
+        "footpath": 28,
+        "coveredWalkway": 8,
+        "stairway": 0
+      },
+      "roadPct": 29.4,
+      "pedPct": 70.6,
+      "osmMatched": 33,
+      "atlasOnly": 18,
+      "eligibilityDistance": {
+        "confirmed": 0,
+        "caution": 557
+      },
+      "provenance": {
+        "osmDerived": 33,
+        "unknown": 18
+      },
+      "roadRunsTotal": 1,
+      "longestRoadRun": 152.6,
+      "topRoadRuns": [
+        {
+          "length": 152.6,
+          "edgeIds": [
+            7391,
+            7247,
+            7246,
+            7390,
+            7518,
+            7528,
+            7399,
+            7255,
+            7103,
+            6954,
+            6953,
+            7101,
+            7116,
+            6965,
+            6964
+          ],
+          "names": [
+            "Lingkungan Budi",
+            "Campus Road"
+          ],
+          "start": {
+            "lat": 3.1197092,
+            "lon": 101.6546066
+          },
+          "end": {
+            "lat": 3.1187283,
+            "lon": 101.654922
+          },
+          "anyOsmMatch": false
+        }
+      ],
+      "roadEdgesWithoutNearbyWalkAlt": 0,
+      "roadNoAltSample": [],
+      "transitions": 2,
+      "status": "includes-unverified-edges",
+      "snapDistance": {
+        "start": 32.9
+      }
+    }
+  ],
+  "detours": {
+    "1. Main Library -> Faculty of Science": {
+      "straightLine": 316,
+      "route": 365.9,
+      "factor": 1.16
+    },
+    "2. Main Library -> South Campus": {
+      "straightLine": 374.3,
+      "route": 697.3,
+      "factor": 1.86
+    },
+    "3. PJ Gate -> Main Library": {
+      "straightLine": 603.1,
+      "route": 787,
+      "factor": 1.3
+    },
+    "4. Demo -> FSKTM Block B": {
+      "straightLine": 1048.8,
+      "route": 1489.6,
+      "factor": 1.42
+    },
+    "5. Main Library -> Ar-Rahman Mosque": {
+      "straightLine": 1018.8,
+      "route": 1392.8,
+      "factor": 1.37
+    },
+    "6. Main Library -> Faculty of Engineering": {
+      "straightLine": 318.8,
+      "route": 557,
+      "factor": 1.75
+    }
+  },
+  "destinations": {
+    "mainLibrary": "Perpustakaan Utama (Main Library)",
+    "science": "Faculty of Science",
+    "south": "Bangunan Anggerik",
+    "fsktm": "FSKTM Block B (M15)",
+    "mosque": "Ar-Rahman Mosque",
+    "engineering": "Faculty of Engineering"
+  }
+}

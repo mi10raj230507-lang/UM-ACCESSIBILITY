@@ -1,0 +1,253 @@
+{
+  "corridors": {
+    "A. Persiaran Bernas (Main Library -> South Campus)": {
+      "bbox": {
+        "minLon": 101.64961000000001,
+        "maxLon": 101.65279,
+        "minLat": 3.121,
+        "maxLat": 3.12378
+      },
+      "osmWaysInArea": 81,
+      "unmatchedCount": 0,
+      "connectableBothEnds": 0,
+      "connectableLoose": 0,
+      "atlasWalkEdgesInArea": 160,
+      "candidates": [],
+      "allUnmatched": []
+    },
+    "B. Persiaran Akal (PJ Gate exit)": {
+      "bbox": {
+        "minLon": 101.65327,
+        "maxLon": 101.65581999999999,
+        "minLat": 3.11761,
+        "maxLat": 3.12107
+      },
+      "osmWaysInArea": 105,
+      "unmatchedCount": 1,
+      "connectableBothEnds": 1,
+      "connectableLoose": 0,
+      "atlasWalkEdgesInArea": 355,
+      "candidates": [
+        {
+          "wayId": 1582698005,
+          "highway": "footway",
+          "length": 22.1,
+          "first": [
+            101.6554865,
+            3.1187704
+          ],
+          "last": [
+            101.6555,
+            3.1189688
+          ],
+          "snapA": {
+            "node": 6331,
+            "distance": 10.5
+          },
+          "snapB": {
+            "node": 6195,
+            "distance": 0
+          },
+          "connectableBothEnds": true
+        }
+      ],
+      "allUnmatched": [
+        {
+          "wayId": 1582698005,
+          "highway": "footway",
+          "length": 22.1,
+          "vertexCount": 2,
+          "first": [
+            101.6554865,
+            3.1187704
+          ],
+          "last": [
+            101.6555,
+            3.1189688
+          ],
+          "snapA": {
+            "node": 6331,
+            "distance": 10.5
+          },
+          "snapB": {
+            "node": 6195,
+            "distance": 0
+          },
+          "connectableBothEnds": true,
+          "connectableLoose": true
+        }
+      ]
+    },
+    "C. Lingkungan Budi (Main Library -> Engineering)": {
+      "bbox": {
+        "minLon": 101.65341000000001,
+        "maxLon": 101.65612,
+        "minLat": 3.11753,
+        "maxLat": 3.12091
+      },
+      "osmWaysInArea": 90,
+      "unmatchedCount": 1,
+      "connectableBothEnds": 1,
+      "connectableLoose": 0,
+      "atlasWalkEdgesInArea": 346,
+      "candidates": [
+        {
+          "wayId": 1582698005,
+          "highway": "footway",
+          "length": 22.1,
+          "first": [
+            101.6554865,
+            3.1187704
+          ],
+          "last": [
+            101.6555,
+            3.1189688
+          ],
+          "snapA": {
+            "node": 6331,
+            "distance": 10.5
+          },
+          "snapB": {
+            "node": 6195,
+            "distance": 0
+          },
+          "connectableBothEnds": true
+        }
+      ],
+      "allUnmatched": [
+        {
+          "wayId": 1582698005,
+          "highway": "footway",
+          "length": 22.1,
+          "vertexCount": 2,
+          "first": [
+            101.6554865,
+            3.1187704
+          ],
+          "last": [
+            101.6555,
+            3.1189688
+          ],
+          "snapA": {
+            "node": 6331,
+            "distance": 10.5
+          },
+          "snapB": {
+            "node": 6195,
+            "distance": 0
+          },
+          "connectableBothEnds": true,
+          "connectableLoose": true
+        }
+      ]
+    }
+  },
+  "engineering": {
+    "current": {
+      "distance": 475.3,
+      "edges": 37,
+      "kinds": {
+        "road": 20,
+        "footpath": 6,
+        "coveredWalkway": 11,
+        "stairway": 0
+      },
+      "edgeIds": [
+        8835,
+        8690,
+        8548,
+        8408,
+        8277,
+        8144,
+        8024,
+        7899,
+        7900,
+        8023,
+        7898,
+        7769,
+        7643,
+        7521,
+        7391,
+        7247,
+        7246,
+        7390,
+        7518,
+        7528,
+        7399,
+        7255,
+        7103,
+        6954,
+        6953,
+        7101,
+        7116,
+        6965,
+        6964,
+        7114,
+        7112,
+        6959,
+        6811,
+        6676,
+        6677,
+        6814,
+        6962
+      ]
+    },
+    "alternative": {
+      "distance": 631.5,
+      "edges": 39,
+      "kinds": {
+        "road": 10,
+        "footpath": 18,
+        "coveredWalkway": 11,
+        "stairway": 0
+      },
+      "edgeIds": [
+        8835,
+        8690,
+        8548,
+        8408,
+        8277,
+        8144,
+        8024,
+        7899,
+        7900,
+        8023,
+        7898,
+        7769,
+        7643,
+        7521,
+        7520,
+        7641,
+        7767,
+        7903,
+        7908,
+        7772,
+        7645,
+        7522,
+        7392,
+        7251,
+        7099,
+        6952,
+        6953,
+        7101,
+        7116,
+        6965,
+        6964,
+        7114,
+        7112,
+        6959,
+        6811,
+        6676,
+        6677,
+        6814,
+        6962
+      ]
+    },
+    "altNames": [
+      "Campus Road",
+      "Covered Walkway / Shortcut",
+      "Campus Footpath"
+    ],
+    "altMatched": 26
+  }
+}

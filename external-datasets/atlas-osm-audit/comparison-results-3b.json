@@ -1,0 +1,3011 @@
+{
+  "metadata": {
+    "stage": "3B",
+    "generatedAt": "2026-12-05T03:50:01.069Z",
+    "atlasGraphFile": "src/data/atlas/umGraph.json",
+    "osmPathsFile": "src/data/umPaths.new.json (expanded dataset)",
+    "atlasWalkingEdges": 6474,
+    "osmWays": 2058,
+    "osmSegments": 8304,
+    "method": "same as Stage 3: max endpoint distance to nearest OSM segment, thresholds 2/5/10/15 m, grid-accelerated"
+  },
+  "geographicOverlap": {
+    "osmBbox": {
+      "south": 3.0991989,
+      "west": 101.6301674,
+      "north": 3.1435457,
+      "east": 101.6784816
+    },
+    "atlasBbox": {
+      "south": 3.104076,
+      "west": 101.6301674,
+      "north": 3.1416572,
+      "east": 101.6722609
+    },
+    "intersectionBbox": {
+      "south": 3.104076,
+      "west": 101.6301674,
+      "north": 3.1416572,
+      "east": 101.6722609
+    },
+    "osmBboxAreaDeg2": 0.002143,
+    "atlasBboxAreaDeg2": 0.001582,
+    "intersectionAreaDeg2": 0.001582,
+    "intersectionPctOfOsmBbox": 73.8,
+    "intersectionPctOfAtlasBbox": 100
+  },
+  "atlasWalkingEdgeCoverage": {
+    "2m": {
+      "matchedEdges": 5975,
+      "percentage": 92.3
+    },
+    "5m": {
+      "matchedEdges": 6036,
+      "percentage": 93.2
+    },
+    "10m": {
+      "matchedEdges": 6157,
+      "percentage": 95.1
+    },
+    "15m": {
+      "matchedEdges": 6211,
+      "percentage": 95.9
+    }
+  },
+  "atlasEdgeClassification": {
+    "strongOverlap": {
+      "count": 5975,
+      "percentage": 92.3
+    },
+    "possibleOverlap": {
+      "count": 236,
+      "percentage": 3.6
+    },
+    "noOsmMatch": {
+      "count": 263,
+      "percentage": 4.1
+    },
+    "noOsmMatchInsideOsmBbox": 263,
+    "noOsmMatchOutsideOsmBbox": 0
+  },
+  "osmWayCoverage": {
+    "counts": {
+      "covered": 1502,
+      "partially-covered": 32,
+      "not-covered": 524
+    },
+    "percentages": {
+      "covered": 73,
+      "partiallyCovered": 1.6,
+      "notCovered": 25.5
+    },
+    "osmOnlyWaysCount": 556,
+    "osmOnlyWaysOfWhichInFullAtlasGraph": 30,
+    "osmOnlyWaysTrulyAbsentFromAtlas": 526
+  },
+  "duplicates": {
+    "parallelEdgeNodePairs": [
+      {
+        "nodePair": "12183:12272",
+        "count": 2
+      },
+      {
+        "nodePair": "12272:12366",
+        "count": 2
+      }
+    ],
+    "coincidentCoordinateSegments": [
+      {
+        "segment": "101.6493757,3.1297895|101.6494780,3.1298647",
+        "edgeIds": [
+          13634,
+          13636
+        ]
+      },
+      {
+        "segment": "101.6493356,3.1298446|101.6493757,3.1297895",
+        "edgeIds": [
+          13738,
+          13739
+        ]
+      }
+    ]
+  },
+  "walkingComponentAnalysis": {
+    "totalComponents": 190,
+    "giantComponentNodes": 4442,
+    "sizeDistribution": {
+      "1": 0,
+      "2-5": 116,
+      "6-20": 50,
+      "21-100": 20,
+      "101+": 4
+    },
+    "smallest": 2,
+    "componentsConnectedViaFullGraph": 189,
+    "componentsIsolatedEvenInFullGraph": 0,
+    "fullGraphComponents": 1,
+    "topComponents": [
+      {
+        "rank": 1,
+        "nodeCount": 4442,
+        "center": {
+          "longitude": 101.655581,
+          "latitude": 3.117675
+        },
+        "connectedInFullGraph": true,
+        "isGiant": true
+      },
+      {
+        "rank": 2,
+        "nodeCount": 149,
+        "center": {
+          "longitude": 101.659729,
+          "latitude": 3.10781
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 3,
+        "nodeCount": 108,
+        "center": {
+          "longitude": 101.642611,
+          "latitude": 3.109067
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 4,
+        "nodeCount": 104,
+        "center": {
+          "longitude": 101.656945,
+          "latitude": 3.129559
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 5,
+        "nodeCount": 70,
+        "center": {
+          "longitude": 101.652494,
+          "latitude": 3.118851
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 6,
+        "nodeCount": 61,
+        "center": {
+          "longitude": 101.660214,
+          "latitude": 3.122767
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 7,
+        "nodeCount": 55,
+        "center": {
+          "longitude": 101.642567,
+          "latitude": 3.128597
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 8,
+        "nodeCount": 50,
+        "center": {
+          "longitude": 101.655475,
+          "latitude": 3.117801
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 9,
+        "nodeCount": 46,
+        "center": {
+          "longitude": 101.651152,
+          "latitude": 3.122382
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 10,
+        "nodeCount": 46,
+        "center": {
+          "longitude": 101.660845,
+          "latitude": 3.139927
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 11,
+        "nodeCount": 42,
+        "center": {
+          "longitude": 101.649353,
+          "latitude": 3.129759
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 12,
+        "nodeCount": 40,
+        "center": {
+          "longitude": 101.634124,
+          "latitude": 3.12335
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 13,
+        "nodeCount": 36,
+        "center": {
+          "longitude": 101.654109,
+          "latitude": 3.109516
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 14,
+        "nodeCount": 36,
+        "center": {
+          "longitude": 101.651448,
+          "latitude": 3.124948
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 15,
+        "nodeCount": 36,
+        "center": {
+          "longitude": 101.662828,
+          "latitude": 3.11801
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 16,
+        "nodeCount": 35,
+        "center": {
+          "longitude": 101.65944,
+          "latitude": 3.117315
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 17,
+        "nodeCount": 31,
+        "center": {
+          "longitude": 101.639062,
+          "latitude": 3.108599
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 18,
+        "nodeCount": 30,
+        "center": {
+          "longitude": 101.645456,
+          "latitude": 3.121269
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 19,
+        "nodeCount": 30,
+        "center": {
+          "longitude": 101.654101,
+          "latitude": 3.124896
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 20,
+        "nodeCount": 28,
+        "center": {
+          "longitude": 101.638124,
+          "latitude": 3.12749
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 21,
+        "nodeCount": 26,
+        "center": {
+          "longitude": 101.636907,
+          "latitude": 3.124809
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 22,
+        "nodeCount": 23,
+        "center": {
+          "longitude": 101.64093,
+          "latitude": 3.112733
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 23,
+        "nodeCount": 23,
+        "center": {
+          "longitude": 101.650464,
+          "latitude": 3.13111
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 24,
+        "nodeCount": 21,
+        "center": {
+          "longitude": 101.65279,
+          "latitude": 3.108471
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      },
+      {
+        "rank": 25,
+        "nodeCount": 20,
+        "center": {
+          "longitude": 101.668876,
+          "latitude": 3.116066
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false
+      }
+    ],
+    "componentContext": [
+      {
+        "rank": 2,
+        "nodeCount": 149,
+        "center": {
+          "longitude": 101.659729,
+          "latitude": 3.10781
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": []
+      },
+      {
+        "rank": 3,
+        "nodeCount": 108,
+        "center": {
+          "longitude": 101.642611,
+          "latitude": 3.109067
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": []
+      },
+      {
+        "rank": 4,
+        "nodeCount": 104,
+        "center": {
+          "longitude": 101.656945,
+          "latitude": 3.129559
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [
+          "Kolam Renang Pusat Sukan (P02)",
+          "Nursery",
+          "Pusat Aktiviti Alam Sekitar Stanton"
+        ],
+        "nearbyPois": [
+          "Service Entrance",
+          "Main Entrance"
+        ]
+      },
+      {
+        "rank": 5,
+        "nodeCount": 70,
+        "center": {
+          "longitude": 101.652494,
+          "latitude": 3.118851
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [
+          "FPE — Campus Annex",
+          "FPE — Covered Walkway Canopy",
+          "FPE — Academic & Office Block 4",
+          "FPE — Campus Annex 5"
+        ],
+        "nearbyPois": []
+      },
+      {
+        "rank": 6,
+        "nodeCount": 61,
+        "center": {
+          "longitude": 101.660214,
+          "latitude": 3.122767
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [
+          "B34",
+          "B42",
+          "B43",
+          "B21"
+        ],
+        "nearbyPois": []
+      },
+      {
+        "rank": 7,
+        "nodeCount": 55,
+        "center": {
+          "longitude": 101.642567,
+          "latitude": 3.128597
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": [
+          "MRT Phileo Damansara Pintu A (PJ823)"
+        ]
+      },
+      {
+        "rank": 8,
+        "nodeCount": 50,
+        "center": {
+          "longitude": 101.655475,
+          "latitude": 3.117801
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [
+          "FK — Covered Walkway Canopy 11",
+          "FK — Academic & Office Block 7",
+          "FK — Covered Walkway Canopy 8",
+          "KH Sharwarma"
+        ],
+        "nearbyPois": []
+      },
+      {
+        "rank": 9,
+        "nodeCount": 46,
+        "center": {
+          "longitude": 101.651152,
+          "latitude": 3.122382
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [
+          "Bangunan Anggerik",
+          "J21 - New Geology",
+          "Angsana Lecture Hall",
+          "Bangunan Bakawali"
+        ],
+        "nearbyPois": []
+      },
+      {
+        "rank": 10,
+        "nodeCount": 46,
+        "center": {
+          "longitude": 101.660845,
+          "latitude": 3.139927
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": [
+          "MRT Pusat Bandar Damansara (KG13)"
+        ]
+      },
+      {
+        "rank": 11,
+        "nodeCount": 42,
+        "center": {
+          "longitude": 101.649353,
+          "latitude": 3.129759
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [
+          "Dewan Sri Mutiara",
+          "KK8 — Covered Walkway Canopy 2",
+          "KK8 — Residential Wing 4",
+          "KK8 — Residential Wing"
+        ],
+        "nearbyPois": []
+      },
+      {
+        "rank": 12,
+        "nodeCount": 40,
+        "center": {
+          "longitude": 101.634124,
+          "latitude": 3.12335
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": []
+      },
+      {
+        "rank": 13,
+        "nodeCount": 36,
+        "center": {
+          "longitude": 101.654109,
+          "latitude": 3.109516
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": []
+      },
+      {
+        "rank": 14,
+        "nodeCount": 36,
+        "center": {
+          "longitude": 101.651448,
+          "latitude": 3.124948
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": [
+          "Kolej Kediaman Keempat (KL2348)"
+        ]
+      },
+      {
+        "rank": 15,
+        "nodeCount": 36,
+        "center": {
+          "longitude": 101.662828,
+          "latitude": 3.11801
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [
+          "FL — Surau & Prayer Hall",
+          "FL — Covered Walkway Canopy",
+          "Masjid Ar-Rahman (UM)",
+          "JAWI - Pusat Zon 6"
+        ],
+        "nearbyPois": []
+      },
+      {
+        "rank": 16,
+        "nodeCount": 35,
+        "center": {
+          "longitude": 101.65944,
+          "latitude": 3.117315
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [
+          "KK1 — Covered Walkway Canopy 9",
+          "Block C",
+          "KK1 — Residential Wing 11",
+          "KK1 — Residential Wing 7"
+        ],
+        "nearbyPois": []
+      },
+      {
+        "rank": 17,
+        "nodeCount": 31,
+        "center": {
+          "longitude": 101.639062,
+          "latitude": 3.108599
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": []
+      },
+      {
+        "rank": 18,
+        "nodeCount": 30,
+        "center": {
+          "longitude": 101.645456,
+          "latitude": 3.121269
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [
+          "Block C (Sri Worawari)",
+          "Block B (Sri Bakawali)",
+          "Sri Tanjung Hall",
+          "KK9 — Residential Wing 6"
+        ],
+        "nearbyPois": []
+      },
+      {
+        "rank": 19,
+        "nodeCount": 30,
+        "center": {
+          "longitude": 101.654101,
+          "latitude": 3.124896
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [
+          "FS — Covered Walkway Canopy",
+          "Science Cafe",
+          "FS — Covered Walkway Canopy 16",
+          "Kompleks Dewan Kuliah Fakulti Sains (KDK)"
+        ],
+        "nearbyPois": []
+      },
+      {
+        "rank": 20,
+        "nodeCount": 28,
+        "center": {
+          "longitude": 101.638124,
+          "latitude": 3.12749
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": []
+      },
+      {
+        "rank": 21,
+        "nodeCount": 26,
+        "center": {
+          "longitude": 101.636907,
+          "latitude": 3.124809
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": []
+      },
+      {
+        "rank": 22,
+        "nodeCount": 23,
+        "center": {
+          "longitude": 101.64093,
+          "latitude": 3.112733
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": []
+      },
+      {
+        "rank": 23,
+        "nodeCount": 23,
+        "center": {
+          "longitude": 101.650464,
+          "latitude": 3.13111
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [
+          "KK10 — Residential Wing 5",
+          "Administration Block",
+          "KK10 — Residential Wing 7",
+          "Maintenance Room / Fire Tank"
+        ],
+        "nearbyPois": []
+      },
+      {
+        "rank": 24,
+        "nodeCount": 21,
+        "center": {
+          "longitude": 101.65279,
+          "latitude": 3.108471
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": []
+      },
+      {
+        "rank": 25,
+        "nodeCount": 20,
+        "center": {
+          "longitude": 101.668876,
+          "latitude": 3.116066
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": []
+      },
+      {
+        "rank": 26,
+        "nodeCount": 19,
+        "center": {
+          "longitude": 101.656826,
+          "latitude": 3.118334
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [
+          "FK — Academic & Office Block 3",
+          "KK2 — Covered Walkway Canopy 3",
+          "KK2 — Covered Walkway Canopy 2"
+        ],
+        "nearbyPois": []
+      },
+      {
+        "rank": 27,
+        "nodeCount": 19,
+        "center": {
+          "longitude": 101.658117,
+          "latitude": 3.138456
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": []
+      },
+      {
+        "rank": 28,
+        "nodeCount": 18,
+        "center": {
+          "longitude": 101.634902,
+          "latitude": 3.126785
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": []
+      },
+      {
+        "rank": 29,
+        "nodeCount": 18,
+        "center": {
+          "longitude": 101.654886,
+          "latitude": 3.114935
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [
+          "KK6 — Residential Wing 9",
+          "KK6 — Residential Wing 15",
+          "Blok A",
+          "KK6 — Residential Wing 2"
+        ],
+        "nearbyPois": []
+      },
+      {
+        "rank": 30,
+        "nodeCount": 18,
+        "center": {
+          "longitude": 101.66098,
+          "latitude": 3.113464
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": []
+      },
+      {
+        "rank": 31,
+        "nodeCount": 17,
+        "center": {
+          "longitude": 101.668498,
+          "latitude": 3.116184
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": []
+      },
+      {
+        "rank": 32,
+        "nodeCount": 15,
+        "center": {
+          "longitude": 101.646355,
+          "latitude": 3.107841
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": []
+      },
+      {
+        "rank": 33,
+        "nodeCount": 15,
+        "center": {
+          "longitude": 101.654253,
+          "latitude": 3.124031
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [
+          "FS — Covered Walkway Canopy 14",
+          "FS — Covered Shelter 2"
+        ],
+        "nearbyPois": []
+      },
+      {
+        "rank": 34,
+        "nodeCount": 15,
+        "center": {
+          "longitude": 101.651576,
+          "latitude": 3.132538
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": []
+      },
+      {
+        "rank": 35,
+        "nodeCount": 14,
+        "center": {
+          "longitude": 101.64725,
+          "latitude": 3.119957
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": []
+      },
+      {
+        "rank": 36,
+        "nodeCount": 14,
+        "center": {
+          "longitude": 101.654332,
+          "latitude": 3.123471
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [
+          "J13 - Botanical Science (Zoology)",
+          "FS — Academic & Office Block 6",
+          "FS — Academic & Office Block 2"
+        ],
+        "nearbyPois": []
+      },
+      {
+        "rank": 37,
+        "nodeCount": 13,
+        "center": {
+          "longitude": 101.654311,
+          "latitude": 3.117764
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": []
+      },
+      {
+        "rank": 38,
+        "nodeCount": 13,
+        "center": {
+          "longitude": 101.658335,
+          "latitude": 3.122147
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [
+          "B10",
+          "B07 - Bangunan Baru Pusat Asasi Sains",
+          "B02",
+          "B08"
+        ],
+        "nearbyPois": []
+      },
+      {
+        "rank": 39,
+        "nodeCount": 13,
+        "center": {
+          "longitude": 101.671143,
+          "latitude": 3.117529
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": []
+      },
+      {
+        "rank": 40,
+        "nodeCount": 12,
+        "center": {
+          "longitude": 101.635099,
+          "latitude": 3.128879
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [],
+        "nearbyPois": []
+      },
+      {
+        "rank": 41,
+        "nodeCount": 12,
+        "center": {
+          "longitude": 101.658071,
+          "latitude": 3.123632
+        },
+        "connectedInFullGraph": true,
+        "isGiant": false,
+        "nearbyBuildings": [
+          "PASUM — Campus Annex",
+          "B11",
+          "UM Centre for Sustainable Development & Policy"
+        ],
+        "nearbyPois": []
+      }
+    ]
+  },
+  "routingTests": [
+    {
+      "test": "giant-component-center -> medium disconnected walking component",
+      "from": {
+        "node": 6921,
+        "label": "campus center (giant component)"
+      },
+      "to": {
+        "node": 12620,
+        "label": "walking component #25 (20 nodes)"
+      },
+      "reachable": true,
+      "distanceMetres": 5307.7,
+      "note": "reachable via FULL Atlas graph (roads bridge the walking fragments)"
+    },
+    {
+      "test": "PJ gate (node 3544) -> KL gate (node 10179)",
+      "from": {
+        "node": 3544,
+        "label": "PJ gate"
+      },
+      "to": {
+        "node": 10179,
+        "label": "KL gate"
+      },
+      "reachable": true,
+      "distanceMetres": 4561.3
+    },
+    {
+      "test": "Main Library -> northern medical campus area",
+      "from": {
+        "node": 7888,
+        "label": "Main Library centre (nearest node)"
+      },
+      "to": {
+        "node": 17069,
+        "label": "medical area northern node"
+      },
+      "reachable": true,
+      "distanceMetres": 10301.1
+    },
+    {
+      "test": "giant-component-center -> smallest isolated walking component",
+      "from": {
+        "node": 6921,
+        "label": "campus center"
+      },
+      "to": {
+        "node": 982,
+        "label": "isolated component (2 node(s))"
+      },
+      "reachable": true,
+      "distanceMetres": 7961.6,
+      "note": "reachable via full graph"
+    }
+  ],
+  "samples": {
+    "unmatchedAtlasEdges": [
+      {
+        "edgeId": 756,
+        "from": 610,
+        "to": 650,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 62.26,
+        "matchedOsmWayId": 1246788846,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 800,
+        "from": 649,
+        "to": 690,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 54.25,
+        "matchedOsmWayId": 1246788851,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 802,
+        "from": 650,
+        "to": 692,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 58.46,
+        "matchedOsmWayId": 1246788846,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 804,
+        "from": 652,
+        "to": 693,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 57.07,
+        "matchedOsmWayId": 1246788851,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 805,
+        "from": 652,
+        "to": 692,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 50.11,
+        "matchedOsmWayId": 1246788851,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 845,
+        "from": 690,
+        "to": 722,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 57.76,
+        "matchedOsmWayId": 1246788851,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 849,
+        "from": 693,
+        "to": 695,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 70.36,
+        "matchedOsmWayId": 1246788846,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 1203,
+        "from": 982,
+        "to": 1037,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 83.4,
+        "matchedOsmWayId": 1295208151,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 1267,
+        "from": 1036,
+        "to": 1095,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 118.41,
+        "matchedOsmWayId": 1295208151,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 1268,
+        "from": 1036,
+        "to": 1096,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 118.41,
+        "matchedOsmWayId": 1295208151,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 1269,
+        "from": 1036,
+        "to": 1097,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 118.41,
+        "matchedOsmWayId": 1295208151,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 1270,
+        "from": 1036,
+        "to": 1098,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 118.41,
+        "matchedOsmWayId": 1295208151,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 1666,
+        "from": 1348,
+        "to": 1447,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 46.03,
+        "matchedOsmWayId": 1295208151,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 1949,
+        "from": 1594,
+        "to": 1699,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 18.55,
+        "matchedOsmWayId": 1185514575,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2069,
+        "from": 1699,
+        "to": 1802,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 18.55,
+        "matchedOsmWayId": 1185514561,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2070,
+        "from": 1699,
+        "to": 1803,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 18.55,
+        "matchedOsmWayId": 1185514555,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2216,
+        "from": 1833,
+        "to": 1935,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 21.77,
+        "matchedOsmWayId": 1222666785,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2217,
+        "from": 1833,
+        "to": 1936,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 21.36,
+        "matchedOsmWayId": 1222666785,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2324,
+        "from": 1933,
+        "to": 1936,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 21,
+        "matchedOsmWayId": 1222666785,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2325,
+        "from": 1933,
+        "to": 2031,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 21.92,
+        "matchedOsmWayId": 1222666785,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2327,
+        "from": 1935,
+        "to": 2033,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 21.77,
+        "matchedOsmWayId": 151180079,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2338,
+        "from": 1946,
+        "to": 2031,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 23.38,
+        "matchedOsmWayId": 1222666785,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2339,
+        "from": 1946,
+        "to": 2043,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 24.57,
+        "matchedOsmWayId": 1222666785,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2352,
+        "from": 1957,
+        "to": 2056,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 108.12,
+        "matchedOsmWayId": 1251478273,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2444,
+        "from": 2043,
+        "to": 2135,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 24.57,
+        "matchedOsmWayId": 1222666785,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2446,
+        "from": 2044,
+        "to": 2137,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 22.87,
+        "matchedOsmWayId": 1185603290,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2447,
+        "from": 2044,
+        "to": 2138,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 22.87,
+        "matchedOsmWayId": 1185603290,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2520,
+        "from": 2119,
+        "to": 2201,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 46.61,
+        "matchedOsmWayId": 1246788844,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2535,
+        "from": 2135,
+        "to": 2216,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 23.7,
+        "matchedOsmWayId": 1185603290,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2538,
+        "from": 2137,
+        "to": 2216,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 22.81,
+        "matchedOsmWayId": 1185603290,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2539,
+        "from": 2138,
+        "to": 2219,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 21.4,
+        "matchedOsmWayId": 1185603290,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2550,
+        "from": 2149,
+        "to": 2230,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 25.22,
+        "matchedOsmWayId": 1251478273,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2589,
+        "from": 2184,
+        "to": 2264,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 22.53,
+        "matchedOsmWayId": 1185514561,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2590,
+        "from": 2185,
+        "to": 2265,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 21.68,
+        "matchedOsmWayId": 1185514561,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2629,
+        "from": 2219,
+        "to": 2302,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 19.83,
+        "matchedOsmWayId": 1185603290,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2640,
+        "from": 2230,
+        "to": 2312,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 31.33,
+        "matchedOsmWayId": 1251478273,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2641,
+        "from": 2230,
+        "to": 2313,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 25.73,
+        "matchedOsmWayId": 1251478273,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2682,
+        "from": 2264,
+        "to": 2344,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 22.53,
+        "matchedOsmWayId": 1185514561,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2683,
+        "from": 2265,
+        "to": 2345,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 22.07,
+        "matchedOsmWayId": 1185514561,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2730,
+        "from": 2302,
+        "to": 2389,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 18.67,
+        "matchedOsmWayId": 1185603290,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2744,
+        "from": 2312,
+        "to": 2402,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 31.72,
+        "matchedOsmWayId": 1251478273,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2745,
+        "from": 2313,
+        "to": 2403,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 31.84,
+        "matchedOsmWayId": 1251478273,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2778,
+        "from": 2344,
+        "to": 2433,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 22.51,
+        "matchedOsmWayId": 1185514561,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2779,
+        "from": 2345,
+        "to": 2433,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 22.37,
+        "matchedOsmWayId": 1185514561,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2829,
+        "from": 2389,
+        "to": 2481,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 18.87,
+        "matchedOsmWayId": 1185603290,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2845,
+        "from": 2402,
+        "to": 2403,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 31.84,
+        "matchedOsmWayId": 1251478273,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2939,
+        "from": 2481,
+        "to": 2484,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 19.01,
+        "matchedOsmWayId": 1185603290,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 2943,
+        "from": 2484,
+        "to": 2578,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 19.01,
+        "matchedOsmWayId": 1249895353,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 3034,
+        "from": 2561,
+        "to": 2660,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 20.12,
+        "matchedOsmWayId": 198133685,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 3199,
+        "from": 2707,
+        "to": 2797,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 79.92,
+        "matchedOsmWayId": 702993526,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 3302,
+        "from": 2796,
+        "to": 2889,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 112.87,
+        "matchedOsmWayId": 1117436986,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 3416,
+        "from": 2897,
+        "to": 2988,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 82.15,
+        "matchedOsmWayId": 1117436985,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 3437,
+        "from": 2912,
+        "to": 3005,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 30.05,
+        "matchedOsmWayId": 1339500659,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 3513,
+        "from": 2980,
+        "to": 3073,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 77.58,
+        "matchedOsmWayId": 1117436986,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 3526,
+        "from": 2989,
+        "to": 3082,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 46.81,
+        "matchedOsmWayId": 1117436985,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 3533,
+        "from": 2997,
+        "to": 3089,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 3627,
+        "from": 3076,
+        "to": 3172,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 33.3,
+        "matchedOsmWayId": 1288287174,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 3628,
+        "from": 3077,
+        "to": 3172,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 33.3,
+        "matchedOsmWayId": 1185587723,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 3738,
+        "from": 3169,
+        "to": 3274,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 28.5,
+        "matchedOsmWayId": 1117436986,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 3749,
+        "from": 3177,
+        "to": 3284,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 27.3,
+        "matchedOsmWayId": 1117436986,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 3860,
+        "from": 3273,
+        "to": 3379,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 26.91,
+        "matchedOsmWayId": 1117436986,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 3871,
+        "from": 3283,
+        "to": 3389,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 24.31,
+        "matchedOsmWayId": 1117436986,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 3967,
+        "from": 3378,
+        "to": 3478,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 25.22,
+        "matchedOsmWayId": 1117436986,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 3977,
+        "from": 3388,
+        "to": 3389,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 24.21,
+        "matchedOsmWayId": 1117436986,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 4302,
+        "from": 3686,
+        "to": 3775,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 4381,
+        "from": 3759,
+        "to": 3851,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 16.74,
+        "matchedOsmWayId": 1308858073,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 4384,
+        "from": 3762,
+        "to": 3851,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 16.74,
+        "matchedOsmWayId": 1341595875,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 5193,
+        "from": 4461,
+        "to": 4569,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 17.72,
+        "matchedOsmWayId": 1127833382,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 5284,
+        "from": 4553,
+        "to": 4648,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 15.06,
+        "matchedOsmWayId": 1106384763,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 5301,
+        "from": 4569,
+        "to": 4664,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 17.72,
+        "matchedOsmWayId": 855400375,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 5385,
+        "from": 4649,
+        "to": 4742,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 48.73,
+        "matchedOsmWayId": 1106384763,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 5395,
+        "from": 4658,
+        "to": 4752,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 25.94,
+        "matchedOsmWayId": 855400373,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 5483,
+        "from": 4742,
+        "to": 4838,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 48.73,
+        "matchedOsmWayId": 1163085211,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 5888,
+        "from": 5124,
+        "to": 5220,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 18.86,
+        "matchedOsmWayId": 1163085211,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 5995,
+        "from": 5220,
+        "to": 5318,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 38.5,
+        "matchedOsmWayId": 1163085211,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 5996,
+        "from": 5220,
+        "to": 5319,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 27.52,
+        "matchedOsmWayId": 1163085211,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 5997,
+        "from": 5220,
+        "to": 5221,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 18.86,
+        "matchedOsmWayId": 1163085211,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 6068,
+        "from": 5290,
+        "to": 5383,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 54.79,
+        "matchedOsmWayId": 1121990663,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 6096,
+        "from": 5318,
+        "to": 5408,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 40.99,
+        "matchedOsmWayId": 1163085211,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 6097,
+        "from": 5318,
+        "to": 5409,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 46.75,
+        "matchedOsmWayId": 1163085211,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 6098,
+        "from": 5319,
+        "to": 5409,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 46.75,
+        "matchedOsmWayId": 1163085211,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 6284,
+        "from": 5481,
+        "to": 5579,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 40.06,
+        "matchedOsmWayId": 1557800060,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 6542,
+        "from": 5704,
+        "to": 5822,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 55.64,
+        "matchedOsmWayId": 1576956928,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 6663,
+        "from": 5816,
+        "to": 5928,
+        "kind": "coveredWalkway",
+        "name": "Persiaran Gagasan",
+        "distanceMetres": 29.83,
+        "matchedOsmWayId": 1226745922,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 6962,
+        "from": 6068,
+        "to": 6199,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 38.73,
+        "matchedOsmWayId": 1236897781,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 7267,
+        "from": 6335,
+        "to": 6464,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 21.16,
+        "matchedOsmWayId": 1135828210,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 7364,
+        "from": 6429,
+        "to": 6551,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 15.02,
+        "matchedOsmWayId": 1571784505,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 7404,
+        "from": 6464,
+        "to": 6586,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 39.23,
+        "matchedOsmWayId": 1135828210,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 7484,
+        "from": 6539,
+        "to": 6655,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 164.31,
+        "matchedOsmWayId": 1305339130,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 7532,
+        "from": 6586,
+        "to": 6700,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 47.41,
+        "matchedOsmWayId": 1125131312,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 7603,
+        "from": 6655,
+        "to": 6766,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 164.31,
+        "matchedOsmWayId": 1305339130,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 7604,
+        "from": 6655,
+        "to": 6767,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": null,
+        "matchedOsmWayId": 1305339130,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 7724,
+        "from": 6766,
+        "to": 6880,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 150.44,
+        "matchedOsmWayId": 1305339130,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 7725,
+        "from": 6767,
+        "to": 6881,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 7726,
+        "from": 6767,
+        "to": 6882,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 7857,
+        "from": 6880,
+        "to": 6999,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 148.74,
+        "matchedOsmWayId": 1305339130,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 7858,
+        "from": 6881,
+        "to": 7000,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 7953,
+        "from": 6964,
+        "to": 7079,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 21.55,
+        "matchedOsmWayId": 1187523216,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 7987,
+        "from": 6999,
+        "to": 7000,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": null,
+        "matchedOsmWayId": 1305339130,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 8337,
+        "from": 7312,
+        "to": 7430,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 53.39,
+        "matchedOsmWayId": 1187523216,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 9545,
+        "from": 8414,
+        "to": 8523,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 15.04,
+        "matchedOsmWayId": 1327139857,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 9672,
+        "from": 8523,
+        "to": 8636,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 19.85,
+        "matchedOsmWayId": 1327139857,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 9673,
+        "from": 8523,
+        "to": 8637,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 15.04,
+        "matchedOsmWayId": 1327139854,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 9784,
+        "from": 8623,
+        "to": 8734,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 19.68,
+        "matchedOsmWayId": 1122670903,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 9800,
+        "from": 8636,
+        "to": 8749,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 29.77,
+        "matchedOsmWayId": 1327139857,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 9905,
+        "from": 8734,
+        "to": 8837,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 19.68,
+        "matchedOsmWayId": 1125556243,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 9923,
+        "from": 8746,
+        "to": 8853,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 19.82,
+        "matchedOsmWayId": 1125556239,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 9925,
+        "from": 8748,
+        "to": 8854,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 26.96,
+        "matchedOsmWayId": 1125556239,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 9926,
+        "from": 8749,
+        "to": 8855,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 34.45,
+        "matchedOsmWayId": 1327139857,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 9932,
+        "from": 8755,
+        "to": 8861,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 10036,
+        "from": 8854,
+        "to": 8952,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 35.67,
+        "matchedOsmWayId": 1125556239,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 10037,
+        "from": 8855,
+        "to": 8953,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 35.76,
+        "matchedOsmWayId": 1327139857,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 10042,
+        "from": 8858,
+        "to": 8958,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": null,
+        "matchedOsmWayId": 1188153733,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 10045,
+        "from": 8861,
+        "to": 8958,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 10060,
+        "from": 8872,
+        "to": 8974,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 18,
+        "matchedOsmWayId": 1341687640,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 10131,
+        "from": 8938,
+        "to": 9040,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 15.01,
+        "matchedOsmWayId": 1033390796,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 10144,
+        "from": 8952,
+        "to": 9053,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 35.67,
+        "matchedOsmWayId": 1327139857,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 10145,
+        "from": 8953,
+        "to": 9054,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 35.76,
+        "matchedOsmWayId": 1327139857,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 10170,
+        "from": 8973,
+        "to": 9079,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 20.82,
+        "matchedOsmWayId": 1311402630,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 10171,
+        "from": 8973,
+        "to": 9080,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 20.82,
+        "matchedOsmWayId": 1311402630,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 10239,
+        "from": 9040,
+        "to": 9141,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 20.45,
+        "matchedOsmWayId": 1033390796,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 10252,
+        "from": 9053,
+        "to": 9054,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 35.58,
+        "matchedOsmWayId": 1327139857,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 11020,
+        "from": 9792,
+        "to": 9848,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 77.25,
+        "matchedOsmWayId": 1006127527,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 11083,
+        "from": 9848,
+        "to": 9910,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 77.34,
+        "matchedOsmWayId": 1006127527,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 11180,
+        "from": 9933,
+        "to": 9997,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 17.82,
+        "matchedOsmWayId": 1033418694,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 11252,
+        "from": 9997,
+        "to": 10062,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 18.11,
+        "matchedOsmWayId": 1033418694,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 11253,
+        "from": 9997,
+        "to": 10063,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 17.82,
+        "matchedOsmWayId": 1033418694,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 11319,
+        "from": 10062,
+        "to": 10125,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 27.26,
+        "matchedOsmWayId": 1033418694,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 11320,
+        "from": 10063,
+        "to": 10126,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 24.51,
+        "matchedOsmWayId": 1033418694,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 11383,
+        "from": 10125,
+        "to": 10126,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 27.26,
+        "matchedOsmWayId": 1033418693,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 11850,
+        "from": 10565,
+        "to": 10625,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 17.06,
+        "matchedOsmWayId": 1577654892,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 11914,
+        "from": 10625,
+        "to": 10684,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 25.58,
+        "matchedOsmWayId": 1577654892,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 11979,
+        "from": 10684,
+        "to": 10745,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 37.78,
+        "matchedOsmWayId": 1577654892,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12042,
+        "from": 10745,
+        "to": 10801,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 42.77,
+        "matchedOsmWayId": 1577654892,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12101,
+        "from": 10801,
+        "to": 10855,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 47.45,
+        "matchedOsmWayId": 1577654892,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12164,
+        "from": 10855,
+        "to": 10912,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 56.85,
+        "matchedOsmWayId": 1577654892,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12223,
+        "from": 10912,
+        "to": 10970,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 59,
+        "matchedOsmWayId": 1577654892,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12290,
+        "from": 10970,
+        "to": 11033,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 61.14,
+        "matchedOsmWayId": 1577654892,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12364,
+        "from": 11033,
+        "to": 11098,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 61.14,
+        "matchedOsmWayId": 1578223043,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12436,
+        "from": 11098,
+        "to": 11165,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 61.09,
+        "matchedOsmWayId": 1578223043,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12507,
+        "from": 11164,
+        "to": 11229,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 16.61,
+        "matchedOsmWayId": 1578223043,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12508,
+        "from": 11165,
+        "to": 11230,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 58.63,
+        "matchedOsmWayId": 1578223043,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12573,
+        "from": 11225,
+        "to": 11291,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 25.21,
+        "matchedOsmWayId": 1119899982,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12575,
+        "from": 11225,
+        "to": 11293,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 33.78,
+        "matchedOsmWayId": 1119899982,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12579,
+        "from": 11229,
+        "to": 11297,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 43.54,
+        "matchedOsmWayId": 1578223043,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12580,
+        "from": 11230,
+        "to": 11298,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 55.7,
+        "matchedOsmWayId": 1578223043,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12644,
+        "from": 11291,
+        "to": 11358,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 25.21,
+        "matchedOsmWayId": 995985053,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12645,
+        "from": 11291,
+        "to": 11359,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 25.45,
+        "matchedOsmWayId": 995985053,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12646,
+        "from": 11293,
+        "to": 11360,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 35.63,
+        "matchedOsmWayId": 1119899982,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12647,
+        "from": 11293,
+        "to": 11361,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 33.78,
+        "matchedOsmWayId": 995985053,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12648,
+        "from": 11293,
+        "to": 11362,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 79.12,
+        "matchedOsmWayId": 1119899982,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12651,
+        "from": 11297,
+        "to": 11365,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 51.37,
+        "matchedOsmWayId": 1578223043,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12652,
+        "from": 11298,
+        "to": 11365,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 53.71,
+        "matchedOsmWayId": 1578223043,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12716,
+        "from": 11358,
+        "to": 11418,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 28.29,
+        "matchedOsmWayId": 995985053,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12717,
+        "from": 11358,
+        "to": 11419,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 18.98,
+        "matchedOsmWayId": 995985053,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12718,
+        "from": 11359,
+        "to": 11420,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 25.45,
+        "matchedOsmWayId": 1119899982,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12719,
+        "from": 11361,
+        "to": 11419,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 31.28,
+        "matchedOsmWayId": 995985053,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12720,
+        "from": 11361,
+        "to": 11421,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 34.65,
+        "matchedOsmWayId": 995985053,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12773,
+        "from": 11419,
+        "to": 11472,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 62.42,
+        "matchedOsmWayId": 995985053,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 12774,
+        "from": 11421,
+        "to": 11473,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 37.27,
+        "matchedOsmWayId": 995985053,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 13027,
+        "from": 11643,
+        "to": 11709,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 23.71,
+        "matchedOsmWayId": 995985052,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 13028,
+        "from": 11643,
+        "to": 11710,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 18.19,
+        "matchedOsmWayId": 995985052,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 13029,
+        "from": 11644,
+        "to": 11711,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 15.24,
+        "matchedOsmWayId": 995985052,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 13107,
+        "from": 11709,
+        "to": 11783,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 23.82,
+        "matchedOsmWayId": 995985052,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 13108,
+        "from": 11709,
+        "to": 11784,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 25.46,
+        "matchedOsmWayId": 995985052,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 13109,
+        "from": 11711,
+        "to": 11785,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 15.24,
+        "matchedOsmWayId": 995985052,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 13110,
+        "from": 11711,
+        "to": 11786,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 15.24,
+        "matchedOsmWayId": 995934933,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 13191,
+        "from": 11785,
+        "to": 11861,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 24.9,
+        "matchedOsmWayId": 995985052,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 13194,
+        "from": 11786,
+        "to": 11864,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 24.42,
+        "matchedOsmWayId": 995934933,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 13279,
+        "from": 11861,
+        "to": 11946,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 24.9,
+        "matchedOsmWayId": 995934933,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 13280,
+        "from": 11861,
+        "to": 11947,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 25.74,
+        "matchedOsmWayId": 995934933,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 13284,
+        "from": 11864,
+        "to": 11951,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 24.42,
+        "matchedOsmWayId": 995934933,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 13285,
+        "from": 11864,
+        "to": 11952,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 24.42,
+        "matchedOsmWayId": 995934933,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 13378,
+        "from": 11947,
+        "to": 12039,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 25.74,
+        "matchedOsmWayId": 995934933,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 13383,
+        "from": 11952,
+        "to": 12043,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 24.42,
+        "matchedOsmWayId": 995934933,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 13871,
+        "from": 12393,
+        "to": 12486,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 22.64,
+        "matchedOsmWayId": 1031937393,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 14616,
+        "from": 13049,
+        "to": 13142,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 28.74,
+        "matchedOsmWayId": 558245703,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 14885,
+        "from": 13289,
+        "to": 13386,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 69.85,
+        "matchedOsmWayId": 1203489472,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 14994,
+        "from": 13386,
+        "to": 13487,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 77.85,
+        "matchedOsmWayId": 1203489472,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 15110,
+        "from": 13487,
+        "to": 13591,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 86.31,
+        "matchedOsmWayId": 1203489472,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 15233,
+        "from": 13591,
+        "to": 13698,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 90.23,
+        "matchedOsmWayId": 1203489472,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 15344,
+        "from": 13698,
+        "to": 13794,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 99.86,
+        "matchedOsmWayId": 1203489472,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 15385,
+        "from": 13735,
+        "to": 13834,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 37.61,
+        "matchedOsmWayId": 1308101685,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 15452,
+        "from": 13794,
+        "to": 13898,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 104.03,
+        "matchedOsmWayId": 1203489472,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 15499,
+        "from": 13834,
+        "to": 13943,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 27.78,
+        "matchedOsmWayId": 1562437404,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 15580,
+        "from": 13898,
+        "to": 14016,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 110.24,
+        "matchedOsmWayId": 1203489472,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 15622,
+        "from": 13940,
+        "to": 14057,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 36.1,
+        "matchedOsmWayId": 1308995284,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 15625,
+        "from": 13943,
+        "to": 14057,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 36.1,
+        "matchedOsmWayId": 1562437404,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 15710,
+        "from": 14016,
+        "to": 14133,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 117.07,
+        "matchedOsmWayId": 1203489472,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 15756,
+        "from": 14057,
+        "to": 14175,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 36.1,
+        "matchedOsmWayId": 1307916596,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 15840,
+        "from": 14133,
+        "to": 14244,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 125.95,
+        "matchedOsmWayId": 1203489472,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 15962,
+        "from": 14244,
+        "to": 14350,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 125.95,
+        "matchedOsmWayId": 1482775771,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 16024,
+        "from": 14301,
+        "to": 14408,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": 24.09,
+        "matchedOsmWayId": 1550985073,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 16071,
+        "from": 14343,
+        "to": 14450,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 35.1,
+        "matchedOsmWayId": 765444270,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 16079,
+        "from": 14350,
+        "to": 14458,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 121.41,
+        "matchedOsmWayId": 1482775771,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 16189,
+        "from": 14450,
+        "to": 14549,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 35.1,
+        "matchedOsmWayId": 765444273,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 16200,
+        "from": 14458,
+        "to": 14560,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 113.99,
+        "matchedOsmWayId": 1482775771,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 16299,
+        "from": 14549,
+        "to": 14638,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 28.41,
+        "matchedOsmWayId": 765444273,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 16315,
+        "from": 14560,
+        "to": 14653,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 62.07,
+        "matchedOsmWayId": 1482775771,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 16410,
+        "from": 14638,
+        "to": 14735,
+        "kind": "coveredWalkway",
+        "name": "The Park Residences Private Access",
+        "distanceMetres": 25.31,
+        "matchedOsmWayId": 765444273,
+        "classification": "no-osm-match"
+      }
+    ]
+  }
+}

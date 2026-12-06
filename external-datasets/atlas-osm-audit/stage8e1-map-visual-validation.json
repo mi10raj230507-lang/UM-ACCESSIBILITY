@@ -1,0 +1,12 @@
+{
+  "pass": 32,
+  "fail": 0,
+  "layers": {
+    "pathInspector": "default OFF",
+    "campusBoundary": "default OFF",
+    "atlasWalking": "default OFF",
+    "atlasBuildings": "default OFF",
+    "tactile": "default OFF",
+    "route": "single blue width 6"
+  }
+}

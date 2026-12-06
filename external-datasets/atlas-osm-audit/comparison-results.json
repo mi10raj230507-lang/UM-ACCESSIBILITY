@@ -1,0 +1,2550 @@
+{
+  "metadata": {
+    "generatedAt": "2026-12-05T03:43:14.018Z",
+    "atlasGraphFile": "src/data/atlas/umGraph.json",
+    "osmPathsFile": "src/data/umPaths.json",
+    "atlasWalkingEdges": 6474,
+    "atlasTotalEdges": 19450,
+    "osmWays": 413,
+    "osmSegments": 1434,
+    "method": "Atlas edge segment distance = max(endpoint → nearest OSM segment distance); thresholds 2/5/10/15 m; grid-accelerated point-to-segment planar metres at campus scale",
+    "caveats": [
+      "Atlas kind/class semantics are inferred, not confirmed by the dataset author.",
+      "no-osm-match does NOT mean a new walkway: it may be OSM data drift, geometry sampling differences, or classification differences.",
+      "Distance thresholds are planar approximations accurate at campus scale (~0.1%)."
+    ]
+  },
+  "atlasWalkingEdgeCoverage": {
+    "2m": {
+      "matchedEdges": 1447,
+      "percentage": 22.4
+    },
+    "5m": {
+      "matchedEdges": 1489,
+      "percentage": 23
+    },
+    "10m": {
+      "matchedEdges": 1560,
+      "percentage": 24.1
+    },
+    "15m": {
+      "matchedEdges": 1637,
+      "percentage": 25.3
+    }
+  },
+  "atlasEdgeClassification": {
+    "strongOverlap": {
+      "count": 1447,
+      "percentage": 22.4
+    },
+    "possibleOverlap": {
+      "count": 190,
+      "percentage": 2.9
+    },
+    "noOsmMatch": {
+      "count": 4837,
+      "percentage": 74.7
+    },
+    "noOsmMatchInsideOsmExportBbox": 4593,
+    "noOsmMatchOutsideOsmExportBbox": 244
+  },
+  "osmWayCoverage": {
+    "counts": {
+      "covered": 413,
+      "partially-covered": 0,
+      "not-covered": 0
+    },
+    "percentages": {
+      "covered": 100,
+      "partiallyCovered": 0,
+      "notCovered": 0
+    }
+  },
+  "duplicates": {
+    "parallelEdgeNodePairs": [
+      {
+        "nodePair": "12183:12272",
+        "count": 2
+      },
+      {
+        "nodePair": "12272:12366",
+        "count": 2
+      }
+    ],
+    "coincidentCoordinateSegments": [
+      {
+        "segment": "101.6493757,3.1297895|101.6494780,3.1298647",
+        "edgeIds": [
+          13634,
+          13636
+        ]
+      },
+      {
+        "segment": "101.6493356,3.1298446|101.6493757,3.1297895",
+        "edgeIds": [
+          13738,
+          13739
+        ]
+      }
+    ]
+  },
+  "connectivity": {
+    "atlasWalkingComponents": 190,
+    "atlasWalkingLargestComponentNodes": 4442,
+    "atlasWalkingComponentSizes": [
+      4442,
+      149,
+      108,
+      104,
+      70,
+      61,
+      55,
+      50,
+      46,
+      46
+    ],
+    "osmNetworkComponents": 40,
+    "osmLargestComponentNodes": 1044,
+    "osmComponentSizes": [
+      1044,
+      70,
+      45,
+      36,
+      22,
+      19,
+      15,
+      14,
+      11,
+      11
+    ]
+  },
+  "samples": {
+    "unmatchedAtlasEdges": [
+      {
+        "edgeId": 17,
+        "from": 8,
+        "to": 17,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 18,
+        "from": 8,
+        "to": 18,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 35,
+        "from": 21,
+        "to": 31,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 37,
+        "from": 22,
+        "to": 33,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 38,
+        "from": 22,
+        "to": 34,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 52,
+        "from": 31,
+        "to": 46,
+        "kind": "stairway",
+        "name": "Stairway",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 53,
+        "from": 31,
+        "to": 34,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 57,
+        "from": 33,
+        "to": 49,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 68,
+        "from": 46,
+        "to": 60,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 72,
+        "from": 49,
+        "to": 63,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 84,
+        "from": 60,
+        "to": 71,
+        "kind": "stairway",
+        "name": "Stairway",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 87,
+        "from": 63,
+        "to": 74,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 94,
+        "from": 71,
+        "to": 81,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 98,
+        "from": 74,
+        "to": 85,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 103,
+        "from": 81,
+        "to": 90,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 104,
+        "from": 81,
+        "to": 91,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 105,
+        "from": 81,
+        "to": 92,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 111,
+        "from": 85,
+        "to": 98,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 121,
+        "from": 92,
+        "to": 108,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 127,
+        "from": 96,
+        "to": 114,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 128,
+        "from": 96,
+        "to": 115,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 131,
+        "from": 98,
+        "to": 118,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 136,
+        "from": 103,
+        "to": 123,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 137,
+        "from": 103,
+        "to": 124,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 138,
+        "from": 103,
+        "to": 125,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 146,
+        "from": 108,
+        "to": 133,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 151,
+        "from": 112,
+        "to": 135,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 152,
+        "from": 112,
+        "to": 137,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 155,
+        "from": 114,
+        "to": 140,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 156,
+        "from": 115,
+        "to": 141,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 158,
+        "from": 116,
+        "to": 143,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 159,
+        "from": 116,
+        "to": 144,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 161,
+        "from": 118,
+        "to": 146,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 166,
+        "from": 122,
+        "to": 151,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 167,
+        "from": 123,
+        "to": 152,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 168,
+        "from": 123,
+        "to": 124,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 169,
+        "from": 124,
+        "to": 125,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 170,
+        "from": 125,
+        "to": 151,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 178,
+        "from": 133,
+        "to": 134,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 179,
+        "from": 134,
+        "to": 135,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 183,
+        "from": 137,
+        "to": 160,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 185,
+        "from": 140,
+        "to": 162,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 186,
+        "from": 140,
+        "to": 145,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 187,
+        "from": 141,
+        "to": 163,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 190,
+        "from": 143,
+        "to": 166,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 191,
+        "from": 143,
+        "to": 167,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 192,
+        "from": 144,
+        "to": 168,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 194,
+        "from": 145,
+        "to": 168,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 195,
+        "from": 146,
+        "to": 170,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 198,
+        "from": 148,
+        "to": 152,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 200,
+        "from": 152,
+        "to": 173,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 208,
+        "from": 160,
+        "to": 181,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 209,
+        "from": 160,
+        "to": 182,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 211,
+        "from": 162,
+        "to": 184,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 212,
+        "from": 163,
+        "to": 185,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 214,
+        "from": 166,
+        "to": 181,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 215,
+        "from": 167,
+        "to": 186,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 216,
+        "from": 168,
+        "to": 187,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 219,
+        "from": 170,
+        "to": 190,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 220,
+        "from": 171,
+        "to": 191,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 221,
+        "from": 171,
+        "to": 192,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 222,
+        "from": 171,
+        "to": 173,
+        "kind": "coveredWalkway",
+        "name": "Pathway Connector",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 224,
+        "from": 173,
+        "to": 192,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 230,
+        "from": 182,
+        "to": 186,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 234,
+        "from": 184,
+        "to": 200,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 235,
+        "from": 185,
+        "to": 201,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 236,
+        "from": 187,
+        "to": 202,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 238,
+        "from": 188,
+        "to": 204,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 239,
+        "from": 188,
+        "to": 202,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 242,
+        "from": 190,
+        "to": 207,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 243,
+        "from": 191,
+        "to": 208,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 244,
+        "from": 191,
+        "to": 192,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 252,
+        "from": 200,
+        "to": 215,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 253,
+        "from": 201,
+        "to": 216,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 254,
+        "from": 202,
+        "to": 217,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 257,
+        "from": 204,
+        "to": 219,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 258,
+        "from": 204,
+        "to": 220,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 262,
+        "from": 206,
+        "to": 224,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 263,
+        "from": 206,
+        "to": 225,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 264,
+        "from": 207,
+        "to": 226,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 265,
+        "from": 208,
+        "to": 227,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 273,
+        "from": 215,
+        "to": 221,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 274,
+        "from": 216,
+        "to": 235,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 276,
+        "from": 217,
+        "to": 237,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 279,
+        "from": 219,
+        "to": 225,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 281,
+        "from": 220,
+        "to": 240,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 283,
+        "from": 221,
+        "to": 242,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 287,
+        "from": 224,
+        "to": 245,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 288,
+        "from": 226,
+        "to": 246,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 289,
+        "from": 227,
+        "to": 247,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 295,
+        "from": 235,
+        "to": 251,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 298,
+        "from": 237,
+        "to": 254,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 300,
+        "from": 238,
+        "to": 256,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 301,
+        "from": 238,
+        "to": 254,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 302,
+        "from": 240,
+        "to": 256,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 304,
+        "from": 242,
+        "to": 258,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 305,
+        "from": 242,
+        "to": 259,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 307,
+        "from": 243,
+        "to": 245,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 308,
+        "from": 243,
+        "to": 261,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 311,
+        "from": 245,
+        "to": 264,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 312,
+        "from": 247,
+        "to": 265,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 314,
+        "from": 248,
+        "to": 267,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 315,
+        "from": 248,
+        "to": 268,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 317,
+        "from": 251,
+        "to": 270,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 320,
+        "from": 254,
+        "to": 273,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 324,
+        "from": 256,
+        "to": 276,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 326,
+        "from": 259,
+        "to": 261,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 329,
+        "from": 261,
+        "to": 279,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 333,
+        "from": 264,
+        "to": 283,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 334,
+        "from": 265,
+        "to": 284,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 336,
+        "from": 267,
+        "to": 286,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 337,
+        "from": 268,
+        "to": 287,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 339,
+        "from": 270,
+        "to": 289,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 344,
+        "from": 273,
+        "to": 294,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 348,
+        "from": 275,
+        "to": 298,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 349,
+        "from": 275,
+        "to": 299,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 350,
+        "from": 276,
+        "to": 300,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 356,
+        "from": 279,
+        "to": 305,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 362,
+        "from": 283,
+        "to": 310,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 363,
+        "from": 284,
+        "to": 311,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 365,
+        "from": 286,
+        "to": 313,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 366,
+        "from": 286,
+        "to": 314,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 367,
+        "from": 287,
+        "to": 315,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 371,
+        "from": 289,
+        "to": 319,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 379,
+        "from": 294,
+        "to": 326,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 384,
+        "from": 298,
+        "to": 300,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 385,
+        "from": 298,
+        "to": 331,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 386,
+        "from": 299,
+        "to": 332,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 387,
+        "from": 299,
+        "to": 333,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 395,
+        "from": 305,
+        "to": 340,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 403,
+        "from": 310,
+        "to": 346,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 404,
+        "from": 311,
+        "to": 347,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 406,
+        "from": 313,
+        "to": 349,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 407,
+        "from": 314,
+        "to": 350,
+        "kind": "stairway",
+        "name": "Stairway",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 408,
+        "from": 315,
+        "to": 351,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 413,
+        "from": 319,
+        "to": 355,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 421,
+        "from": 326,
+        "to": 360,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 424,
+        "from": 328,
+        "to": 363,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 425,
+        "from": 328,
+        "to": 364,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 429,
+        "from": 331,
+        "to": 366,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 432,
+        "from": 332,
+        "to": 369,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 433,
+        "from": 333,
+        "to": 363,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 441,
+        "from": 340,
+        "to": 377,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 448,
+        "from": 346,
+        "to": 383,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 449,
+        "from": 347,
+        "to": 384,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 451,
+        "from": 349,
+        "to": 386,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 452,
+        "from": 349,
+        "to": 350,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 453,
+        "from": 351,
+        "to": 387,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 457,
+        "from": 355,
+        "to": 391,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 464,
+        "from": 360,
+        "to": 398,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 468,
+        "from": 364,
+        "to": 401,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 471,
+        "from": 366,
+        "to": 403,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 476,
+        "from": 369,
+        "to": 407,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 485,
+        "from": 377,
+        "to": 416,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 486,
+        "from": 377,
+        "to": 417,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 494,
+        "from": 383,
+        "to": 424,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 495,
+        "from": 384,
+        "to": 425,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 497,
+        "from": 386,
+        "to": 427,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 498,
+        "from": 386,
+        "to": 426,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 499,
+        "from": 387,
+        "to": 428,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 504,
+        "from": 391,
+        "to": 433,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 511,
+        "from": 398,
+        "to": 439,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 515,
+        "from": 401,
+        "to": 443,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 518,
+        "from": 403,
+        "to": 446,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 521,
+        "from": 407,
+        "to": 448,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 529,
+        "from": 416,
+        "to": 456,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 530,
+        "from": 417,
+        "to": 457,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 531,
+        "from": 417,
+        "to": 458,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 538,
+        "from": 424,
+        "to": 464,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 539,
+        "from": 425,
+        "to": 465,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 541,
+        "from": 428,
+        "to": 467,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 544,
+        "from": 430,
+        "to": 470,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 545,
+        "from": 430,
+        "to": 471,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 549,
+        "from": 433,
+        "to": 474,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 556,
+        "from": 439,
+        "to": 481,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 559,
+        "from": 443,
+        "to": 484,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 562,
+        "from": 446,
+        "to": 487,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 564,
+        "from": 448,
+        "to": 489,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 570,
+        "from": 456,
+        "to": 493,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 573,
+        "from": 457,
+        "to": 496,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 575,
+        "from": 458,
+        "to": 464,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 581,
+        "from": 464,
+        "to": 503,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 582,
+        "from": 465,
+        "to": 504,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 584,
+        "from": 467,
+        "to": 471,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 589,
+        "from": 470,
+        "to": 509,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 592,
+        "from": 474,
+        "to": 511,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 600,
+        "from": 481,
+        "to": 519,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 601,
+        "from": 481,
+        "to": 515,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 605,
+        "from": 484,
+        "to": 523,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 610,
+        "from": 487,
+        "to": 527,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 614,
+        "from": 489,
+        "to": 531,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 617,
+        "from": 493,
+        "to": 534,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 624,
+        "from": 496,
+        "to": 540,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 633,
+        "from": 503,
+        "to": 546,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 634,
+        "from": 504,
+        "to": 547,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 637,
+        "from": 509,
+        "to": 550,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 639,
+        "from": 511,
+        "to": 552,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 644,
+        "from": 515,
+        "to": 523,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 647,
+        "from": 519,
+        "to": 559,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      },
+      {
+        "edgeId": 651,
+        "from": 523,
+        "to": 563,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": null,
+        "matchedOsmWayId": null,
+        "classification": "no-osm-match"
+      }
+    ],
+    "possibleOverlapEdges": [
+      {
+        "edgeId": 2913,
+        "from": 2458,
+        "to": 2553,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 10.337508658150863,
+        "matchedOsmWayId": 1106384760,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 3017,
+        "from": 2545,
+        "to": 2643,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 3.3976953081863055,
+        "matchedOsmWayId": 1106384760,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 3025,
+        "from": 2553,
+        "to": 2651,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 5.358391565220077,
+        "matchedOsmWayId": 1106384760,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 3272,
+        "from": 2771,
+        "to": 2864,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 8.030247000634171,
+        "matchedOsmWayId": 1106384760,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 4342,
+        "from": 3729,
+        "to": 3812,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 11.030159155566395,
+        "matchedOsmWayId": 1127833382,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 4343,
+        "from": 3729,
+        "to": 3813,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 11.419355871125191,
+        "matchedOsmWayId": 1127833382,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 4445,
+        "from": 3812,
+        "to": 3907,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 9.719526767658255,
+        "matchedOsmWayId": 1236896832,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 4446,
+        "from": 3813,
+        "to": 3908,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 12.190953451044276,
+        "matchedOsmWayId": 1127833382,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 4557,
+        "from": 3907,
+        "to": 4007,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 6.619600032616142,
+        "matchedOsmWayId": 1236896832,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 4558,
+        "from": 3908,
+        "to": 4005,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 14.52990240501851,
+        "matchedOsmWayId": 1127833382,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 4799,
+        "from": 4116,
+        "to": 4225,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 3.358243543476326,
+        "matchedOsmWayId": 1127833382,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 4926,
+        "from": 4225,
+        "to": 4338,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 5.369040816245418,
+        "matchedOsmWayId": 1127833382,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 5065,
+        "from": 4338,
+        "to": 4461,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 6.114284735254771,
+        "matchedOsmWayId": 1127833382,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 5185,
+        "from": 4455,
+        "to": 4563,
+        "kind": "stairway",
+        "name": "Stairway",
+        "distanceMetres": 3.9183199982294905,
+        "matchedOsmWayId": 1127833382,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 5189,
+        "from": 4457,
+        "to": 4566,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 6.562073514603712,
+        "matchedOsmWayId": 1236896832,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 5299,
+        "from": 4566,
+        "to": 4662,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 10.200872685024878,
+        "matchedOsmWayId": 1236896832,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 5400,
+        "from": 4662,
+        "to": 4757,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 10.873749960800405,
+        "matchedOsmWayId": 1236896832,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 5500,
+        "from": 4757,
+        "to": 4855,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 13.960250322684894,
+        "matchedOsmWayId": 1236896832,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 6368,
+        "from": 5552,
+        "to": 5647,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 3.02870738070071,
+        "matchedOsmWayId": 1110317829,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 6474,
+        "from": 5647,
+        "to": 5755,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 3.3525124470950436,
+        "matchedOsmWayId": 1110317829,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 6707,
+        "from": 5851,
+        "to": 5969,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 5.965762912774244,
+        "matchedOsmWayId": 1299191728,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 6708,
+        "from": 5851,
+        "to": 5970,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 5.056992639494731,
+        "matchedOsmWayId": 1299191728,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 6814,
+        "from": 5942,
+        "to": 6068,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 5.786895604795355,
+        "matchedOsmWayId": 1236897781,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 6829,
+        "from": 5958,
+        "to": 6080,
+        "kind": "footpath",
+        "name": "Campus Footpath",
+        "distanceMetres": 13.669783157477502,
+        "matchedOsmWayId": 857331322,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 6869,
+        "from": 5996,
+        "to": 6112,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 6.152168112022184,
+        "matchedOsmWayId": 1032020091,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 6976,
+        "from": 6080,
+        "to": 6211,
+        "kind": "stairway",
+        "name": "Stairway",
+        "distanceMetres": 5.668303720078162,
+        "matchedOsmWayId": 857331322,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 7020,
+        "from": 6112,
+        "to": 6249,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 6.152168112022184,
+        "matchedOsmWayId": 1124109565,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 7021,
+        "from": 6112,
+        "to": 6250,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 6.152168112022184,
+        "matchedOsmWayId": 1032020094,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 7108,
+        "from": 6194,
+        "to": 6327,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 3.0213577521822423,
+        "matchedOsmWayId": 1236897781,
+        "classification": "possible-overlap"
+      },
+      {
+        "edgeId": 7171,
+        "from": 6249,
+        "to": 6378,
+        "kind": "coveredWalkway",
+        "name": "Covered Walkway / Shortcut",
+        "distanceMetres": 5.499252935151645,
+        "matchedOsmWayId": 1123827425,
+        "classification": "possible-overlap"
+      }
+    ],
+    "uncoveredOsmWays": []
+  },
+  "correctedAnalysis": {
+    "note": "distanceMetres null in detail JSON = Infinity (no OSM segment within the ~110 m search radius). Brute-force verification on 200 sampled unmatched edges found 0 within 15 m, so the radius is not the cause of unmatched edges.",
+    "osmDataBbox": {
+      "south": 3.1143017,
+      "west": 101.6434149,
+      "north": 3.1311096,
+      "east": 101.6612566
+    },
+    "atlasEdgeClassification": {
+      "strongOverlap": {
+        "count": 1447,
+        "percentage": 22.4
+      },
+      "possibleOverlap": {
+        "count": 190,
+        "percentage": 2.9
+      },
+      "noOsmMatch": {
+        "count": 4837,
+        "percentage": 74.7
+      }
+    },
+    "withinOsmDataBbox": {
+      "edgeCount": 2764,
+      "percentageOfAllWalkingEdges": 42.7,
+      "strongOverlap": {
+        "count": 1447,
+        "percentage": 52.4
+      },
+      "possibleOverlap": {
+        "count": 189,
+        "percentage": 6.8
+      },
+      "noOsmMatch": {
+        "count": 1128,
+        "percentage": 40.8
+      }
+    },
+    "classificationByKind": {
+      "footpath": {
+        "total": 4496,
+        "strongOverlap": 842,
+        "possibleOverlap": 103,
+        "noOsmMatch": 3551
+      },
+      "coveredWalkway": {
+        "total": 1648,
+        "strongOverlap": 479,
+        "possibleOverlap": 82,
+        "noOsmMatch": 1087
+      },
+      "stairway": {
+        "total": 330,
+        "strongOverlap": 126,
+        "possibleOverlap": 5,
+        "noOsmMatch": 199
+      }
+    },
+    "edgesExactlyCoincidentWithOsm": 1431,
+    "unmatchedEdgeNames": [
+      [
+        "Campus Footpath",
+        3539
+      ],
+      [
+        "Covered Walkway / Shortcut",
+        855
+      ],
+      [
+        "Stairway",
+        197
+      ],
+      [
+        "Pathway Connector",
+        112
+      ],
+      [
+        "new trail needs clearing",
+        27
+      ],
+      [
+        "Valley Road",
+        26
+      ],
+      [
+        "K.M. Wong Botanist Trail",
+        25
+      ],
+      [
+        "Palm Link",
+        19
+      ],
+      [
+        "The Park Residences Private Access",
+        12
+      ],
+      [
+        "Kerinchi LRT Link Bridge",
+        7
+      ],
+      [
+        "Jalan Pinggiran Tasik Varsiti Universiti Malaya",
+        5
+      ],
+      [
+        "PALAPES Marching field",
+        4
+      ],
+      [
+        "Jalan 16/11",
+        2
+      ],
+      [
+        "Jalan Kerinchi",
+        2
+      ],
+      [
+        "Jalan Damansara",
+        1
+      ]
+    ]
+  }
+}

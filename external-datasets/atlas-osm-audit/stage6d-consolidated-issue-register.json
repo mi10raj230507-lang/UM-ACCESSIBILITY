@@ -1,0 +1,180 @@
+{
+  "metadata": {
+    "stage": "6D",
+    "date": "2026-12-05",
+    "sources": [
+      "stage6a-route-audit-report.md / .json",
+      "stage6b-walkway-investigation-report.md / .json",
+      "stage6c-walkway-validation-report.md / .json"
+    ],
+    "classificationLegend": {
+      "confirmed-defect": "Verified from the datasets themselves — measurable, reproducible.",
+      "field-candidate": "Strong evidence a real connection exists, but physical verification required before integration.",
+      "physical-inspection": "On-ground accessibility characteristic that cannot be determined from data.",
+      "routing-policy": "Router behaviour choice, not a data defect.",
+      "destination-representation": "How a destination/entrance is modelled in the dataset.",
+      "unresolved": "Insufficient evidence to classify."
+    }
+  },
+  "issues": [
+    {
+      "id": "A-1",
+      "title": "Persiaran Bernas crossing missing from Atlas graph (comp 3 disconnected from comp 5246)",
+      "category": "field-candidate",
+      "priority": "P1",
+      "affectedRoutes": ["Main Library -> South Campus (Anggerik)"],
+      "nodes": [7199, 7316, 6985, 7317],
+      "edges": { "roadBridge": 8211, "footpathComp3": 8212, "footpathComp5246": 8342, "roadRun": [7470, 7469, 7584, 7705, 7834, 7965] },
+      "coordinates": { "gapCenter": [3.12282, 101.65127], "runExtent": [[3.12258, 101.65159], [3.12220, 101.65081]] },
+      "evidence": [
+        "6A: 210.2 m consecutive road run; pure-walking route impossible (Dijkstra with roads blocked = null); route detour x1.86.",
+        "6B: exactly 1 road edge (8211) bridges walking comps 3 and 5246 in the corridor; 0 unmatched OSM ways (data exists on both sides).",
+        "6C: OSM way 1125095048 (footway=crossing, crossing=unmarked, 3v) lies within 60 m of the bridge; footpaths 8212 and 8342 terminate ~10 m apart across the road."
+      ],
+      "proposedCorrection": "After field verification, add a field-verified crossing connection between the footpath ends (nodes near 7199/7317 and 7316, or the exact OSM crossing way) as a provenance-labelled connection (field-verified, distinct from osm-derived/atlas-only).",
+      "requiredFieldVerification": "Physically confirm unmarked crossing with kerb ramps or flat crossing at 3.12282,101.65127; GPS trace + photos.",
+      "impact": "Removes up to 210 m of road from the Library->South route; likely reduces detour factor from 1.86 toward ~1.3; reconnects comp 5246 (46 nodes, Anggerik side) to the campus walking network.",
+      "risks": "If the crossing does not exist or is unsafe (barrier/fence), adding the connection routes pedestrians across traffic. Must not be added without field evidence."
+    },
+    {
+      "id": "B-1",
+      "title": "Persiaran Akal sidewalks adjacent but node-disconnected from road (6 candidate pairs)",
+      "category": "field-candidate",
+      "priority": "P2",
+      "affectedRoutes": ["PJ Gate -> Main Library", "all routes using Persiaran Akal"],
+      "candidates": [
+        { "roadNode": 5506, "walkNode": 5506, "gap": 0, "note": "already shared junction node — no correction needed" },
+        { "roadNode": 5606, "walkNode": 5506, "gap": 2.4 },
+        { "roadNode": 5937, "walkNode": 5516, "gap": 3.4 },
+        { "roadNode": 5710, "walkNode": 5506, "gap": 9.7 },
+        { "roadNode": 5826, "walkNode": 5516, "gap": 10.0 },
+        { "roadNode": 6187, "walkNode": 7262, "gap": 11.0 },
+        { "roadNode": 6059, "walkNode": 5837, "gap": 15.5 }
+      ],
+      "edges": { "roadRun": [6314, 6424, 6548, 6672, 6805, 6949], "sidewalks": [6215, 6217, 6326, 6559, 6690, 8150, 8284] },
+      "coordinates": { "runExtent": [[3.11881, 101.65447], [3.11987, 101.65462]] },
+      "evidence": [
+        "6A: 118.8 m road run from PJ gate; 2 road edges with no walking alternative nearby.",
+        "6B: walking nodes 2-15 m from every road endpoint; all 10 OSM ways in the strip already matched to the graph (footway=sidewalk: ways 1105144774, 1174634892, 1236896832).",
+        "6C: routing from pedestrian node 3908 still produces the road run — not an endpoint-snap issue; candidate 1 (node 5506) is already a shared junction."
+      ],
+      "proposedCorrection": "After field verification, add provenance-labelled connectors at the verified pairs (kerb ramps / paved transitions). Do NOT bulk-merge by proximity.",
+      "requiredFieldVerification": "Per pair: check for kerb ramp or paved transition; record GPS trace + photos; reject if crossing traffic without a designated point.",
+      "impact": "Could remove most of the 118.8 m road run from PJ-gate routes.",
+      "risks": "Mid-block sidewalk connections without kerb ramps create unsafe shortcuts; incorrect merges could corrupt the parallel road/footway geometry."
+    },
+    {
+      "id": "C-1",
+      "title": "Engineering route prefers road-heavy path despite complete walking alternative (flip at 8x)",
+      "category": "routing-policy",
+      "priority": "P3",
+      "affectedRoutes": ["Main Library -> Faculty of Engineering"],
+      "nodes": [7888, 6199],
+      "edges": { "currentRoadRun": [7391, 7247, 7246, 7390, 7518, 7528, 7399, 7255, 7103, 6954], "alternativeFirstEdges": [8835, 8690, 8548, 8408, 8277, 8144, 8024, 7899, 7900, 8023, 7898, 7769] },
+      "coordinates": { "corridor": [[3.11971, 101.65461], [3.11873, 101.65492]] },
+      "evidence": [
+        "6A: x1.75 detour; alternative at 20x exists (633.8 m, half the road edges).",
+        "6C: flip point is exactly 8x (not 20x): 5x -> 475.3 m / 20 road; 8x -> 631.5 m / 10 road, 18 footpath, 11 CW, 26/39 OSM-matched, 0 discontinuities, longest road run 48 m."
+      ],
+      "proposedCorrection": "No data change. After field-walking the 631.5 m alternative and confirming quality, consider raising the road caution multiplier from 5x toward 8-10x (policy decision, evidence-backed).",
+      "requiredFieldVerification": "Walk the full 631.5 m alternative route; assess surface, shade, crossings.",
+      "impact": "At 8x: Engineering route becomes 156 m longer but 23 more pedestrian edges; other routes may shift similarly (5D-B2 showed Library->Science +15.3% at 8x).",
+      "risks": "Global multiplier change affects all routes; must re-run the 4-route regression and road-share comparison (5D-B2 baseline) before shipping."
+    },
+    {
+      "id": "D-1",
+      "title": "Main Library entrance node 7888 is road-only with a 36.2 m walking gap",
+      "category": "destination-representation",
+      "priority": "P3",
+      "affectedRoutes": ["all routes to/from Main Library entrance 7888"],
+      "nodes": { "entrance": 7888, "nearestWalking": 7256 },
+      "edges": { "onlyIncident": "8835 (road, Campus Road, 14.42 m)" },
+      "coordinates": { "entrance": [3.120486, 101.654144], "nearestWalkingNode": [3.120652, 101.654424] },
+      "evidence": [
+        "6C: node 7888 has exactly one incident edge (road 8835); nearest walking node 7256 at 36.2 m (covered walkway 8144, OSM way 1125127787 highway=path)."
+      ],
+      "proposedCorrection": "Field-verify the pavement from the library door to the walkway grid; if real, add a field-verified entrance connector. Entrance node stays exact (per architecture).",
+      "requiredFieldVerification": "Walk from the entrance to the covered walkway; confirm continuous pavement; GPS trace + photos.",
+      "impact": "Routes to the library would join the walking network immediately instead of 14 m of road.",
+      "risks": "None if verified; do not auto-snap the entrance node (would break entrance-node exactness)."
+    },
+    {
+      "id": "D-2",
+      "title": "PJ Gate entrance node 3544 is road-only with a 4.5 m walking gap",
+      "category": "destination-representation",
+      "priority": "P2",
+      "affectedRoutes": ["PJ Gate -> Main Library and reverse"],
+      "nodes": { "entrance": 3544, "nearestWalking": 3908 },
+      "edges": { "incident": ["4044 (road, Persiaran Akal, 49.93 m)", "4153 (road, Persiaran Akal, 9.58 m)"], "nearestWalkingEdges": ["4446 (footpath)", "4558 (footpath)"] },
+      "coordinates": { "entrance": [3.115805, 101.651090], "nearestWalkingNode": [3.115833, 101.651062] },
+      "evidence": [
+        "6C: 4.5 m to sidewalk node 3908 (OSM way 1110317827, footway=sidewalk) — very likely a real gate path."
+      ],
+      "proposedCorrection": "Field-verify the gate path; add a field-verified connector node 3544 <-> 3908 if real.",
+      "requiredFieldVerification": "Walk from the gate to the sidewalk; photos of surface.",
+      "impact": "PJ-gate routes start on the sidewalk instead of the road.",
+      "risks": "None if verified; keep the entrance node itself unchanged."
+    },
+    {
+      "id": "E-1",
+      "title": "Faculty of Engineering and Faculty of Science destinations have no entrance nodes (zone-centre snapping)",
+      "category": "destination-representation",
+      "priority": "P3",
+      "affectedRoutes": ["Library -> Engineering (snap node 6199, 17 m off-centre, road+CW mix)", "Library -> Science"],
+      "evidence": [
+        "6A: both zones lack entrance_node; coordinates snapped; Engineering snap 6199 has road + coveredWalkway edges."
+      ],
+      "proposedCorrection": "Map the main building of each faculty (with its Atlas entrance node) as the faculty's routing target — a data-selection decision (choose e.g. Menara Kejuruteraan for Engineering), not a code change.",
+      "requiredFieldVerification": "Confirm which building is the appropriate faculty destination (local knowledge/field check).",
+      "impact": "Routes end at a real building entrance instead of an approximate centre.",
+      "risks": "Choosing the wrong building misdirects users; needs faculty knowledge."
+    },
+    {
+      "id": "F-1",
+      "title": "All road edges carry zero pedestrian/accessibility evidence (kind-guard design)",
+      "category": "confirmed-defect (by design, documented)",
+      "priority": "P4 (informational)",
+      "affectedRoutes": ["all routes with road segments"],
+      "evidence": [
+        "6A: every road run is atlas-only with no OSM match (Stage 4A kind guard).",
+        "Stage 3B: 0 road edges with OSM accessibility matches."
+      ],
+      "proposedCorrection": "None now. If road-type data is wanted (service vs primary), import the context-road dataset through an approved integration (Stage 5D-B2 recommendation 3).",
+      "requiredFieldVerification": "N/A.",
+      "impact": "Routes with road segments cannot present accessibility information for those segments (honest unknown).",
+      "risks": "N/A — current behaviour is the intended conservative design."
+    },
+    {
+      "id": "G-1",
+      "title": "Route 2 (South Campus) detour factor x1.86 and 9 road edges without nearby walking alternatives",
+      "category": "unresolved (pending A-1 verification)",
+      "priority": "P1 (same as A-1 — re-evaluate after A-1)",
+      "affectedRoutes": ["Main Library -> South Campus"],
+      "evidence": [
+        "6A: 9 road edges with no walking alternative within 15 m; detour x1.86 (highest of all routes)."
+      ],
+      "proposedCorrection": "Depends entirely on A-1's field outcome. If the crossing exists and is added, re-measure; remaining no-alternative edges then need individual inspection.",
+      "requiredFieldVerification": "Includes the A-1 check plus walking the post-correction route.",
+      "impact": "See A-1.",
+      "risks": "See A-1."
+    },
+    {
+      "id": "H-1",
+      "title": "Duplicate-name destinations (26 groups; 1 fully ambiguous: 'Flat Penyelia' x2)",
+      "category": "confirmed-defect (minor, UX)",
+      "priority": "P4",
+      "affectedRoutes": ["destination search UX"],
+      "evidence": [
+        "Post-bugfix audit: 26 duplicate-name groups; only 'Flat Penyelia' (2 rows, no context) remains fully ambiguous after faculty/code context was added."
+      ],
+      "proposedCorrection": "Optional: hide utility records without distinguishing context, or append nearest landmark. Low value.",
+      "requiredFieldVerification": "None.",
+      "impact": "Cosmetic only.",
+      "risks": "None."
+    }
+  ],
+  "tactileDataPreservation": {
+    "note": "The 24 field-verified tactile paths (157 coordinates, verified status) must remain untouched by every correction. All proposed connections are NEW provenance-labelled records, never edits to tactile survey data.",
+    "lastVerified": "2026-12-05 (all Stage 6 validations)"
+  }
+}

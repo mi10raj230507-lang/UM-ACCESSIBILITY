@@ -1,0 +1,623 @@
+{
+  "corridorA": {
+    "bridgeEdge": {
+      "id": 8211,
+      "from": 7199,
+      "to": 7316,
+      "length": 9.91,
+      "name": "Persiaran Bernas"
+    },
+    "endpointA": {
+      "node": 7199,
+      "latitude": 3.122822,
+      "longitude": 101.651268,
+      "walkingComponent": 3,
+      "incidentEdges": [
+        "8085:road:\"Persiaran Bernas\"",
+        "8211:road:\"Persiaran Bernas\"",
+        "8212:footpath:\"Campus Footpath\""
+      ]
+    },
+    "endpointB": {
+      "node": 7316,
+      "latitude": 3.122893,
+      "longitude": 101.651214,
+      "walkingComponent": 5246,
+      "incidentEdges": [
+        "8211:road:\"Persiaran Bernas\"",
+        "8341:road:\"Persiaran Bernas\"",
+        "8342:footpath:\"Campus Footpath\""
+      ]
+    },
+    "comp3Size": 4442,
+    "comp5246Size": 46,
+    "closestPairs": [
+      {
+        "a": {
+          "node": 7199,
+          "latitude": 3.122822,
+          "longitude": 101.651268,
+          "walkingComponent": 3,
+          "incidentEdges": [
+            "8085:road:\"Persiaran Bernas\"",
+            "8211:road:\"Persiaran Bernas\"",
+            "8212:footpath:\"Campus Footpath\""
+          ]
+        },
+        "b": {
+          "node": 6985,
+          "latitude": 3.122757,
+          "longitude": 101.651211,
+          "walkingComponent": 5246,
+          "incidentEdges": [
+            "7843:coveredWalkway:\"Covered Walkway / Shortcut\"",
+            "7975:coveredWalkway:\"Covered Walkway / Shortcut\""
+          ]
+        },
+        "distance": 9.5
+      },
+      {
+        "a": {
+          "node": 7199,
+          "latitude": 3.122822,
+          "longitude": 101.651268,
+          "walkingComponent": 3,
+          "incidentEdges": [
+            "8085:road:\"Persiaran Bernas\"",
+            "8211:road:\"Persiaran Bernas\"",
+            "8212:footpath:\"Campus Footpath\""
+          ]
+        },
+        "b": {
+          "node": 7316,
+          "latitude": 3.122893,
+          "longitude": 101.651214,
+          "walkingComponent": 5246,
+          "incidentEdges": [
+            "8211:road:\"Persiaran Bernas\"",
+            "8341:road:\"Persiaran Bernas\"",
+            "8342:footpath:\"Campus Footpath\""
+          ]
+        },
+        "distance": 10
+      },
+      {
+        "a": {
+          "node": 7317,
+          "latitude": 3.122842,
+          "longitude": 101.651297,
+          "walkingComponent": 3,
+          "incidentEdges": [
+            "8212:footpath:\"Campus Footpath\"",
+            "8223:stairway:\"Stairway\""
+          ]
+        },
+        "b": {
+          "node": 7316,
+          "latitude": 3.122893,
+          "longitude": 101.651214,
+          "walkingComponent": 5246,
+          "incidentEdges": [
+            "8211:road:\"Persiaran Bernas\"",
+            "8341:road:\"Persiaran Bernas\"",
+            "8342:footpath:\"Campus Footpath\""
+          ]
+        },
+        "distance": 10.8
+      },
+      {
+        "a": {
+          "node": 6750,
+          "latitude": 3.122617,
+          "longitude": 101.651642,
+          "walkingComponent": 3,
+          "incidentEdges": [
+            "7586:coveredWalkway:\"Covered Walkway / Shortcut\"",
+            "7708:coveredWalkway:\"Covered Walkway / Shortcut\""
+          ]
+        },
+        "b": {
+          "node": 6402,
+          "latitude": 3.122529,
+          "longitude": 101.651589,
+          "walkingComponent": 5246,
+          "incidentEdges": [
+            "7197:road:\"Lengkok Bahasa\"",
+            "7334:road:\"Lengkok Bahasa\"",
+            "7335:footpath:\"Campus Footpath\""
+          ]
+        },
+        "distance": 11.5
+      },
+      {
+        "a": {
+          "node": 6642,
+          "latitude": 3.122633,
+          "longitude": 101.651588,
+          "walkingComponent": 3,
+          "incidentEdges": [
+            "7470:road:\"Lengkok Bahasa\"",
+            "7585:road:\"Lengkok Bahasa\"",
+            "7586:coveredWalkway:\"Covered Walkway / Shortcut\"",
+            "7587:coveredWalkway:\"Covered Walkway / Shortcut\""
+          ]
+        },
+        "b": {
+          "node": 6402,
+          "latitude": 3.122529,
+          "longitude": 101.651589,
+          "walkingComponent": 5246,
+          "incidentEdges": [
+            "7197:road:\"Lengkok Bahasa\"",
+            "7334:road:\"Lengkok Bahasa\"",
+            "7335:footpath:\"Campus Footpath\""
+          ]
+        },
+        "distance": 11.6
+      },
+      {
+        "a": {
+          "node": 7208,
+          "latitude": 3.122951,
+          "longitude": 101.6513,
+          "walkingComponent": 3,
+          "incidentEdges": [
+            "8094:coveredWalkway:\"Covered Walkway / Shortcut\"",
+            "8222:coveredWalkway:\"Covered Walkway / Shortcut\""
+          ]
+        },
+        "b": {
+          "node": 7316,
+          "latitude": 3.122893,
+          "longitude": 101.651214,
+          "walkingComponent": 5246,
+          "incidentEdges": [
+            "8211:road:\"Persiaran Bernas\"",
+            "8341:road:\"Persiaran Bernas\"",
+            "8342:footpath:\"Campus Footpath\""
+          ]
+        },
+        "distance": 11.6
+      },
+      {
+        "a": {
+          "node": 7199,
+          "latitude": 3.122822,
+          "longitude": 101.651268,
+          "walkingComponent": 3,
+          "incidentEdges": [
+            "8085:road:\"Persiaran Bernas\"",
+            "8211:road:\"Persiaran Bernas\"",
+            "8212:footpath:\"Campus Footpath\""
+          ]
+        },
+        "b": {
+          "node": 7328,
+          "latitude": 3.12287,
+          "longitude": 101.651174,
+          "walkingComponent": 5246,
+          "incidentEdges": [
+            "8226:stairway:\"Stairway\"",
+            "8342:footpath:\"Campus Footpath\""
+          ]
+        },
+        "distance": 11.7
+      },
+      {
+        "a": {
+          "node": 7209,
+          "latitude": 3.122862,
+          "longitude": 101.651325,
+          "walkingComponent": 3,
+          "incidentEdges": [
+            "8095:footpath:\"Campus Footpath\"",
+            "8223:stairway:\"Stairway\""
+          ]
+        },
+        "b": {
+          "node": 7316,
+          "latitude": 3.122893,
+          "longitude": 101.651214,
+          "walkingComponent": 5246,
+          "incidentEdges": [
+            "8211:road:\"Persiaran Bernas\"",
+            "8341:road:\"Persiaran Bernas\"",
+            "8342:footpath:\"Campus Footpath\""
+          ]
+        },
+        "distance": 12.8
+      }
+    ],
+    "osmCrossingsNearBridge": [
+      {
+        "wayId": 1125095048,
+        "tags": {
+          "crossing": "unmarked",
+          "footway": "crossing"
+        },
+        "vertexCount": 3
+      }
+    ]
+  },
+  "corridorB": {
+    "candidates": [
+      {
+        "roadNode": 5506,
+        "roadCoord": {
+          "lat": 3.118814,
+          "lon": 101.654468
+        },
+        "walkNode": 5506,
+        "walkCoord": {
+          "lat": 3.118814,
+          "lon": 101.654468
+        },
+        "gap": 0,
+        "roadEdges": [
+          "6205:road:\"Persiaran Akal\"",
+          "6217:footpath:\"Campus Footpath\"",
+          "6314:road:\"Persiaran Akal\""
+        ],
+        "walkEdges": [
+          "6205:road:\"Persiaran Akal\"",
+          "6217:footpath:\"Campus Footpath\"",
+          "6314:road:\"Persiaran Akal\""
+        ],
+        "walkComponent": 3
+      },
+      {
+        "roadNode": 5606,
+        "roadCoord": {
+          "lat": 3.118835,
+          "lon": 101.654473
+        },
+        "walkNode": 5506,
+        "walkCoord": {
+          "lat": 3.118814,
+          "lon": 101.654468
+        },
+        "gap": 2.4,
+        "roadEdges": [
+          "6314:road:\"Persiaran Akal\"",
+          "6424:road:\"Persiaran Akal\"",
+          "6425:road:\"Persiaran Akal\""
+        ],
+        "walkEdges": [
+          "6205:road:\"Persiaran Akal\"",
+          "6217:footpath:\"Campus Footpath\"",
+          "6314:road:\"Persiaran Akal\""
+        ],
+        "walkComponent": 3
+      },
+      {
+        "roadNode": 5937,
+        "roadCoord": {
+          "lat": 3.119078,
+          "lon": 101.654499
+        },
+        "walkNode": 5516,
+        "walkCoord": {
+          "lat": 3.119072,
+          "lon": 101.654469
+        },
+        "gap": 3.4,
+        "roadEdges": [
+          "6672:road:\"Persiaran Akal\"",
+          "6804:road:\"Lengkuk Cendakia\"",
+          "6805:road:\"Persiaran Akal\""
+        ],
+        "walkEdges": [
+          "6215:footpath:\"Campus Footpath\"",
+          "6326:footpath:\"Campus Footpath\""
+        ],
+        "walkComponent": 3
+      },
+      {
+        "roadNode": 5710,
+        "roadCoord": {
+          "lat": 3.118901,
+          "lon": 101.654465
+        },
+        "walkNode": 5506,
+        "walkCoord": {
+          "lat": 3.118814,
+          "lon": 101.654468
+        },
+        "gap": 9.7,
+        "roadEdges": [
+          "6424:road:\"Persiaran Akal\"",
+          "6548:road:\"Persiaran Akal\""
+        ],
+        "walkEdges": [
+          "6205:road:\"Persiaran Akal\"",
+          "6217:footpath:\"Campus Footpath\"",
+          "6314:road:\"Persiaran Akal\""
+        ],
+        "walkComponent": 3
+      },
+      {
+        "roadNode": 5826,
+        "roadCoord": {
+          "lat": 3.118984,
+          "lon": 101.654484
+        },
+        "walkNode": 5516,
+        "walkCoord": {
+          "lat": 3.119072,
+          "lon": 101.654469
+        },
+        "gap": 10,
+        "roadEdges": [
+          "6548:road:\"Persiaran Akal\"",
+          "6672:road:\"Persiaran Akal\""
+        ],
+        "walkEdges": [
+          "6215:footpath:\"Campus Footpath\"",
+          "6326:footpath:\"Campus Footpath\""
+        ],
+        "walkComponent": 3
+      },
+      {
+        "roadNode": 6187,
+        "roadCoord": {
+          "lat": 3.11936,
+          "lon": 101.654549
+        },
+        "walkNode": 7262,
+        "walkCoord": {
+          "lat": 3.119443,
+          "lon": 101.654497
+        },
+        "gap": 11,
+        "roadEdges": [
+          "6949:road:\"Lingkungan Budi\"",
+          "7096:road:\"Lingkungan Budi\""
+        ],
+        "walkEdges": [
+          "8150:footpath:\"Campus Footpath\"",
+          "8284:footpath:\"Campus Footpath\""
+        ],
+        "walkComponent": 3
+      },
+      {
+        "roadNode": 6059,
+        "roadCoord": {
+          "lat": 3.119297,
+          "lon": 101.654541
+        },
+        "walkNode": 5837,
+        "walkCoord": {
+          "lat": 3.119202,
+          "lon": 101.654439
+        },
+        "gap": 15.5,
+        "roadEdges": [
+          "6805:road:\"Persiaran Akal\"",
+          "6947:road:\"Lengkuk Cendakia\"",
+          "6948:road:\"Lengkuk Cendakia\"",
+          "6949:road:\"Lingkungan Budi\""
+        ],
+        "walkEdges": [
+          "6559:footpath:\"Campus Footpath\"",
+          "6690:footpath:\"Campus Footpath\""
+        ],
+        "walkComponent": 3
+      }
+    ]
+  },
+  "corridorC": {
+    "routeAt5x": {
+      "distance": 475.3,
+      "edges": 37,
+      "kinds": {
+        "road": 20,
+        "footpath": 6,
+        "coveredWalkway": 11,
+        "stairway": 0
+      },
+      "edgeIds": [
+        8835,
+        8690,
+        8548,
+        8408,
+        8277,
+        8144,
+        8024,
+        7899,
+        7900,
+        8023,
+        7898,
+        7769,
+        7643,
+        7521,
+        7391,
+        7247,
+        7246,
+        7390,
+        7518,
+        7528,
+        7399,
+        7255,
+        7103,
+        6954,
+        6953,
+        7101,
+        7116,
+        6965,
+        6964,
+        7114,
+        7112,
+        6959,
+        6811,
+        6676,
+        6677,
+        6814,
+        6962
+      ]
+    },
+    "routeAt8x": {
+      "distance": 631.5,
+      "edges": 39,
+      "kinds": {
+        "road": 10,
+        "footpath": 18,
+        "coveredWalkway": 11,
+        "stairway": 0
+      },
+      "edgeIds": [
+        8835,
+        8690,
+        8548,
+        8408,
+        8277,
+        8144,
+        8024,
+        7899,
+        7900,
+        8023,
+        7898,
+        7769,
+        7643,
+        7521,
+        7520,
+        7641,
+        7767,
+        7903,
+        7908,
+        7772,
+        7645,
+        7522,
+        7392,
+        7251,
+        7099,
+        6952,
+        6953,
+        7101,
+        7116,
+        6965,
+        6964,
+        7114,
+        7112,
+        6959,
+        6811,
+        6676,
+        6677,
+        6814,
+        6962
+      ]
+    },
+    "routeAt12x": {
+      "distance": 631.5,
+      "edges": 39,
+      "kinds": {
+        "road": 10,
+        "footpath": 18,
+        "coveredWalkway": 11,
+        "stairway": 0
+      },
+      "edgeIds": [
+        8835,
+        8690,
+        8548,
+        8408,
+        8277,
+        8144,
+        8024,
+        7899,
+        7900,
+        8023,
+        7898,
+        7769,
+        7643,
+        7521,
+        7520,
+        7641,
+        7767,
+        7903,
+        7908,
+        7772,
+        7645,
+        7522,
+        7392,
+        7251,
+        7099,
+        6952,
+        6953,
+        7101,
+        7116,
+        6965,
+        6964,
+        7114,
+        7112,
+        6959,
+        6811,
+        6676,
+        6677,
+        6814,
+        6962
+      ]
+    },
+    "routeAt20x": {
+      "distance": 631.5,
+      "edges": 39,
+      "kinds": {
+        "road": 10,
+        "footpath": 18,
+        "coveredWalkway": 11,
+        "stairway": 0
+      },
+      "edgeIds": [
+        8835,
+        8690,
+        8548,
+        8408,
+        8277,
+        8144,
+        8024,
+        7899,
+        7900,
+        8023,
+        7898,
+        7769,
+        7643,
+        7521,
+        7520,
+        7641,
+        7767,
+        7903,
+        7908,
+        7772,
+        7645,
+        7522,
+        7392,
+        7251,
+        7099,
+        6952,
+        6953,
+        7101,
+        7116,
+        6965,
+        6964,
+        7114,
+        7112,
+        6959,
+        6811,
+        6676,
+        6677,
+        6814,
+        6962
+      ]
+    },
+    "discontinuities": 0,
+    "matchedAlt": 26,
+    "longestRoadRunMetres": 48
+  },
+  "entranceNodes": {
+    "library": {
+      "node": 7888
+    },
+    "pjGate": {
+      "node": 3544
+    }
+  }
+}

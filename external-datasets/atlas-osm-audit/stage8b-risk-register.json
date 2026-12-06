@@ -1,0 +1,116 @@
+{
+  "metadata": {
+    "stage": "8B",
+    "date": "2026-12-05",
+    "type": "risk register for the live-navigation implementation plan",
+    "note": "Risks are pre-implementation; every entry has a designed mitigation. No safety or accessibility claims are made by connectivity or feature presence."
+  },
+  "risks": [
+    {
+      "id": "R1",
+      "title": "GPS accuracy too low for reliable instruction advancement",
+      "category": "sensor",
+      "likelihood": "high (campus urban canyon, building遮挡)",
+      "impact": "high — instructions skip, flap, or stall; visually impaired user misdirected",
+      "mitigation": [
+        "Upgrade watcher to High accuracy while navigating (design §2)",
+        "lowAccuracy flag suppresses advancement when accuracy > 30 m",
+        "Monotonic index + 2-confirmation hysteresis (no flapping)",
+        "Stored distanceToNextMetres used as fallback display when GPS is poor"
+      ],
+      "residualRisk": "Advancement may pause temporarily in poor coverage; user sees last-known instruction — safe-degradation by design",
+      "testCoverage": "L1 unit tests with jitter simulation; L2/L3 device tests"
+    },
+    {
+      "id": "R2",
+      "title": "False arrival detection (drift enters radius briefly)",
+      "category": "algorithm",
+      "likelihood": "medium",
+      "impact": "medium — premature 'arrived' ends guidance early",
+      "mitigation": "3 consecutive fixes inside 20 m radius; streak resets on exit; arrival latches only after confirmation",
+      "residualRisk": "low",
+      "testCoverage": "L2 unit tests: in/out/in drift without confirmation"
+    },
+    {
+      "id": "R3",
+      "title": "Off-route false positives from GPS drift",
+      "category": "algorithm",
+      "likelihood": "medium",
+      "impact": "medium — unnecessary warnings undermine trust",
+      "mitigation": "40 m threshold + 3 consecutive readings; manual-only reroute (no auto-rerouting per stage restrictions)",
+      "residualRisk": "low",
+      "testCoverage": "L6 drift simulation tests"
+    },
+    {
+      "id": "R4",
+      "title": "Speech missed due to dedup rules",
+      "category": "voice",
+      "likelihood": "low",
+      "impact": "high for the target user group",
+      "mitigation": "Dedup only prevents repetition of the SAME instruction+bucket; bucket transitions always speak; interrupt:true lets urgent announcements override; arrival/off-route always speak",
+      "residualRisk": "very low",
+      "testCoverage": "L4 unit tests: bucket transitions, index advancement, override behaviour"
+    },
+    {
+      "id": "R5",
+      "title": "TTS unavailable or wrong language on device",
+      "category": "dependency",
+      "likelihood": "low",
+      "impact": "medium — voice guidance lost",
+      "mitigation": "expo-speech is first-party Expo (same SDK 58); graceful silent fallback with visual+haptic unaffected; EN/MS string table",
+      "residualRisk": "low",
+      "testCoverage": "L4 failure-injection test"
+    },
+    {
+      "id": "R6",
+      "title": "New dependencies (expo-speech, expo-haptics) violate project dependency rules",
+      "category": "process",
+      "likelihood": "certain unless approved",
+      "impact": "blocks L4/L5",
+      "mitigation": "Explicit user approval required BEFORE install; both are first-party Expo modules (not third-party); L1-L3 deliver value without them",
+      "residualRisk": "none if plan order followed"
+    },
+    {
+      "id": "R7",
+      "title": "Live panel state conflicts with existing route/destination logic",
+      "category": "state-management",
+      "likelihood": "low (audited)",
+      "impact": "medium — stale route or duplicated routes",
+      "mitigation": "Additive state only (navigationActive, progress, arrivalConfirmed); STOP reuses existing clear logic; live mode reads but never mutates route/instructions; tactile routes (routePurpose 'tactile') excluded from live mode",
+      "residualRisk": "low",
+      "testCoverage": "L3 component state tests + existing 54/22/72-test regressions must stay green"
+    },
+    {
+      "id": "R8",
+      "title": "Route data itself has known gaps (Stage 6D issues A-1/B-1 unverified)",
+      "category": "data",
+      "likelihood": "certain (documented)",
+      "impact": "medium — live navigation guides users along road-heavy segments in specific corridors until field-verified connections exist",
+      "mitigation": "Live navigation does NOT change route data or claims; the route-status provenance ('includes-unverified-edges') stays visible; corridor fixes remain gated on Stage 6D field verification",
+      "residualRisk": "unchanged from current static routing — live mode neither adds nor removes data risk"
+    },
+    {
+      "id": "R9",
+      "title": "Battery drain from High-accuracy GPS + speech",
+      "category": "device",
+      "likelihood": "medium",
+      "impact": "low-medium",
+      "mitigation": "High accuracy only while navigating; watcher restored on STOP; speech events are short",
+      "residualRisk": "acceptable for a navigation session"
+    },
+    {
+      "id": "R10",
+      "title": "Screen-reader support incomplete",
+      "category": "accessibility",
+      "likelihood": "medium (labels planned but untested until L3 device tests)",
+      "impact": "high for target users",
+      "mitigation": "accessibilityRole/Label on every control; live region for status; TalkBack/VoiceOver device test is a required L3 exit criterion",
+      "residualRisk": "low after device pass"
+    }
+  ],
+  "notRisks": [
+    "Routing correctness: unchanged — live navigation uses the existing validated Atlas engine, costs, safeguards, and provenance.",
+    "Tactile survey data: untouched by the plan.",
+    "Wheelchair/accessibility classification: untouched; no new accessibility claims introduced."
+  ]
+}

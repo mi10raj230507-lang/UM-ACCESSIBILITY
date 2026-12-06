@@ -1,0 +1,9 @@
+{
+  "pass": 42,
+  "fail": 0,
+  "testRoute": {
+    "distance": 1489.5999999999997,
+    "vertices": 102,
+    "instructions": 18
+  }
+}

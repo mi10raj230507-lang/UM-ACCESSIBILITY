@@ -1,0 +1,9 @@
+{
+  "pass": 51,
+  "fail": 0,
+  "destinations": {
+    "fsktm": "node 10946",
+    "mosque": "node 10911",
+    "engineeringZone": "coordinate"
+  }
+}

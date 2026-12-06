@@ -36,8 +36,18 @@ yarn-error.*
 # typescript
 *.tsbuildinfo
 
-example
-
 # generated native folders
 /ios
 /android
+
+# Local backups
+.backup-data/
+.s7b-before/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log

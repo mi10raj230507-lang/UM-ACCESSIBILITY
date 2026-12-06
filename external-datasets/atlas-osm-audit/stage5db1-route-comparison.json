@@ -1,0 +1,87 @@
+[
+  {
+    "name": "Library->Science",
+    "before": {
+      "start": 7888,
+      "dest": 8051,
+      "dist": 298.13
+    },
+    "after": {
+      "start": 5965,
+      "dest": 8051,
+      "dist": 269.86
+    },
+    "startClass": "pedestrian",
+    "destClass": "pedestrian",
+    "startSnapDist": 41.7,
+    "destSnapDist": 5.8,
+    "byKind": {
+      "road": 24,
+      "footpath": 2,
+      "coveredWalkway": 6,
+      "stairway": 0
+    },
+    "total": 32
+  },
+  {
+    "name": "Library->South",
+    "before": {
+      "start": 7888,
+      "dest": 10539,
+      "dist": 1082.67
+    },
+    "after": {
+      "start": 5965,
+      "dest": 9249,
+      "dist": 709.01
+    },
+    "startClass": "pedestrian",
+    "destClass": "pedestrian",
+    "startSnapDist": 41.7,
+    "destSnapDist": 33.9,
+    "byKind": {
+      "road": 40,
+      "footpath": 21,
+      "coveredWalkway": 2,
+      "stairway": 0
+    },
+    "total": 63
+  },
+  {
+    "name": "PJ->Library",
+    "before": {
+      "start": 3544,
+      "dest": 7888,
+      "dist": 783.63
+    },
+    "after": {
+      "start": 3908,
+      "dest": 5965,
+      "dist": 719.87
+    },
+    "startClass": "pedestrian",
+    "destClass": "pedestrian",
+    "startSnapDist": 6.9,
+    "destSnapDist": 41.7,
+    "byKind": {
+      "road": 30,
+      "footpath": 14,
+      "coveredWalkway": 2,
+      "stairway": 0
+    },
+    "total": 46
+  },
+  {
+    "name": "FSKTM",
+    "after": {
+      "dist": 1376.1
+    },
+    "byKind": {
+      "road": 90,
+      "footpath": 5,
+      "coveredWalkway": 7,
+      "stairway": 0
+    },
+    "total": 102
+  }
+]
