@@ -1,5 +1,5 @@
 // describer.ts — scene description via the deployed `analyze-image` Edge Function (Gemini 2.5 Flash)
-import { supabase } from '../lib/supabase';
+import { supabase, isSupabaseConfigured, missingSupabaseConfig } from '../lib/supabase';
 
 interface AnalyzeImageResponse {
   description?: unknown;
@@ -16,6 +16,16 @@ export async function describeScene(
 ): Promise<string> {
   if (!imageBase64) {
     throw new Error('No image data provided for scene description.');
+  }
+
+  // Friendly configuration error: never crash — the rest of the app
+  // (map, navigation, detection) keeps working without descriptions.
+  if (!isSupabaseConfigured || supabase === null) {
+    throw new Error(
+      'Scene description is not configured on this build. ' +
+        `Missing: ${missingSupabaseConfig.join(', ')}. ` +
+        'Ask the developer to set the Supabase environment variables.'
+    );
   }
 
   const { data, error } = await supabase.functions.invoke('analyze-image', {

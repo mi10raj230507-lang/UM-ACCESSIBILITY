@@ -42,8 +42,15 @@ export async function detect(photoBase64: string): Promise<Detection[]> {
   }));
 }
 
-// Wrapper for the app: takes the photo object from takePictureAsync
+// Wrapper for the app: takes the photo object from takePictureAsync.
+// A missing/empty Base64 payload is an ERROR, not an empty result —
+// silently returning [] looked identical to "no objects detected"
+// and hid capture failures from the user.
 export async function detectPhoto(photo: { base64?: string; uri: string }): Promise<Detection[]> {
-  if (!photo.base64) return [];
+  if (!photo.base64) {
+    throw new Error(
+      'Camera capture returned no image data. Stop detection and try again.'
+    );
+  }
   return detect(photo.base64);
 }

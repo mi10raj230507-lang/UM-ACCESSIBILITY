@@ -1,0 +1,3570 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T06:31:49Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "id": 304761809,
+      "lat": 3.1183111,
+      "lon": 101.6434953,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 665342016,
+      "lat": 3.1156048,
+      "lon": 101.6622582,
+      "tags": {
+        "crossing": "traffic_signals",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 1497342931,
+      "lat": 3.1132786,
+      "lon": 101.6485589,
+      "tags": {
+        "crossing": "uncontrolled;marked",
+        "crossing_ref": "zebra",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 1515037361,
+      "lat": 3.1091612,
+      "lon": 101.6682102,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 1583576531,
+      "lat": 3.1108046,
+      "lon": 101.6363975,
+      "tags": {
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Symphony",
+        "passenger_information_display": "yes",
+        "public_transport": "platform",
+        "ref": "PJ277",
+        "route_ref": "780;T787",
+        "shelter": "yes",
+        "tactile_paving": "no"
+      }
+    },
+    {
+      "id": 1585803996,
+      "lat": 3.1132082,
+      "lon": 101.6516551,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 2083111504,
+      "lat": 3.1092957,
+      "lon": 101.6443114,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing",
+        "source": "DigitalGlobe-Standard"
+      }
+    },
+    {
+      "id": 2083111539,
+      "lat": 3.110181,
+      "lon": 101.652903,
+      "tags": {
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "name": "PPUM Federal",
+        "name:en": "PPUM Federal",
+        "name:ms": "PPUM Federal",
+        "network": "Rapid KL Bus",
+        "operator": "Rapid Bus;Causeway Link;Wawasan Sutera",
+        "passenger_information_display": "no",
+        "public_transport": "platform",
+        "ref": "PJ597",
+        "route_ref": "710;P701750;751;770;772",
+        "shelter": "yes",
+        "tactile_paving": "no",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "id": 2692369163,
+      "lat": 3.1216123,
+      "lon": 101.6539951,
+      "tags": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "crossing:markings": "yes",
+        "highway": "crossing",
+        "traffic_calming": "table"
+      }
+    },
+    {
+      "id": 2825690661,
+      "lat": 3.119142,
+      "lon": 101.6556504,
+      "tags": {
+        "crossing": "zebra",
+        "highway": "crossing",
+        "traffic_calming": "table"
+      }
+    },
+    {
+      "id": 2825690727,
+      "lat": 3.1208232,
+      "lon": 101.654629,
+      "tags": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "highway": "crossing",
+        "traffic_calming": "table",
+        "traffic_signals:sound": "yes"
+      }
+    },
+    {
+      "id": 3440282000,
+      "lat": 3.1133554,
+      "lon": 101.6515185,
+      "tags": {
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "name": "PPUM (Utara)",
+        "name:en": "PPUM (Utara)",
+        "name:ms": "PPUM (Utara)",
+        "network": "Rapid KL Bus;LRT Feeder Bus;PJ City Bus",
+        "operator": "Rapid Bus",
+        "public_transport": "platform",
+        "ref": "PJ249",
+        "route_ref": "780;PJ01",
+        "shelter": "yes",
+        "tactile_paving": "no",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "id": 3440282001,
+      "lat": 3.1189433,
+      "lon": 101.6355018,
+      "tags": {
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Jaya One Mall (Opp)",
+        "network": "LRT Feeder Bus;PJ City Bus",
+        "old_ref": "UN3",
+        "operator": "Rapid Bus",
+        "public_transport": "platform",
+        "ref": "PJ212",
+        "route_ref": "PJ02;T790",
+        "shelter": "yes",
+        "tactile_paving": "no"
+      }
+    },
+    {
+      "id": 3440282002,
+      "lat": 3.118802,
+      "lon": 101.6386475,
+      "tags": {
+        "asset_ref": "Jabatan Kerajaan Tempatan",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "UIA PJ (Selatan)",
+        "name:en": "UIA PJ (South)",
+        "network": "MRT Feeder Bus",
+        "operator": "Rapid Bus",
+        "public_transport": "platform",
+        "ref": "PJ237",
+        "route_ref": "T815",
+        "shelter": "yes",
+        "tactile_paving": "yes"
+      }
+    },
+    {
+      "id": 4541879557,
+      "lat": 3.1071373,
+      "lon": 101.6465776,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 4631809656,
+      "lat": 3.1287474,
+      "lon": 101.6700113,
+      "tags": {
+        "crossing": "traffic_signals",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 4664985894,
+      "lat": 3.1171548,
+      "lon": 101.6680174,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing",
+        "traffic_calming": "table"
+      }
+    },
+    {
+      "id": 4725328832,
+      "lat": 3.1131396,
+      "lon": 101.6643014,
+      "tags": {
+        "crossing": "marked",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 5267240824,
+      "lat": 3.1101726,
+      "lon": 101.6674789,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 5335082628,
+      "lat": 3.1093955,
+      "lon": 101.6445853,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing",
+        "source": "DigitalGlobe-Standard"
+      }
+    },
+    {
+      "id": 5335082629,
+      "lat": 3.1097423,
+      "lon": 101.6420054,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 5335082633,
+      "lat": 3.1095616,
+      "lon": 101.6428552,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing",
+        "source": "DigitalGlobe-Standard"
+      }
+    },
+    {
+      "id": 5382877308,
+      "lat": 3.1169202,
+      "lon": 101.6682118,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing",
+        "traffic_calming": "table"
+      }
+    },
+    {
+      "id": 5382877309,
+      "lat": 3.1170116,
+      "lon": 101.6682279,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing",
+        "traffic_calming": "table"
+      }
+    },
+    {
+      "id": 5382877311,
+      "lat": 3.1171318,
+      "lon": 101.6683342,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 5459268027,
+      "lat": 3.1355124,
+      "lon": 101.6732957,
+      "tags": {
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Bangsar Park (Tengah)",
+        "public_transport": "platform",
+        "ref": "KL1144",
+        "shelter": "yes",
+        "tactile_paving": "no"
+      }
+    },
+    {
+      "id": 5668356930,
+      "lat": 3.1183041,
+      "lon": 101.6736355,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 5727133576,
+      "lat": 3.1172769,
+      "lon": 101.6571168,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 5740392039,
+      "lat": 3.1224346,
+      "lon": 101.6531736,
+      "tags": {
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 5740392042,
+      "lat": 3.122158,
+      "lon": 101.6533373,
+      "tags": {
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 5740392066,
+      "lat": 3.1217613,
+      "lon": 101.653844,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 5758066002,
+      "lat": 3.1093329,
+      "lon": 101.6439635,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 5758066006,
+      "lat": 3.109377,
+      "lon": 101.6438187,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 5765396053,
+      "lat": 3.1143157,
+      "lon": 101.6510432,
+      "tags": {
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "name": "PPUM Main Gate",
+        "name:en": "PPUM Main Gate",
+        "network": "Rapid Penang",
+        "network:wikidata": "Q4259055",
+        "old_ref": "UN8",
+        "operator": "Rapid Bus",
+        "operator:wikidata": "Q7294127",
+        "public_transport": "platform",
+        "ref": "PJ248",
+        "route_ref": "T786;T790",
+        "shelter": "yes",
+        "tactile_paving": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "id": 5778730002,
+      "lat": 3.1138339,
+      "lon": 101.6512635,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 5778730007,
+      "lat": 3.1137941,
+      "lon": 101.6509711,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 5780574365,
+      "lat": 3.1114761,
+      "lon": 101.6627323,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 5831933053,
+      "lat": 3.1187798,
+      "lon": 101.6611497,
+      "tags": {
+        "crossing": "zebra",
+        "crossing:markings": "zebra",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 5907860389,
+      "lat": 3.1324159,
+      "lon": 101.6732321,
+      "tags": {
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Bangsar Baru (Timur)",
+        "public_transport": "platform",
+        "ref": "KL1158",
+        "shelter": "no",
+        "tactile_paving": "no"
+      }
+    },
+    {
+      "id": 6660515558,
+      "lat": 3.1102733,
+      "lon": 101.6650191,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 6660549189,
+      "lat": 3.1110027,
+      "lon": 101.6678065,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 6660549190,
+      "lat": 3.1117427,
+      "lon": 101.667806,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7142443919,
+      "lat": 3.1290095,
+      "lon": 101.6708923,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149087075,
+      "lat": 3.113831,
+      "lon": 101.6623429,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149087078,
+      "lat": 3.1132938,
+      "lon": 101.6622737,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149087081,
+      "lat": 3.1125186,
+      "lon": 101.6621597,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149128613,
+      "lat": 3.1095836,
+      "lon": 101.6626839,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149128617,
+      "lat": 3.1094494,
+      "lon": 101.6628259,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149128619,
+      "lat": 3.1100501,
+      "lon": 101.6624852,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149128620,
+      "lat": 3.1099643,
+      "lon": 101.662546,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149128630,
+      "lat": 3.1113994,
+      "lon": 101.6623849,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149128640,
+      "lat": 3.1107347,
+      "lon": 101.6631515,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149128646,
+      "lat": 3.1102637,
+      "lon": 101.6638213,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149128647,
+      "lat": 3.1102251,
+      "lon": 101.6638851,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149128652,
+      "lat": 3.1100636,
+      "lon": 101.6642393,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149128653,
+      "lat": 3.1100119,
+      "lon": 101.6644147,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149128695,
+      "lat": 3.113942,
+      "lon": 101.6626452,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149128696,
+      "lat": 3.1139939,
+      "lon": 101.6626533,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149128704,
+      "lat": 3.1105794,
+      "lon": 101.6621288,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149128705,
+      "lat": 3.1146984,
+      "lon": 101.6627608,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149128706,
+      "lat": 3.1146764,
+      "lon": 101.6623299,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149128707,
+      "lat": 3.1147264,
+      "lon": 101.6624622,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149128708,
+      "lat": 3.1147292,
+      "lon": 101.6625469,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149128709,
+      "lat": 3.1147287,
+      "lon": 101.6626866,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149142456,
+      "lat": 3.1300896,
+      "lon": 101.6710465,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149176689,
+      "lat": 3.127524,
+      "lon": 101.6706924,
+      "tags": {
+        "crossing": "traffic_signals",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149176690,
+      "lat": 3.127515,
+      "lon": 101.6707425,
+      "tags": {
+        "crossing": "traffic_signals",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7149187282,
+      "lat": 3.1313008,
+      "lon": 101.6711601,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7151038288,
+      "lat": 3.1128076,
+      "lon": 101.6625368,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7151038291,
+      "lat": 3.1099138,
+      "lon": 101.6665734,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7151038292,
+      "lat": 3.109937,
+      "lon": 101.6666335,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7151038293,
+      "lat": 3.1099397,
+      "lon": 101.666738,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7151751790,
+      "lat": 3.1113345,
+      "lon": 101.6627528,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7151751805,
+      "lat": 3.1111398,
+      "lon": 101.6627475,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7151751806,
+      "lat": 3.1112548,
+      "lon": 101.6626656,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7151751811,
+      "lat": 3.1101822,
+      "lon": 101.6664572,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "flush"
+      }
+    },
+    {
+      "id": 7151751825,
+      "lat": 3.1099299,
+      "lon": 101.6679055,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "lowered"
+      }
+    },
+    {
+      "id": 7151751832,
+      "lat": 3.1101788,
+      "lon": 101.6665843,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7151751833,
+      "lat": 3.1101799,
+      "lon": 101.6664934,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7151751834,
+      "lat": 3.1101757,
+      "lon": 101.6666869,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7151751835,
+      "lat": 3.1101712,
+      "lon": 101.6667978,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7151751836,
+      "lat": 3.1101892,
+      "lon": 101.667014,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7162023577,
+      "lat": 3.1146509,
+      "lon": 101.6617607,
+      "tags": {
+        "alt_name": "KL Gateway - LRT Universiti",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "covered": "yes",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "name": "KL Gateway - LRT Universiti",
+        "name:ms": "LRT Universiti (Utara)",
+        "network": "Rapid KL Bus;LRT Feeder Bus",
+        "network:wikidata": "Q3271384",
+        "operator": "Rapid Bus",
+        "operator:wikidata": "Q4209298",
+        "public_transport": "platform",
+        "ref": "KL1441",
+        "route_ref": "750;751;772;780;T790",
+        "shelter": "yes",
+        "tactile_paving": "no"
+      }
+    },
+    {
+      "id": 7190062347,
+      "lat": 3.1288203,
+      "lon": 101.67003,
+      "tags": {
+        "crossing": "traffic_signals",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7239593120,
+      "lat": 3.1091542,
+      "lon": 101.6680955,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7241062103,
+      "lat": 3.1187169,
+      "lon": 101.6430889,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7241070369,
+      "lat": 3.1298439,
+      "lon": 101.67302,
+      "tags": {
+        "crossing": "traffic_signals",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7241070370,
+      "lat": 3.1297825,
+      "lon": 101.672931,
+      "tags": {
+        "crossing": "traffic_signals",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7250308607,
+      "lat": 3.1325994,
+      "lon": 101.672493,
+      "tags": {
+        "crossing": "traffic_signals",
+        "highway": "crossing",
+        "traffic_signals:vibration": "no"
+      }
+    },
+    {
+      "id": 7250308608,
+      "lat": 3.1325987,
+      "lon": 101.6725824,
+      "tags": {
+        "crossing": "traffic_signals",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7258885319,
+      "lat": 3.1135492,
+      "lon": 101.6510888,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7394820568,
+      "lat": 3.1107621,
+      "lon": 101.6651071,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7531256265,
+      "lat": 3.1313943,
+      "lon": 101.6705417,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing",
+        "traffic_calming": "table"
+      }
+    },
+    {
+      "id": 7620849077,
+      "lat": 3.1288452,
+      "lon": 101.670789,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing",
+        "traffic_calming": "table"
+      }
+    },
+    {
+      "id": 7620849513,
+      "lat": 3.1285341,
+      "lon": 101.6687645,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 7620850096,
+      "lat": 3.129125,
+      "lon": 101.6700948,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing",
+        "traffic_calming": "table"
+      }
+    },
+    {
+      "id": 7975702085,
+      "lat": 3.1212158,
+      "lon": 101.6536231,
+      "tags": {
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "check_date": "2026-11-20",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "level": "0",
+        "lit": "yes",
+        "name": "Perpustakaan UM",
+        "network": "LRT Feeder Bus;MRT Feeder Bus",
+        "operator": "Rapid Bus",
+        "public_transport": "platform",
+        "public_transport:version": "2",
+        "ref": "KL1109",
+        "route_ref": "T789;T815",
+        "shelter": "yes",
+        "tactile_paving": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "id": 7990335495,
+      "lat": 3.1214745,
+      "lon": 101.6605757,
+      "tags": {
+        "crossing": "marked",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8119172785,
+      "lat": 3.1184034,
+      "lon": 101.6431202,
+      "tags": {
+        "crossing": "traffic_signals",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8119172786,
+      "lat": 3.1183934,
+      "lon": 101.6434257,
+      "tags": {
+        "crossing": "traffic_signals",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8119172787,
+      "lat": 3.118333,
+      "lon": 101.6433476,
+      "tags": {
+        "crossing": "traffic_signals",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8119172788,
+      "lat": 3.1183374,
+      "lon": 101.6432439,
+      "tags": {
+        "crossing": "traffic_signals",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8119172789,
+      "lat": 3.1187638,
+      "lon": 101.6435955,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8119172790,
+      "lat": 3.1186438,
+      "lon": 101.6432594,
+      "tags": {
+        "crossing": "traffic_signals",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8119172791,
+      "lat": 3.1186399,
+      "lon": 101.6433551,
+      "tags": {
+        "crossing": "traffic_signals",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8342925604,
+      "lat": 3.1313041,
+      "lon": 101.6710748,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8342925611,
+      "lat": 3.1312452,
+      "lon": 101.6716936,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8342955145,
+      "lat": 3.129914,
+      "lon": 101.6714464,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8342955146,
+      "lat": 3.1300405,
+      "lon": 101.6716739,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8342955147,
+      "lat": 3.1300894,
+      "lon": 101.6711231,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8541817994,
+      "lat": 3.1098885,
+      "lon": 101.6679526,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8541817997,
+      "lat": 3.1097483,
+      "lon": 101.6680925,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8541818008,
+      "lat": 3.1101568,
+      "lon": 101.6681541,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8608616388,
+      "lat": 3.1137977,
+      "lon": 101.6511787,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8608616389,
+      "lat": 3.1137702,
+      "lon": 101.6510757,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8608616392,
+      "lat": 3.113659,
+      "lon": 101.6510609,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8626773119,
+      "lat": 3.1077818,
+      "lon": 101.670558,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8626773120,
+      "lat": 3.1078858,
+      "lon": 101.6705846,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8626773121,
+      "lat": 3.1080999,
+      "lon": 101.6699185,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8626773122,
+      "lat": 3.1080007,
+      "lon": 101.6698834,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8626773125,
+      "lat": 3.1084002,
+      "lon": 101.6682762,
+      "tags": {
+        "crossing:signals": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8626773126,
+      "lat": 3.1085027,
+      "lon": 101.6682776,
+      "tags": {
+        "crossing:signals": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8626830866,
+      "lat": 3.11302,
+      "lon": 101.6642094,
+      "tags": {
+        "crossing": "marked",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8626830867,
+      "lat": 3.1129331,
+      "lon": 101.6641632,
+      "tags": {
+        "crossing": "marked",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8626830869,
+      "lat": 3.1130133,
+      "lon": 101.664102,
+      "tags": {
+        "crossing": "marked",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8626830870,
+      "lat": 3.1130589,
+      "lon": 101.6640266,
+      "tags": {
+        "crossing": "marked",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8627339682,
+      "lat": 3.1360965,
+      "lon": 101.672735,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8627339683,
+      "lat": 3.1360978,
+      "lon": 101.6726543,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8627339684,
+      "lat": 3.1382454,
+      "lon": 101.6726036,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8627339685,
+      "lat": 3.138227,
+      "lon": 101.6725192,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8850074172,
+      "lat": 3.1108939,
+      "lon": 101.6612165,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 8850105206,
+      "lat": 3.1109759,
+      "lon": 101.6617274,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9172420513,
+      "lat": 3.1186937,
+      "lon": 101.6630122,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "raised"
+      }
+    },
+    {
+      "id": 9196345736,
+      "lat": 3.1247258,
+      "lon": 101.6601463,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9196824963,
+      "lat": 3.1260267,
+      "lon": 101.6602786,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9196824964,
+      "lat": 3.1259726,
+      "lon": 101.6606093,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9197001767,
+      "lat": 3.1188916,
+      "lon": 101.6544117,
+      "tags": {
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Fakulti Perniagaan dan Perakaunan",
+        "name:ms": "Fakulti Perniagaan dan Perakaunan",
+        "network": "Rapid KL",
+        "network:wikidata": "Q3271384",
+        "operator": "Prasarana Malaysia",
+        "operator:wikidata": "Q4209298",
+        "public_transport": "platform",
+        "ref": "KL1105",
+        "shelter": "no",
+        "tactile_paving": "no",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "id": 9197001786,
+      "lat": 3.1245135,
+      "lon": 101.6515666,
+      "tags": {
+        "alt_name": "Kurshiah / Bestari / Za'ba RC (KK3/4/7)",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Kolej Kediaman Keempat",
+        "name:ms": "Kolej Kediaman Keempat",
+        "network": "T815",
+        "operator": "Rapid KL;Universiti Malaya",
+        "public_transport": "platform",
+        "ref": "KL2348",
+        "route_ref": "T815;BA",
+        "shelter": "yes",
+        "tactile_paving": "yes"
+      }
+    },
+    {
+      "id": 9197014265,
+      "lat": 3.1291637,
+      "lon": 101.6601766,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9198723744,
+      "lat": 3.1070952,
+      "lon": 101.6395597,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9198723745,
+      "lat": 3.107459,
+      "lon": 101.6397004,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9198723746,
+      "lat": 3.1091289,
+      "lon": 101.6410218,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9198723747,
+      "lat": 3.1092686,
+      "lon": 101.6412654,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9198723749,
+      "lat": 3.1093301,
+      "lon": 101.641435,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9198723760,
+      "lat": 3.108694,
+      "lon": 101.6453121,
+      "tags": {
+        "crossing": "marked",
+        "crossing:island": "no",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9198723761,
+      "lat": 3.1080639,
+      "lon": 101.6459969,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9198723762,
+      "lat": 3.1079545,
+      "lon": 101.6460971,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9198723771,
+      "lat": 3.1086516,
+      "lon": 101.6452856,
+      "tags": {
+        "crossing": "marked",
+        "crossing:island": "no",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9198723772,
+      "lat": 3.108036,
+      "lon": 101.6459679,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9198723773,
+      "lat": 3.1079268,
+      "lon": 101.6460681,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9198723776,
+      "lat": 3.1084463,
+      "lon": 101.6455473,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9198723777,
+      "lat": 3.1084845,
+      "lon": 101.6455787,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9221724478,
+      "lat": 3.1283687,
+      "lon": 101.64278,
+      "tags": {
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "MRT Phileo Damansara Pintu A",
+        "name:en": "MRT Phileo Damansara Entrance A",
+        "network": "LRT Feeder Bus;MRT Feeder Bus",
+        "network:wikidata": "Q3271384",
+        "operator": "Rapid Bus",
+        "operator:wikidata": "Q4209298",
+        "public_transport": "platform",
+        "ref": "PJ823",
+        "route_ref": "T786;T815;T816",
+        "shelter": "yes",
+        "tactile_paving": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "id": 9266768629,
+      "lat": 3.1299204,
+      "lon": 101.671396,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9266768634,
+      "lat": 3.1291618,
+      "lon": 101.6701172,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing",
+        "traffic_calming": "table"
+      }
+    },
+    {
+      "id": 9295841596,
+      "lat": 3.1148303,
+      "lon": 101.6623897,
+      "tags": {
+        "crossing:signals": "yes",
+        "highway": "crossing",
+        "traffic_signals:vibration": "no"
+      }
+    },
+    {
+      "id": 9295841710,
+      "lat": 3.1177734,
+      "lon": 101.6630831,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9315896280,
+      "lat": 3.1209202,
+      "lon": 101.6384366,
+      "tags": {
+        "alt_name": "Perumahan Seksyen 16",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "UIA PJ (Barat)",
+        "name:en": "UIA PJ (West)",
+        "operator": "Rapid KL;Universiti Malaya",
+        "public_transport": "platform",
+        "ref": "PJ236",
+        "route_ref": "T787;T815;D",
+        "shelter": "yes",
+        "tactile_paving": "no",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "id": 9318468073,
+      "lat": 3.1215026,
+      "lon": 101.6604433,
+      "tags": {
+        "crossing": "marked",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9318468146,
+      "lat": 3.1218863,
+      "lon": 101.6608416,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9416820180,
+      "lat": 3.1175688,
+      "lon": 101.6559932,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9503965714,
+      "lat": 3.1303415,
+      "lon": 101.6491334,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9503965720,
+      "lat": 3.1299868,
+      "lon": 101.6491382,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9509924224,
+      "lat": 3.1297703,
+      "lon": 101.6607572,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9509924446,
+      "lat": 3.1292068,
+      "lon": 101.6609573,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9509977217,
+      "lat": 3.1220693,
+      "lon": 101.6581239,
+      "tags": {
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9509977256,
+      "lat": 3.1218582,
+      "lon": 101.657421,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9509977258,
+      "lat": 3.1218521,
+      "lon": 101.6596854,
+      "tags": {
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9510758566,
+      "lat": 3.1182837,
+      "lon": 101.6569704,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9521163933,
+      "lat": 3.1256002,
+      "lon": 101.6539922,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9521164064,
+      "lat": 3.1226331,
+      "lon": 101.6515882,
+      "tags": {
+        "crossing": "unmarked",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9521164065,
+      "lat": 3.1225768,
+      "lon": 101.6526267,
+      "tags": {
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9702029495,
+      "lat": 3.1177925,
+      "lon": 101.666624,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9702032222,
+      "lat": 3.1184133,
+      "lon": 101.6644135,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9702032223,
+      "lat": 3.1183511,
+      "lon": 101.664793,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9702032226,
+      "lat": 3.1188627,
+      "lon": 101.6639091,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 9804194872,
+      "lat": 3.1135079,
+      "lon": 101.6503336,
+      "tags": {
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "University Tower",
+        "network": "Rapid KL Bus;LRT Feeder Bus;PJ City Bus",
+        "operator": "Rapid Bus",
+        "public_transport": "platform",
+        "ref": "PJ251",
+        "route_ref": "780;PJ02;T786",
+        "shelter": "yes",
+        "tactile_paving": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "id": 9804194874,
+      "lat": 3.1143281,
+      "lon": 101.6507971,
+      "tags": {
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "name": "PPUM",
+        "name:en": "PPUM",
+        "name:ms": "PPUM",
+        "network": "Rapid KL",
+        "old_ref": "UN7",
+        "operator": "Rapid KL",
+        "public_transport": "platform",
+        "ref": "PJ258",
+        "route_ref": "T790",
+        "shelter": "yes",
+        "tactile_paving": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "id": 9804194876,
+      "lat": 3.1170839,
+      "lon": 101.6497149,
+      "tags": {
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "departures_board": "realtime;timetable",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "MAHSA University (Timur)",
+        "name:en": "MAHSA University (East)",
+        "name:ms": "MAHSA University (Timur)",
+        "network": "Rapid KL Bus;PJ City Bus",
+        "operator": "Rapid Bus",
+        "public_transport": "platform",
+        "ref": "PJ247",
+        "route_ref": "PJ02;T786;T815;PJ01",
+        "shelter": "yes",
+        "tactile_paving": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "id": 10112911486,
+      "lat": 3.1210064,
+      "lon": 101.6535242,
+      "tags": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "highway": "crossing",
+        "traffic_calming": "table",
+        "traffic_signals:sound": "yes",
+        "traffic_signals:vibration": "no"
+      }
+    },
+    {
+      "id": 10112911511,
+      "lat": 3.1219809,
+      "lon": 101.6535006,
+      "tags": {
+        "crossing": "marked",
+        "crossing:island": "no",
+        "crossing:markings": "yes",
+        "highway": "crossing",
+        "tactile_paving": "no",
+        "traffic_calming": "table"
+      }
+    },
+    {
+      "id": 10113415453,
+      "lat": 3.1210052,
+      "lon": 101.653577,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "lowered"
+      }
+    },
+    {
+      "id": 10113415470,
+      "lat": 3.1214286,
+      "lon": 101.6536775,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing",
+        "traffic_calming": "table"
+      }
+    },
+    {
+      "id": 10113415476,
+      "lat": 3.1213907,
+      "lon": 101.6536703,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing",
+        "traffic_calming": "table"
+      }
+    },
+    {
+      "id": 10113415477,
+      "lat": 3.1214587,
+      "lon": 101.6536829,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "zebra",
+        "highway": "crossing",
+        "traffic_calming": "table"
+      }
+    },
+    {
+      "id": 10113415484,
+      "lat": 3.1214035,
+      "lon": 101.6534347,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10113430624,
+      "lat": 3.1210068,
+      "lon": 101.6534508,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "lowered"
+      }
+    },
+    {
+      "id": 10117118555,
+      "lat": 3.1216977,
+      "lon": 101.6539454,
+      "tags": {
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10124272037,
+      "lat": 3.1185874,
+      "lon": 101.6385417,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10124272038,
+      "lat": 3.1185063,
+      "lon": 101.6403418,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10124272039,
+      "lat": 3.1184422,
+      "lon": 101.6415402,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10124272040,
+      "lat": 3.1183128,
+      "lon": 101.6431113,
+      "tags": {
+        "crossing": "traffic_signals",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10124272046,
+      "lat": 3.118572,
+      "lon": 101.6434263,
+      "tags": {
+        "crossing": "traffic_signals",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10124272068,
+      "lat": 3.1181465,
+      "lon": 101.6454049,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10124272082,
+      "lat": 3.1184157,
+      "lon": 101.647136,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10124272101,
+      "lat": 3.1137835,
+      "lon": 101.6514482,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10124272106,
+      "lat": 3.1151262,
+      "lon": 101.6507658,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10124272120,
+      "lat": 3.1218861,
+      "lon": 101.6553828,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:island": "no",
+        "crossing:markings": "no",
+        "highway": "crossing",
+        "tactile_paving": "no"
+      }
+    },
+    {
+      "id": 10124272121,
+      "lat": 3.1218779,
+      "lon": 101.6557267,
+      "tags": {
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10124272124,
+      "lat": 3.1218412,
+      "lon": 101.6581503,
+      "tags": {
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10157359271,
+      "lat": 3.121178,
+      "lon": 101.645222,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10157359284,
+      "lat": 3.1200419,
+      "lon": 101.6465988,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10157359285,
+      "lat": 3.1200325,
+      "lon": 101.6467598,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10157368826,
+      "lat": 3.1180796,
+      "lon": 101.6477943,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10157368827,
+      "lat": 3.1176093,
+      "lon": 101.6488265,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10157368836,
+      "lat": 3.1183188,
+      "lon": 101.6477603,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10157368837,
+      "lat": 3.1175305,
+      "lon": 101.6493456,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10157368838,
+      "lat": 3.1162188,
+      "lon": 101.6503102,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10157368876,
+      "lat": 3.1178943,
+      "lon": 101.6496225,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10157368877,
+      "lat": 3.1182195,
+      "lon": 101.6499493,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10242753319,
+      "lat": 3.1242481,
+      "lon": 101.660421,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:island": "no",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10242753330,
+      "lat": 3.1183917,
+      "lon": 101.6585255,
+      "tags": {
+        "crossing": "zebra",
+        "crossing:markings": "zebra",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10261952808,
+      "lat": 3.1214103,
+      "lon": 101.6526239,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10280620344,
+      "lat": 3.1207201,
+      "lon": 101.6534355,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10288702444,
+      "lat": 3.1226205,
+      "lon": 101.6521731,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10289004519,
+      "lat": 3.1176371,
+      "lon": 101.6557492,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10291757211,
+      "lat": 3.1167613,
+      "lon": 101.6698421,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10292692167,
+      "lat": 3.1216815,
+      "lon": 101.6550672,
+      "tags": {
+        "crossing:island": "no",
+        "crossing:markings": "no",
+        "crossing:signals": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10292701924,
+      "lat": 3.1221806,
+      "lon": 101.6534575,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10293654313,
+      "lat": 3.1219596,
+      "lon": 101.6535846,
+      "tags": {
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "level": "0",
+        "lit": "yes",
+        "name": "Faculty of Science",
+        "name:en": "Faculty of Science",
+        "name:ms": "Fakulti Sains",
+        "operator": "Universiti Malaya",
+        "operator:short": "UM",
+        "operator:type": "university",
+        "operator:wikidata": "Q1142924",
+        "public_transport": "platform",
+        "route_ref": "BA",
+        "shelter": "yes",
+        "tactile_paving": "no",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "id": 10293654320,
+      "lat": 3.1245635,
+      "lon": 101.6510503,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing",
+        "traffic_calming": "table"
+      }
+    },
+    {
+      "id": 10293654345,
+      "lat": 3.124788,
+      "lon": 101.6515481,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:island": "no",
+        "highway": "crossing",
+        "traffic_calming": "table"
+      }
+    },
+    {
+      "id": 10293654348,
+      "lat": 3.1244911,
+      "lon": 101.6511936,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10311401516,
+      "lat": 3.1182722,
+      "lon": 101.6586639,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10579077795,
+      "lat": 3.1161377,
+      "lon": 101.6569777,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "crossing:signals": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10600144188,
+      "lat": 3.1128123,
+      "lon": 101.6623889,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10600144190,
+      "lat": 3.1127713,
+      "lon": 101.6624592,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10704682114,
+      "lat": 3.1128612,
+      "lon": 101.6622789,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10704682159,
+      "lat": 3.1093947,
+      "lon": 101.6646105,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10704682160,
+      "lat": 3.1094732,
+      "lon": 101.6646059,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10784703247,
+      "lat": 3.1189376,
+      "lon": 101.6735128,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10784703255,
+      "lat": 3.117903,
+      "lon": 101.6726006,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10784703257,
+      "lat": 3.1171001,
+      "lon": 101.6720566,
+      "tags": {
+        "button_operated": "no",
+        "crossing:signals": "yes",
+        "highway": "crossing",
+        "traffic_signals:sound": "no",
+        "traffic_signals:vibration": "no"
+      }
+    },
+    {
+      "id": 10830549732,
+      "lat": 3.1130681,
+      "lon": 101.6655472,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10869921753,
+      "lat": 3.1114623,
+      "lon": 101.6623332,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10869921755,
+      "lat": 3.1113794,
+      "lon": 101.6624005,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10869921759,
+      "lat": 3.1131006,
+      "lon": 101.6642474,
+      "tags": {
+        "crossing": "marked",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10889840042,
+      "lat": 3.1129184,
+      "lon": 101.6624236,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10908629621,
+      "lat": 3.1092834,
+      "lon": 101.6360932,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10923301034,
+      "lat": 3.1217248,
+      "lon": 101.6551512,
+      "tags": {
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012359161,
+      "lat": 3.1173624,
+      "lon": 101.6359044,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012359179,
+      "lat": 3.1180116,
+      "lon": 101.636015,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012359192,
+      "lat": 3.1170279,
+      "lon": 101.6355118,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012359193,
+      "lat": 3.1170529,
+      "lon": 101.635555,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012359194,
+      "lat": 3.1175458,
+      "lon": 101.6364072,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012359195,
+      "lat": 3.1175141,
+      "lon": 101.6363524,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012359198,
+      "lat": 3.117227,
+      "lon": 101.6360147,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012372410,
+      "lat": 3.1176242,
+      "lon": 101.6357542,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012372424,
+      "lat": 3.1175393,
+      "lon": 101.635205,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012372450,
+      "lat": 3.1182205,
+      "lon": 101.6368997,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012372483,
+      "lat": 3.1165935,
+      "lon": 101.6350817,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012372484,
+      "lat": 3.1168751,
+      "lon": 101.6355706,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012372485,
+      "lat": 3.1169589,
+      "lon": 101.6356998,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012372486,
+      "lat": 3.1175633,
+      "lon": 101.6367382,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012372487,
+      "lat": 3.1177394,
+      "lon": 101.636901,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012372488,
+      "lat": 3.1178247,
+      "lon": 101.6369338,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012372489,
+      "lat": 3.1181521,
+      "lon": 101.636971,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012372490,
+      "lat": 3.1183359,
+      "lon": 101.6369885,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012993114,
+      "lat": 3.1187387,
+      "lon": 101.6404306,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012993143,
+      "lat": 3.1191435,
+      "lon": 101.6379554,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012993175,
+      "lat": 3.1251808,
+      "lon": 101.6359742,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012993223,
+      "lat": 3.1187989,
+      "lon": 101.6388768,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012993224,
+      "lat": 3.1187964,
+      "lon": 101.6389408,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012993225,
+      "lat": 3.1187364,
+      "lon": 101.640492,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012993226,
+      "lat": 3.1187036,
+      "lon": 101.6413363,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012993227,
+      "lat": 3.1186972,
+      "lon": 101.6415021,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012993228,
+      "lat": 3.1186595,
+      "lon": 101.642458,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11012993229,
+      "lat": 3.11872,
+      "lon": 101.6405999,
+      "tags": {
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Masjid Kolej Islam",
+        "network": "Rapid KL",
+        "operator": "Rapid Bus",
+        "public_transport": "platform",
+        "ref": "PJ238",
+        "route_ref": "PJ02",
+        "shelter": "no",
+        "tactile_paving": "no",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "id": 11012993246,
+      "lat": 3.1194537,
+      "lon": 101.6380389,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11013029880,
+      "lat": 3.118824,
+      "lon": 101.6380461,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11013029881,
+      "lat": 3.1188549,
+      "lon": 101.6381779,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11013029883,
+      "lat": 3.1186629,
+      "lon": 101.6381438,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11013029884,
+      "lat": 3.1187663,
+      "lon": 101.6381468,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11013120231,
+      "lat": 3.1081162,
+      "lon": 101.6462167,
+      "tags": {
+        "crossing:island": "no",
+        "crossing:markings": "yes",
+        "crossing:signals": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11027104998,
+      "lat": 3.1298427,
+      "lon": 101.6421522,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11027105000,
+      "lat": 3.1294875,
+      "lon": 101.6429362,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11027105001,
+      "lat": 3.1297669,
+      "lon": 101.6423491,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11027105011,
+      "lat": 3.1284274,
+      "lon": 101.6428808,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11033112511,
+      "lat": 3.1297161,
+      "lon": 101.6401388,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11033112512,
+      "lat": 3.1296648,
+      "lon": 101.6402756,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11034000305,
+      "lat": 3.1249967,
+      "lon": 101.6384512,
+      "tags": {
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Tiara Damansara (Selatan)",
+        "name:en": "Tiara Damansara (South)",
+        "public_transport": "platform",
+        "ref": "PJ241",
+        "shelter": "yes",
+        "tactile_paving": "no",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "id": 11034027254,
+      "lat": 3.1274626,
+      "lon": 101.6390539,
+      "tags": {
+        "asset_ref": "Jabatan Kerajaan Tempatan",
+        "bench": "yes",
+        "bicycle_parking": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Tiara Damansara (Utara)",
+        "name:en": "Tiara Damansara (North)",
+        "network": "MRT Feeder Bus",
+        "operator": "Rapid Bus",
+        "public_transport": "platform",
+        "ref": "PJ240",
+        "route_ref": "T815",
+        "shelter": "yes",
+        "tactile_paving": "yes"
+      }
+    },
+    {
+      "id": 11084900431,
+      "lat": 3.1130629,
+      "lon": 101.6648819,
+      "tags": {
+        "crossing": "unmarked",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11084900432,
+      "lat": 3.1130626,
+      "lon": 101.66485,
+      "tags": {
+        "crossing": "unmarked",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11267187012,
+      "lat": 3.1266066,
+      "lon": 101.6597232,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11297947225,
+      "lat": 3.1185171,
+      "lon": 101.6393268,
+      "tags": {
+        "asset_ref": "Jabatan Kerajaan Tempatan",
+        "bench": "yes",
+        "bicycle": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Lembaga Farmasi Malaysia",
+        "public_transport": "platform",
+        "ref": "PJ271",
+        "shelter": "yes",
+        "tactile_paving": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "id": 11331445125,
+      "lat": 3.1248008,
+      "lon": 101.654121,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:island": "no",
+        "crossing:markings": "no",
+        "highway": "crossing",
+        "tactile_paving": "no"
+      }
+    },
+    {
+      "id": 11368160706,
+      "lat": 3.1187907,
+      "lon": 101.6723445,
+      "tags": {
+        "crossing:markings": "yes",
+        "crossing:signals": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11410645155,
+      "lat": 3.1226311,
+      "lon": 101.6535104,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11413936339,
+      "lat": 3.128425,
+      "lon": 101.6508961,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11413949935,
+      "lat": 3.1277076,
+      "lon": 101.6501289,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:island": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11476545625,
+      "lat": 3.1252488,
+      "lon": 101.6493561,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11486591789,
+      "lat": 3.120046,
+      "lon": 101.6534634,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11498738205,
+      "lat": 3.1161063,
+      "lon": 101.6569341,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "flush"
+      }
+    },
+    {
+      "id": 11498738206,
+      "lat": 3.1161899,
+      "lon": 101.65705,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "flush"
+      }
+    },
+    {
+      "id": 11531822503,
+      "lat": 3.1236295,
+      "lon": 101.6399518,
+      "tags": {
+        "amenity": "shelter",
+        "bench": "yes",
+        "bin": "yes",
+        "shelter": "yes",
+        "shelter_type": "public_transport",
+        "tactile_paving": "yes"
+      }
+    },
+    {
+      "id": 11547095377,
+      "lat": 3.1091247,
+      "lon": 101.6406148,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11591098996,
+      "lat": 3.1174511,
+      "lon": 101.6431203,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11591099079,
+      "lat": 3.1101773,
+      "lon": 101.6388435,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11591099099,
+      "lat": 3.1115402,
+      "lon": 101.6353325,
+      "tags": {
+        "crossing:markings": "no",
+        "crossing:signals": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11591175984,
+      "lat": 3.1271178,
+      "lon": 101.635183,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11591175986,
+      "lat": 3.1277548,
+      "lon": 101.6353259,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11618545306,
+      "lat": 3.1094018,
+      "lon": 101.6443178,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11729822001,
+      "lat": 3.1103614,
+      "lon": 101.6667177,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "flush"
+      }
+    },
+    {
+      "id": 11741508469,
+      "lat": 3.118253,
+      "lon": 101.6587034,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11741540574,
+      "lat": 3.1187408,
+      "lon": 101.672328,
+      "tags": {
+        "crossing:markings": "yes",
+        "crossing:signals": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11741540589,
+      "lat": 3.107721,
+      "lon": 101.6704544,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11741540603,
+      "lat": 3.1170572,
+      "lon": 101.6710815,
+      "tags": {
+        "crossing:island": "no",
+        "crossing:markings": "yes",
+        "crossing:signals": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 11934198508,
+      "lat": 3.1200004,
+      "lon": 101.6534822,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12002318927,
+      "lat": 3.115814,
+      "lon": 101.6429545,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12002318962,
+      "lat": 3.1109978,
+      "lon": 101.6389858,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12002342679,
+      "lat": 3.1156757,
+      "lon": 101.6412719,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12002342684,
+      "lat": 3.1159099,
+      "lon": 101.6410793,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12002342693,
+      "lat": 3.1120532,
+      "lon": 101.6379185,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12002342696,
+      "lat": 3.1119949,
+      "lon": 101.6376466,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12002342699,
+      "lat": 3.1131437,
+      "lon": 101.6364916,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12002342705,
+      "lat": 3.1140472,
+      "lon": 101.6372128,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12002342710,
+      "lat": 3.1139489,
+      "lon": 101.6369064,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12002342719,
+      "lat": 3.1131738,
+      "lon": 101.6362017,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12002476797,
+      "lat": 3.1152732,
+      "lon": 101.6387066,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12025256545,
+      "lat": 3.1130623,
+      "lon": 101.6649228,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12035320494,
+      "lat": 3.1207021,
+      "lon": 101.6535846,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "flush"
+      }
+    },
+    {
+      "id": 12035320518,
+      "lat": 3.120373,
+      "lon": 101.6535868,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "flush"
+      }
+    },
+    {
+      "id": 12035320519,
+      "lat": 3.1208028,
+      "lon": 101.6535891,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "lowered"
+      }
+    },
+    {
+      "id": 12035320520,
+      "lat": 3.1203153,
+      "lon": 101.6535746,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "flush"
+      }
+    },
+    {
+      "id": 12082835985,
+      "lat": 3.1131736,
+      "lon": 101.6641706,
+      "tags": {
+        "crossing:signals": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12122520969,
+      "lat": 3.1130775,
+      "lon": 101.672948,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12122520970,
+      "lat": 3.1129931,
+      "lon": 101.6729551,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12122685461,
+      "lat": 3.1163455,
+      "lon": 101.6673996,
+      "tags": {
+        "crossing:markings": "yes",
+        "crossing:signals": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12213752031,
+      "lat": 3.117615,
+      "lon": 101.6692282,
+      "tags": {
+        "crossing": "marked",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12382729505,
+      "lat": 3.127663,
+      "lon": 101.6441101,
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12650486161,
+      "lat": 3.1130679,
+      "lon": 101.6655582,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "flush"
+      }
+    },
+    {
+      "id": 12650486163,
+      "lat": 3.113062,
+      "lon": 101.6649436,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "lowered"
+      }
+    },
+    {
+      "id": 12650486164,
+      "lat": 3.1130634,
+      "lon": 101.6648342,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "lowered"
+      }
+    },
+    {
+      "id": 12919188464,
+      "lat": 3.1168021,
+      "lon": 101.6718035,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12919188467,
+      "lat": 3.1185608,
+      "lon": 101.6722585,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "lowered"
+      }
+    },
+    {
+      "id": 12919188470,
+      "lat": 3.1186651,
+      "lon": 101.6723096,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "lowered"
+      }
+    },
+    {
+      "id": 13022651477,
+      "lat": 3.111118,
+      "lon": 101.6606876,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 13022651480,
+      "lat": 3.1110849,
+      "lon": 101.660845,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 13571339767,
+      "lat": 3.1292571,
+      "lon": 101.6602734,
+      "tags": {
+        "crossing": "unmarked",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 13578377870,
+      "lat": 3.1234525,
+      "lon": 101.6607082,
+      "tags": {
+        "crossing": "marked",
+        "crossing:island": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 13741799950,
+      "lat": 3.1093771,
+      "lon": 101.664925,
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 13785455322,
+      "lat": 3.12749,
+      "lon": 101.6448744,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 14169083457,
+      "lat": 3.1183743,
+      "lon": 101.6733853,
+      "tags": {
+        "crossing:markings": "yes",
+        "crossing:signals": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 14169083459,
+      "lat": 3.1184084,
+      "lon": 101.6733551,
+      "tags": {
+        "crossing:markings": "yes",
+        "crossing:signals": "no",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 14264715069,
+      "lat": 3.1187687,
+      "lon": 101.6625629,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "lowered"
+      }
+    },
+    {
+      "id": 14264715080,
+      "lat": 3.1187201,
+      "lon": 101.6629118,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "lowered"
+      }
+    },
+    {
+      "id": 14266360823,
+      "lat": 3.1187525,
+      "lon": 101.662733,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "lowered"
+      }
+    },
+    {
+      "id": 14298265449,
+      "lat": 3.1186263,
+      "lon": 101.6369168,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 14364378953,
+      "lat": 3.113528,
+      "lon": 101.6407014,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 14364378954,
+      "lat": 3.1137417,
+      "lon": 101.6405737,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 14366594214,
+      "lat": 3.1187315,
+      "lon": 101.6612385,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "lowered"
+      }
+    },
+    {
+      "id": 14370208537,
+      "lat": 3.1178233,
+      "lon": 101.6631219,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "lowered"
+      }
+    },
+    {
+      "id": 14370208538,
+      "lat": 3.1177316,
+      "lon": 101.6630508,
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "lowered"
+      }
+    }
+  ]
+}

@@ -3,7 +3,11 @@ import { useColorScheme } from 'react-native';
 
 import { Colors } from '@/constants/theme';
 
-export default function AppTabs() {
+// Home tab navigator inside the (tabs) group. Home is the ONLY
+// tab: Navigate Campus, Describe Surroundings, Detect Obstacles and
+// SOS all live on it and push /navigate or /ai-test as STACK screens
+// (root Stack in src/app/_layout.tsx) — stack pushes stay open.
+export default function TabsLayout() {
   const scheme = useColorScheme();
   const colors = Colors[scheme === 'dark' ? 'dark' : 'light'];
 
@@ -18,20 +22,6 @@ export default function AppTabs() {
           src={require('@/assets/images/tabIcons/home.png')}
           renderingMode="template"
         />
-      </NativeTabs.Trigger>
-
-      <NativeTabs.Trigger name="explore">
-        <NativeTabs.Trigger.Label>Explore</NativeTabs.Trigger.Label>
-        <NativeTabs.Trigger.Icon
-          src={require('@/assets/images/tabIcons/explore.png')}
-          renderingMode="template"
-        />
-      </NativeTabs.Trigger>
-
-      {/* Temporary test tab — remove with src/app/ai-test.tsx when done testing */}
-      <NativeTabs.Trigger name="ai-test">
-        <NativeTabs.Trigger.Label>AI Test</NativeTabs.Trigger.Label>
-        <NativeTabs.Trigger.Icon sf="eye" renderingMode="template" />
       </NativeTabs.Trigger>
     </NativeTabs>
   );

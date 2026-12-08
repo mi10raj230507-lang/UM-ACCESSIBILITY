@@ -1,0 +1,29 @@
+{
+  "version": 8,
+  "name": "UmSight OSM Raster",
+  "sources": {
+    "osm-tiles": {
+      "type": "raster",
+      "tiles": [
+        "https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+      ],
+      "tileSize": 256,
+      "attribution": "© OpenStreetMap contributors",
+      "maxzoom": 19
+    }
+  },
+  "layers": [
+    {
+      "id": "background",
+      "type": "background",
+      "paint": {
+        "background-color": "#e8e4dc"
+      }
+    },
+    {
+      "id": "osm-raster",
+      "type": "raster",
+      "source": "osm-tiles"
+    }
+  ]
+}
