@@ -1,56 +1,157 @@
-# Welcome to your Expo app 👋
+# UmSight 🦯
+### Your Accessible Companion at Universiti Malaya
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+UmSight is an accessibility-focused mobile application designed to help people with visual impairment navigate Universiti Malaya (UM) more independently.
 
-## Get started
+By combining campus-specific pedestrian mapping, GPS-based walking navigation, voice interaction and AI-powered scene description, UmSight provides audio assistance to support a more accessible and inclusive campus experience.
 
-1. Install dependencies
+> **Disclaimer:** UmSight is an assistive prototype, not a replacement for white canes, guide dogs or other mobility aids. GPS routes and AI-generated descriptions may be inaccurate or incomplete. Users should remain aware of their surroundings.
+
+---
+
+## ✨ Features
+
+### 1. Campus-Specific Walking Navigation
+- Search for destinations around Universiti Malaya.
+- Get walking routes based on pedestrian paths mapped by the team.
+- Calculate the shortest available distance within the mapped pedestrian network.
+- Where applicable, consider nearby tactile paving and traffic-light crossings.
+
+### 2. Tactile Paving Information
+- View available tactile paving locations on the campus map.
+- Access additional information that may support route planning.
+
+### 3. Voice Assistant
+- Search for destinations using voice commands.
+- Request AI scene descriptions.
+- Repeat navigation instructions.
+- Stop ongoing speech.
+
+### 4. AI-Powered Scene Description
+- Capture images using the mobile camera.
+- AI analyses captured images and generates short descriptions of the surroundings.
+- Convert descriptions into spoken output to provide additional environmental context.
+
+*AI descriptions may not identify every detail or hazard.*
+
+### 5. Off-Route Detection
+- Monitor the user's current GPS location.
+- Compare the current location with the planned route.
+- Notify users when they move significantly away from their planned route.
+
+### 6. Campus Map and Walking Paths
+Explore mapped campus locations, including:
+- Faculties
+- Residential colleges
+- Libraries
+- Cafeterias
+- Other campus facilities
+- Pedestrian walking paths
+
+### 7. Navigation Map Recentering
+Recenter the map around the user's current location during navigation.
+
+---
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| React Native | Mobile application development |
+| Expo | Development framework |
+| TypeScript | Application logic |
+| MapLibre | Interactive campus map |
+| GPS & Location Services | Location tracking |
+| Supabase | Backend and data integration |
+| Expo Speech | Text-to-speech |
+| Speech Recognition | Voice command input |
+| Gemini AI | AI-powered scene description |
+
+**Development Platform:** ILMUcode was used throughout the development process to assist with coding, refining and integrating the application.
+
+---
+
+## 🎯 Target Users
+
+**Primary Users**
+- Blind individuals
+- People with low vision
+- Students and visitors with visual impairment at Universiti Malaya
+
+**Secondary Users**
+- Students unfamiliar with the UM campus
+- University visitors
+- University staff
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js and npm
+- Expo development environment
+- Android or iOS device, or an emulator
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/mi10raj230507-lang/UM-ACCESSIBILITY.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd UM-ACCESSIBILITY
+   ```
+
+3. Install dependencies:
 
    ```bash
    npm install
    ```
 
-2. Start the app
+4. Configure the required environment variables and service credentials for the application.
+
+5. Start the Expo development server:
 
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+6. Open the application using Expo Go or a compatible development environment.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🌍 Project Impact
 
-## Get a fresh project
+UmSight aims to:
+- Support more independent campus navigation for people with visual impairment.
+- Improve access to campus pedestrian routes and facility information.
+- Provide additional environmental context through AI-generated audio descriptions.
+- Promote a more inclusive university environment.
 
-When you're ready, run:
+The concept also has potential to be adapted for other university campuses.
 
-```bash
-npm run reset-project
-```
+---
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+## 👥 Project Development
 
-### Other setup steps
+Developed as part of **ILMUcode: Jom Bina**, a build challenge focused on creating useful technology to solve real-world problems.
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+The team gathered feedback from a real potential user with total blindness to better understand everyday navigation challenges and review the application from a user's perspective.
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
+## ⚠️ Limitations
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- GPS accuracy may vary depending on environmental conditions.
+- Campus map coverage depends on the data collected by the team.
+- Tactile paving and crossing information may be incomplete.
+- AI-generated scene descriptions may be inaccurate or omit important details.
+- Further real-world testing with visually impaired users is needed.
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+**UmSight — Your Accessible Companion at Universiti Malaya.** 💙
